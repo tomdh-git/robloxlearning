@@ -1,0 +1,18 @@
+{
+  "showTags": false,
+  "showAttachments": false,
+  "showOrphans": true,
+  "colorGroups": [
+    {"query": "path:psychology", "color": {"a": 1, "rgb": 14427686}},
+    {"query": "path:mechanics", "color": {"a": 1, "rgb": 3368652}},
+    {"query": "path:formats", "color": {"a": 1, "rgb": 16750848}},
+    {"query": "path:monetization", "color": {"a": 1, "rgb": 3381555}},
+    {"query": "path:principles", "color": {"a": 1, "rgb": 10053324}},
+    {"query": "path:snapshots", "color": {"a": 1, "rgb": 16777011}},
+    {"query": "path:games", "color": {"a": 1, "rgb": 10066329}}
+  ],
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 180
+}
