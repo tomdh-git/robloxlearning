@@ -122,9 +122,58 @@ Rules for the reviewer:
 4. **Every transient state gets captured.** Hover, pressed, disabled, first-time-only, event-only and error states all count.
 
 ## Rubric additions from user-found misses
+- 2026-12-14 (third review): **Font.** Fredoka One or other AI-default fonts are an automatic FAIL; the font must match the live references.
+- 2026-12-14 (third review): **Centre text.** Big centre-screen text for routine information (e.g. MAX RANGE) is a FAIL. Each piece of information needs a justified channel.
+- 2026-12-14 (third review): **Bloom.** Blanket bloom or glow on things that don't emit light is a FAIL. Each effect needs a real-world reason.
+- 2026-12-14 (third review): **Spam test.** Holding E for 2 minutes must not skip any high-tier reward moment, and common moments must not block play.
+- 2026-12-14 (third review): **Loop depth.** If the 10- and 60-minute journeys are "the same action, bigger numbers", that's a FAIL. A core verb with no skill or choice axis is a FAIL.
 - 2026-12-14: the gold onboarding chevron Beam rendered sideways (a zigzag), not pointing at the target. → Runtime element capture plus the automated arrow test (above).
 - 2026-12-14 (fox review): check snout length against the spec in a side render. Evenly spaced repeated ridges on fur are an automatic FAIL.
 - 2026-12-14: animals sometimes have two tails or other duplicated parts. → The silhouette test and the part check against a written anatomy spec.
 - 2026-12-14: mirrored "SHELVES" sign. → "Text reads correctly from the player's side, both faces."
 - 2026-12-14: arrows pointing sideways. → "The arrow points along the path to its target."
 - 2026-12-14: models "super sloppy, not like real-world counterparts". → The real-world fidelity, construction and detail-density lines, and a mandatory real-world reference.
+
+## Added after the fourth user review (2026-12-15)
+Spec: `docs/learnings/2026-12-15_fourth-user-review_clarity-hype-skill.md`. FAIL if any is true:
+- **Cold start:** a reviewer told nothing can't say from the frames what to do, why, and what is next at 5, 30 and 60 s, on keyboard, touch and gamepad.
+- **Too much at once:** a control or timer is on screen before the player needs it in the first minute.
+- **Flat hype:** with the sound off, neighbouring reveal tiers, or Good and Perfect hits, don't look clearly different in size.
+- **False odds:** a displayed number differs from what the server rolls.
+- **No decision:** the player never has a reason to wait for a moment or to pick a target.
+- **Silent miss:** a weak throw doesn't say why it was weak.
+
+## Grading rules (fifth user review, 2026-12-15): these override any earlier scoring
+Full text: `docs/learnings/2026-12-15_fifth-user-review_broken-loop-and-grader.md`, section 3.
+- Overall score = the **lowest** of Loop and Models, never an average.
+- The independent reviewer gets **no** anchor or earlier score. It starts every score at 0 and raises it only for evidence. The coordinator compares with the user's scores afterwards (v54 = 25-30).
+- Rank our frames blind among live games' frames before scoring.
+- One spot and one button, or nothing to do with effects off: cap 30.
+- The grader reads none of our documents, this one included, and gets only `docs/process/REVIEWER_BRIEF.md`, word for word.
+- Log grader against user after each review; more than 5 points high means recalibrate first.
+
+## Exported file check (2026-12-15)
+FAIL a model if only its Blender renders were checked. Re-import the exported GLB into a clean scene and render it with its embedded texture. The v5 fox looked right in every render, but its exported texture was scrambled.
+
+## Play it as a new player (user direction, 2026-12-15)
+**The independent reviewer never reads this file or any spec** (see `REVIEWER_BRIEF.md`). This section is for a separate in-house check. Start as someone who has just joined: fresh profile, spawn, the same screens in the same order, real key, mouse or touch input. No test attributes, teleports or scripts until this pass is written down. Hide the test-only "Couldn't load your save" toast. Later stages reached with test data are a separate pass and labelled so.
+
+**Playstyles to try, at least 3 minutes each:** careful aimer, masher, explorer who ignores the prompts, idler, and someone who does the opposite of what they're told.
+
+**Hunt gameplay bugs, not just looks.** For each action write: what I tried to do, what I expected, what happened. Any mismatch is a FAIL, even if it looks fine. Always try:
+- the crosshair on a critter, between two, on snow, sky, buttons, out of range, and at screen edges;
+- aiming at one thing and letting go over another;
+- critters crossing the aim; quick taps, long holds, cancelled holds;
+- pressing things in the wrong order, twice, or while something else plays;
+- walking away mid-action; resizing the window; keyboard, then touch.
+
+**Intent questions, FAIL on any "no":**
+- Did the throw go exactly where the highlight was?
+- Can I name a choice I made before throwing, and see how it changed the odds?
+- Did I decide when to act, rather than wait for something swaying by itself?
+- Is the result mostly luck, while the prep still felt like mine?
+
+**Monetization:** check every screen against `docs/process/MONETIZATION.md`. FAIL if the right rail is missing, an item gives no real gain, odds are hidden, or a rule is broken.
+
+## Animation and effects audit (2026-12-16)
+Use `docs/process/ANIMATION_AND_EFFECTS.md`. FAIL on: a state or interaction with no animation; a pop between states; clipping visible at play distance; an event a first-time viewer can't identify with the sound off; neighbouring rarity tiers that don't look clearly different in size; a rare moment that hides the critter.

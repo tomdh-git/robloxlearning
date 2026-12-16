@@ -22,7 +22,7 @@ Aim → hit → reveal → place in pen → $/s → better gun or range → fart
 Medium. Lane level art by biome, aiming, reveal cinematics, plot system.
 
 ## Common mistakes
-Aiming too hard for mobile. Long walks between lane and pen.
+An auto-aim that always picks the best target and never misses: it removes the game (see [[Skill Beat per Cycle]]). Aiming too hard for mobile. Long walks between lane and pen.
 
 ## Variants & twists that work
 Throw food to feed creatures · catch giant creatures · shoot silly projectiles

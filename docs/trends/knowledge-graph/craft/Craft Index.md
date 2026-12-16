@@ -11,6 +11,7 @@ The **practical craft** of making a game *feel* like the viral Roblox ones: wher
 - [[UI Juice and Timing]]: Button squash, counter roll-ups, toasts, giant objective text, readability rules, and a measured reveal timeline.
 - [[Why Effects and Juice Work]]: Why juice lands in perception: anticipation/impact/follow-through timing, hit-stop, squash and stretch, contrast, rarity escalation, sound-visual sync, reward pacing, and the line between authored and programmer-made feedback.
 - [[HUD and Font Conventions]]: HUD layout grammar (top currency and objective, left icon stack, badges), safe areas and touch zones in px, fonts (FredokaOne / LuckiestGuy / BuilderSans; avoid Gotham), "sticker text", rarity colour conventions, built-in particle textures. Dated section: front-page HUD teardown (2026-12-14).
+- [[Information Channels]]: Which channel carries which fact: world first, then corners, then colour; centre screen only for one verb or a rare win.
 - [[Social Proof and Live Server Signals]]: Server-wide rare-hatch announcements, leaderboards and serials, visible player pets/bases, big numbers/odds, and a guaranteed first-30-seconds reward - all from real server events, never faked.
 - [[Next Trend in UI and Visuals]]: What is saturated in Roblox UI and visuals now, what is under-used, and buildable proposals for a fresher look that still reads on a phone.
 - [[Art Direction for Viral Roblox Sims]]: Blocky saturated worlds, long sightlines to the next goal, and contrast rules (e.g. why an all-white snow map fails). Dated sections: store art lessons; hub composition and lighting (researched 2026-12-14).
@@ -18,6 +19,7 @@ The **practical craft** of making a game *feel* like the viral Roblox ones: wher
 - [[Importing GLB Models into Roblox]]: The Blender/Sculta → GLB → Open Cloud → Studio pipeline. What the importer breaks (colours, scale, yaw, anchoring) and the scripted fixes. Dated sections: import pipeline field notes (2026-12-14); environment kit field notes (2026-12-14).
 - [[Character Modeling for Roblox Pets]]: Chibi proportions (head ≥45 %), eye construction with emissive catch-lights, blush, colour rules, a 4k-tri budget, GLB export for Roblox, and the −Y/+Z orientation trap, all from building 15 critters in headless Blender.
 - [[Pro Stylised Creature Modeling Pipeline]]: Pro stage-by-stage creature pipeline (reference to export), species landmark/proportion rules, common amateur artifacts, and what can be scripted in Blender Python (`bpy`) for higher-fidelity stylised animals.
+- [[Production Tools Evaluation]]: Desk review (2026-12-15) of the seven TikTok repos plus Blender MCP alternatives, Rigify, flipbook baking, PySceneDetect, UniRig and Roblox animation import, each scored with a use / try later / skip verdict.
 - [[Under the Hood of Short-Session Sims]]: Server-authoritative rolls, cheap critter movement, plots, income ticks, DataStore saving, offline earnings, data-driven config, and lowering the aiming skill floor.
 
 ## Start here if…

@@ -85,5 +85,7 @@ Every **game** observed, with evidence level. Game notes are dated snapshots; ev
 - [[Sweep The Moon]] · [[Clean Everything]]
 - [[Throw Food for Chiikawas]] · [[Shoot or Throw Collector]]
 - [[Tiny Snipers]] · PvP shooter (contrast)
+- [[Cast For Sea Monsters]] · [[Shoot or Throw Collector]]
+- [[Chop a Tree and Grow an Egg]] · [[Steal a Thing]]
 
 ← [[00 Start Here]]

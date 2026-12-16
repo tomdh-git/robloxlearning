@@ -714,3 +714,638 @@ Fixed in the live Blender against `media/audit/cycle4/ArcticFox_REVIEW.md`. Ever
   - snout length vs base width in the side render;
   - evenly spaced ridges on fur masses = automatic FAIL;
   - **new:** the 150 px thumb must also be checked on a white snow background.
+
+## Cycle 5 (night of 2026-12-15): lighting with intent
+
+- **What:** switched `Lighting.LightingStyle` from Soft to Realistic (with `PrioritizeLightingQuality` on). Cut bloom (Intensity 0.7 → 0.18, Threshold 1.15 → 2.2, Size 24 → 14) and Atmosphere glare (0.45 → 0.05). Shrank the sun (`Sky.SunAngularSize` = 9), added blue ambient shade, and lowered the specular scale.
+- **Why:** the user said Claude-made Roblox games lean on bloom and have few intentional effects. A real low winter sun gives long shadows, blue shade on snow, and glow only on things that emit light.
+- **Effect:** before/after in `media/cycle5/light_before.jpg` and `light_after.jpg`. The sun is no longer a blown-out disc, trees and posts cast real shadows, and lanterns light the snow locally. Judged only by me in Edit-mode captures; still needs the Reviewer and a phone performance check, since Realistic costs more.
+- **Why it was missed before:** bloom was added as "polish" and never tested by turning it off. We also kept chasing `Lighting.Technology = Future` and even asked the user to set it, when that property is deprecated and replaced by the two scriptable ones above. Nobody read the current docs page.
+- **Rule for next time:** start with LightingStyle and bloom off, then add each effect only with a real-world reason. When a property can't be found or set, read its current docs page before asking the user to do it by hand.
+- **Still visible:** the throw deck is made of Studio Parts and looks like glossy plastic; lantern panes and the tree star are flat yellow. Both go to the Modeler's props pass.
+
+#### Pilot round 5: Arctic Fox rebuilt and rigged (2026-12-15)
+
+Modeler pass against the 7 defects left in `ArcticFox_REVIEW.md` round 4. Rebuilt in the live Blender, not patched. Not uploaded. Awaiting the independent Reviewer.
+
+| # | Round 4 defect | What changed | Modeler self-check |
+|---|---|---|---|
+| 1 | Muzzle stub | Tapered wedge, length 0.59–0.66 × base width, measured at three depths on the mesh (target 0.6) | Reads as a fox from the front, side and three-quarter |
+| 2 | Sausage tail | Plume plus 4 locks of different length, width and height; tip tapered; height gradient instead of a disc | Fixed |
+| 3 | Third lump, horn ears | Tail top 0.437 m, head top 0.507 m. Ears wider, cupped, turned outward | Lump gone. WARN: ears are still taller than wide in the side view |
+| 4 | Crumpled ruff | 2 clean tufts per side, left and right slightly different | Fixed |
+| 5 | Flat eyes in profile | Domes raised from flattened sockets | Improved. WARN: still a shallow dome |
+| 6 | Hidden legs | Belly at 0.114 m, 20 % of the height; gap visible from the side and front | Fixed |
+| 7 | Grey coat | Base #FBEBD0, warm AO tint, neutral render light | Fixed |
+
+**Rig:** 16 bones. All were rotated ±25° on each axis and measured for stretch; the main ones were also viewed in `ArcticFox_pose_sheet.png`. The right front and left back lower legs were measured only. No tearing seen. The neck stretches most (worst edge 3.8× at a 35° head turn). The pose is back at rest.
+**Checks:** 9,160 tris, 0.56 m, 0 non-manifold edges, 4 leg loops at 4 heights, 6 islands (the tail is now part of the body). The GLB was parsed: 1 skin, 16 joints, `JOINTS_0` and `WEIGHTS_0`, 1 material.
+
+**Lessons (What / Why / Effect / Why it was missed / Rule)**
+- **Limbs are swept tubes, not Skin-modifier branches.**
+  - Why: the modifier collapsed the head and lost the muzzle where a radius was longer than its segment.
+  - Effect: one clean skin, and a full rebuild takes about 20 s, so shape changes are cheap.
+  - Why it was missed: earlier rounds patched the open rings instead of replacing the method.
+  - Rule: build each limb as its own closed tube, then remesh them into one skin.
+- **Fur clumps are tapered locks that follow the flow.**
+  - Why: bumps on a surface get smoothed away (round 4) or turn into ridges (round 3). Short locks sticking straight out looked like thorns.
+  - Effect: the tail and cheeks now have a readable outline.
+  - Why it was missed: clumps were treated as surface detail, not as silhouette.
+  - Rule: a fur clump must change the silhouette; vary its length, width and height.
+- **The coat looked grey partly because of the render.**
+  - Why: the world light was blue, and `Ground` was a shadow catcher, so the "snow" thumb showed grey whatever colour was set.
+  - Effect: the thumb now shows the fox on near-white snow.
+  - Why it was missed: nobody checked that the background matched the colour asked for.
+  - Rule: use neutral light for colour checks and confirm the background colour in the image.
+- **Failed runs leave overlapping copies.**
+  - Why: a script error stopped the build half-way and the copies stayed in the scene.
+  - Effect: speckled texture and blotchy AO that looked like a paint bug.
+  - Why it was missed: the scene was not listed after the error.
+  - Rule: each run clears the scene first (`critter_run.py` does this).
+
+Reusable recipe: `games/snowball-for-yetis/exports/critters_v3/PIPELINE.md`.
+
+### Gameplay
+
+Spec items 1, 3, 4 and 5 of `2026-12-15_live-loop-research.md`. Captures: `media/cycle5/gp_first_charge.jpg`, `gp_visitor_charge_goal.jpg`, `gp_toasts_over_reveal.jpg`. No script errors in the six playtests. Saved, not published.
+
+**1. Hold-to-charge throw with target choice**
+- **What:** hold E, R2, THROW or the mouse; the ring fills in 0.8 s and empties in 0.8 s. WEAK = 60% range, GOOD = full range, PERFECT = x2 luck and a pip. After 5 pips the next Perfect has x4. Total luck is capped at x6. With no choice made, a throw takes the nearest critter. Client code is in the new module `ThrowInput`; E, R2 and the button use one `InputAction`. The server times press to release itself. AUTO now runs on the server: one GOOD throw per 4 s without a manual throw.
+- **Why:** the old throw picked the best critter, could not miss and fired every 0.45 s, so mashing E was the best way to play.
+- **Effect:** one 60 s run each from a new profile, sent straight to the server with scripted timing:
+
+| | Catches | Income at the end | Snowball | Rarest (luck x1 odds) |
+|---|---|---|---|---|
+| Tap every 0.9 s | 61 | $135/s | Packed | 1 in 571 |
+| Perfect every 1.26 s | 47 | $568/s (4.2x) | Ice Ball | 1 in 292 |
+
+  The tapper's rarer catch was luck in a single run. By calculation, a Meadow catch of 1 in 100 or rarer has a 6.3% chance at x1, 12.3% at x2 and 21.6% at x4. A client claiming a Perfect after an instant release was scored WEAK.
+- **Why it was missed:** earlier cycles tuned prices around the throw and never asked what the best strategy was.
+- **Rule:** for every core action, script the laziest strategy and the skilled one and compare income before shipping.
+
+**2. Odds and reveal tier**
+- **What:** `odds` is the chance actually rolled, with luck. `baseOdds` is the same catch at luck x1 and only picks the tier. Luck is fixed at the moment of the throw.
+- **Why:** luck makes the same catch more likely, so one number could not be both honest and a stable rarity.
+- **Effect:** three catches checked by hand, at luck x1, x2 and x4, match the formula. Visitors show no odds.
+- **Why it was missed:** blizzard luck was read when the ball landed, so it could differ from what the player saw.
+- **Rule:** one function (`Config.throwLuck`) gives the luck for both the roll and the display.
+
+**3. Economy**
+- **What:** costs 150 / 10K / 1.5M / 150M / 8B. Shelf growth per step 5 -> 7.
+- **Why:** throws are slower, and Blizzard to Avalanche was one long wait.
+- **Effect** (`sims/econ_sim.py`, 25 runs, median minutes; results in `sims/econ_sim_cycle5_results.txt`):
+
+| Player | Ice | Cannon | Blizzard | Avalanche | Longest gap |
+|---|---|---|---|---|---|
+| Half Perfect, 3.5 s | 1.2 | 5.7 | 20.8 | 57.5 | 25.4 |
+| Good only, 3.5 s | 1.4 | 7.2 | 22.8 | 66.6 | 27.5 |
+| Tap spam, 0.9 s | 1.1 | 17.5 | over 240 | over 240 | 62.4 |
+| AUTO only | 2.1 | 28.3 | over 240 | over 240 | 86.8 |
+
+  First rebirth is inside the 50-75 minute target. The longest gap misses the 25-minute limit by 0.4 minutes.
+- **Why it was missed:** the cycle 4 sim only modelled a player who always hits the best target.
+- **Rule:** the sim must include the lazy and AUTO players, not only the good one.
+
+**4. Golden Visitor**
+- **What:** first at 60 s, then every 120 s, for 35 s, moved past a Yeti raid if they would overlap. Each player can catch it once.
+- **Why:** nothing in the lane was worth waiting for.
+- **Effect:** in a playtest a WEAK throw was refused, a Perfect caught it, a second try was refused, and it left 0.14 s after its timer. Not tested with two clients.
+- **Why it was missed:** our events were all about the server, none about a target you can see.
+- **Rule:** a timer on screen must be the same number the server acts on.
+
+**5. Goals and index**
+- **What:** 60 entries (species x finish), +2% income per finished row. After quest 10 the server picks the closest of next snowball, next zone or one missing entry. The goal chip now shows only the server's `QuestText`.
+- **Why:** goals stopped at quest 10, and the chip showed a different goal from the one being rewarded.
+- **Effect:** from a test profile past quest 10, two goals completed and the next one showed at once. One bug found this way: it first asked for a Snowy Owl when only the edge of the Forest was in reach, so entries now need 40 studs of reach into the zone.
+- **Why it was missed:** the client had its own goal chain from before the server quests existed.
+- **Rule:** test endless goals from a seeded late profile, not only from a new one.
+
+**Test profiles:** Studio can now read real saves. The first playtest loaded the owner's save and added up to two catches and one pip. Later tests used a new switch: set the ServerStorage attribute `FreshProfile` to true (and optionally `TestData` to JSON) to play in Studio without touching saves. Both are cleared now. **Rule:** set `FreshProfile` before every playtest.
+
+**Not done:** touch was not tested. The finished-zone shelf trim has data (`TrimZones`) but no look. The index panel still shows 15 cells. RARE tags overlap when rare critters crowd together. Toasts cover the reveal.
+
+#### Critters round 6: Arctic Fox fixed, Bunny and Penguin built (2026-12-15)
+Modeler self-check only; the independent review is still to come. Not uploaded.
+- **What:** Fixed the fox's chest, ear shadows and "tiny arms", and added a nape ruff. Built a snowshoe hare and an emperor penguin with the same pipeline, each with its own body plan, palette and rig.
+- **Why:** The round 5 review failed the fox on deformation, and said most causes would repeat on every critter. These three are the first critters a player sees.
+- **Effect:** The chest stays whole with the front legs swung 38 degrees either way. Ears and flippers leave no baked shadow when they move. Feet stay planted when the body tilts. All three are 8,800-9,100 triangles with 1 skin in the GLB, and read in silhouette from the front, side and rear.
+- **Why missed:** The old render set had no joint close-ups and only one rear view. The new close-ups found three further faults on the bunny: a pinched hole behind the thigh, a tail that looked like a cat's head from behind, and wrong-coloured shards on the belly. The shards came from overlapping UVs, which no check measured.
+- **Rule:** Render every joint at its extreme, close up, plus the back and rear three-quarter, before calling a model done. Require zero UV overlap. Bake each moving part's shadow alone.
+
+### UI
+
+Spec items 2, 5 (index) and 6. Captures: `media/cycle5/ui_*.jpg`. New modules in `ReplicatedStorage.Shared`: `UIStyle`, `RevealView`, `InfoLayer`, `IndexPanel`. Saved as place version 51, not published.
+
+**1. Five-tier reveal that survives spam**
+- **What:** T0 is a name and income pop, T1 a 1.5 s card in the lane; neither blocks throwing. T2 is 3 s and a new press skips it once "Tap to continue" shows, at 1 s. T3 is 5 s and T4 is 8 s, both locked. Each tier adds steps, size, edge colour, letterbox and a spelled-out name. Reveals wait for a Yeti raid to end. Full-screen colours only fade, and Roblox's Reduced Motion setting removes the burst, shake and spin.
+- **Why:** any key skipped any reveal, so spamming hid the best moments.
+- **Effect:** with fake server results and E pressed repeatedly, T3 lasted 5.02 s and T4 8.02 s, with 4 presses ignored in each. A T2 ended early on a new press. One real 1 in 182 catch played correctly.
+- **Why it was missed:** the throw key and the skip key were the same input, and no test mashed it during a reveal.
+- **Rule:** test every blocking moment with the main input mashed, and measure how long it stayed up.
+
+**2. Information in the cheapest channel**
+- **What:** range is a blue line on the snow that turns red when a throw falls short. Sales and gifts float beside the cash. Other messages are one small line above THROW that waits for reveals. A "Next: Pine Forest 84/130m" bar shows for 3 s when range grows. At most four rarity words show, never overlapping.
+- **Why:** routine messages were the biggest text on the screen.
+- **Effect:** no routine centre text in the captures, except "Perfect / Good / Weak" for 0.6 s under the charge ring.
+- **Why it was missed:** the old range line was up to 2 studs under the snow. Only its floating label was visible, so nobody noticed the line was gone.
+- **Rule:** put ground markers on the raycast surface, not on a height formula, and look at them from the play camera.
+
+**3. Type**
+- **What:** Montserrat Heavy for verbs, tier words and big numbers; Builder Sans Bold for reading text. Names are in sentence case. World signs changed too.
+- **Why:** one font in all caps for everything read as AI-made.
+- **Effect:** no script mentions Fredoka One. Portrait phone HUD scale went from 0.55 to 0.69.
+- **Why it was missed:** the forced all-caps rule was written for an older font and never revisited.
+- **Rule:** when the font changes, re-check every rule that was written for the old one.
+
+**4. Ring, AUTO, visitor, index**
+- **What:** the ring has a gold Perfect band; five pips on THROW count Perfects; AUTO uses the button art; the visitor is a chip with its real timer. The index shows 60 entries with silhouettes and `Config.entryChance` odds at luck x1, and builds portraits only as rows scroll into view.
+- **Why:** these were plain placeholders, and the index showed 15 cells.
+- **Effect:** seen on phone portrait, phone landscape and 1280x720.
+- **Why it was missed:** touch layouts had never been opened. Roblox's jump button covered UPGRADE, so the HUD now draws above the touch controls.
+- **Rule:** open every layout with touch controls on before calling it done.
+
+**Not done:** "#N this server" in the server line (needs a server count); finished-zone shelf trim; 1.5x and 2x globes on the shelf. **Coded but not seen:** spacing between two cash pops, the UPGRADE breathing, the final position of the range tag, the sky tint on a second player's screen, Reduced Motion. **Not tested:** real touch input, catching a visitor with the new reveal, a reveal queued behind a raid.
+
+
+### Animator
+
+#### Rigged Fox, Bunny and Penguin with bone-driven motion (`Shared.CritterRig`)
+- **What:** the three v3 models replaced the old ones (old ones in `ServerStorage.CrittersV2Backup`). `CritterRig` writes `Bone.Transform` on the client: planted feet with 2-bone IK, spring head/ears/tail/flippers, random phase per critter. `Anim.critters` uses it for models with the `Rigged` attribute; the other 12 keep the bob. Feet stand on raycast terrain heights (cached grid). Finish shells carry their own bones. `CritterDisplay` idles globe critters; the reveal portrait leaps when its colour arrives. Heights: Fox 2.0, Bunny 1.85, Penguin 1.95 studs before lane scale.
+- **Why:** whole-body bobbing read as fake. Foot planting depends on live path speed and snow height, which fixed clips cannot know.
+- **Effect:** seen in play: trot, tail swish, head turns, hops, waddle, flippers out, reveal (Fox, Bunny), shelf globe (Fox), all three finishes. 0 script errors. Planted feet moved about 0.05-0.08 studs/s on average. Fox and Penguin paw height is within about 0.01 m (model scale) of rest on average.
+- **Why it was missed before:** `Config.groundY` was assumed to be the snow surface; the real terrain differs by up to about 2 studs, so paws were buried.
+- **Rule:** measure foot contact against the real terrain, not the formula. Never resize a skinned mesh for squash (`FX.squash` skips rigged models).
+
+**Remains:** near Bunny front paws measured 0.067 m against about 0.03 m at rest (up to 0.16 m), so they may float; the sample may include airborne frames. Golden tint covers the eyes and makes the face murky. Critters still overlap each other in the lane (old path code). **Not checked:** index cells, frozen hold and shiver close up, flinch, thump, stumble, flap, Penguin in a globe or reveal, the real Golden Visitor, frame cost.
+**Media:** `media/cycle5/anim_*_strip.jpg`, `anim_lane.mp4` (both recorded before the terrain-height and ear fixes), `anim_finishes.jpg`, `anim_catch_reveal.jpg`.
+
+### Modeler: Yeti boss and throw deck (logged late, in cycle 6)
+
+- **What:** built the first rigged Yeti (14,666 triangles, 18 joints) with the critter pipeline, and started a modular wooden deck.
+- **Why:** the old boss looked like a plush toy, and the deck was made of Studio Parts that looked like glossy plastic.
+- **Effect:** strong front silhouette and a good roar, but the independent review failed it (7/10): sleepy idle face, smooth chest, shoulder pit, tiny claws. The deck stopped half-finished: flat snow chips, blotchy frost, 5,056 triangles against a limit of 4,000.
+- **Why it was missed:** the Modeler checked the roar, not the idle pose that players see most. The log entry was skipped because the session paused first.
+- **Rule:** judge a boss in its idle pose first. Write the log entry before starting the next model.
+
+## Cycle 6
+
+### Modeler
+
+Self-checked only; an independent reviewer decides. Nothing here has been uploaded or seen in Roblox.
+
+#### Headwear set: scarf, earmuffs, ice crown
+- **What:** three static props (1,436 / 1,464 / 628 triangles) and `fit.json` for Fox, Bunny and Penguin. Files: `exports/headwear_v1/`, renders: `media/models/headwear_v1/`.
+- **Why:** rarity needs a layer that shows in the silhouette, not only in the colour.
+- **Effect:** all nine pairings checked at rest and in four extreme head or ear poses each. The crown reads at 150 px on snow. Rebuilding placements from the JSON and the GLBs matches Blender to under 0.001 mm.
+- **Why it was missed:** the first earmuffs were balls with spikes and read as sea urchins; the first crown was pale and small on snow. Both looked fine alone and failed on the critter.
+- **Rule:** judge a worn prop on the model at 150 px before polishing it. Fluff is overlapping locks lying along the surface, not spikes pointing out. Give fit data for the MeshPart's bounding-box centre, because that is its pivot in Roblox.
+
+#### Throw deck finished
+- **What:** two 8 x 8 modules (2,986 and 2,902 triangles) and an edge (1,410). Drift rims are painted as the boards below; frost gathers round drifts.
+- **Why:** snow looked like flat chips, frost was spread evenly, and the pattern repeated.
+- **Effect:** no visible snow rim in the close-up. Laid like a chessboard, the same module is never next to itself, but the repeat can still be found from straight above.
+- **Why it was missed:** snow was treated as a separate white object, so it always had a cut edge.
+- **Rule:** anything soft that lies on a surface needs one coverage mask shared by both. A tile with a landmark on it needs a second variant.
+
+#### Yeti V2 (review fixes)
+- **What:** jaw open and angry brow at rest, 6 teeth, larger chest and flank clumps, clavicle bones under a fur mantle, long dark claws on spread fingers, snapped horn, flatter scarf with a two-bone tail, darker belly and cuffs, head forward, 5 ice shards. 14,918 triangles, 22 joints.
+- **Why:** the ranked list in `media/audit/cycle6/Yeti_REVIEW.md`.
+- **Effect:** the idle pose now shows teeth and claws in the 150 px image. Worst edge stretch in the roar is 3.9x. The old roar was not measured again, so there is no exact before figure.
+- **Why it was missed:** flank fur added in the first try touched the arms, fused with them in the remesh and made a web when the arms rose. Only the raised-arm pose showed it.
+- **Rule:** after adding fur near a joint, test the widest pose before painting. Anything closer than one clump width at rest will fuse.
+- **Still visible:** see the Modeler's report: side view is still a column, belly clumps are soft, small pinch on top of the shoulder in the roar, ragged pupil edge close up.
+
+### Gameplay
+
+Fixes the gameplay rows of `media/audit/cycle6/REVIEW.md` and the cold-start reviewer's notes. Captures: `media/cycle6/gp_*.jpg`. New client modules: `Guide` (first minute, which HUD pieces show) and `RaidView` (Yeti attack and win). Saved as version 65, not published. All play was on one simulated desktop client.
+
+**1. A better ball changes the catch**
+- **What:** an unaimed throw takes the nearest critter in the farthest zone in reach (`Config.unaimedScore`, also used by AUTO). It ignores species and value. Holding on a target past 120 m flies the camera out to it and stays until the ball lands.
+- **Why:** the default was the nearest critter, so the top ball caught first-zone animals 12 times out of 12.
+- **Effect:** with the top ball, 5 of 5 logged unaimed catches were Yeti Summit animals, at 644-758 m.
+- **Why it was missed:** "never the best by default" was written as "nearest", and nobody tested the default with a late-game ball.
+- **Rule:** test every default at the first and the last upgrade. If the catch is the same, the upgrade is not real.
+
+**2. First minute as server steps**
+- **What:** aim, release, payoff, upgrade, why, done (`Config.Tutorial`). The first critter ambles close by, the ring fills at half speed, and a weak throw misses with "Too early" or "Too late". After 3 misses any throw lands. Shop, Index, Gift, Auto, pips and timers each appear when they matter; pips, Auto, the first blizzard and the Yeti get one line of explanation.
+- **Why:** the cold-start reviewer knew to hold THROW but not why, and later saw three instructions at once.
+- **Effect:** played through with real key presses, including the 3-miss path. One instruction shows at a time, with its reason.
+- **Why it was missed:** testers already knew the game.
+- **Rule:** each step needs a timeout or a free pass on the server, and its text must say what the player gets.
+
+**3. Goals never block**
+- **What:** goal progress is read from the save, so a goal already met pays at once. The shelf goal is a 3 s camera glance (12 s limit). The Yeti goal shows only from 40 s before a raid until the fight ends. The "Expand your shelf" goal waits until the shelf is full and is bought by tapping the goal chip. Only the sign on the player's side stays, ground arrows are off on the deck, and empty plots have no label.
+- **Why:** goals counted only while on screen, so earlier Uncommon catches were ignored.
+- **Effect:** the starter fox (Rare) now completes "Catch an Uncommon!" immediately. Tapping the chip to buy shelf space was not tested.
+- **Why it was missed:** quests were tested in order, by someone doing exactly what they asked.
+- **Rule:** a goal is a question about the save, not a counter that starts when the text appears.
+
+**4. Luckiest catches board**
+- **What:** renamed from "Top catches"; each row leads with the real odds. The starter fox fills a free row as "First catch", with no number.
+- **Why:** it already sorted by rolled odds and left out the gifted fox, which looked like a bug.
+- **Effect:** the fox row was read from the live board. Not looked at in a capture.
+- **Why it was missed:** the rule was right, so nobody read the board as a player.
+- **Rule:** show the number a list is sorted by first.
+
+**5. Raid**
+- **What:** every 6.5 s the Yeti winds up for 2.6 s. A Good or Perfect hit staggers it for double damage; otherwise players who did not hit cannot throw for 1.5 s. A win gets 6 s of screen with the cash and the free globe, and reveals wait until it ends. One hit is enough to share a win.
+- **Why:** there was no threat, and a queued reveal covered the defeat.
+- **Effect:** one full win with the Avalanche Orb took about 35 s with some pauses in input. The queued reveal started 6.4 s after the defeat. The last check found that winners with under 3 hits got nothing; fixed and seen.
+- **Why it was missed:** raids were checked for damage and reward, not for what is on screen at the end.
+- **Rule:** test a win with one hit, and with a reveal queued.
+
+**6. Ring and reason at the target**
+- **What:** the ring is drawn on the critter, or beside the Yeti. "Too early", "Too late" and "Too far" appear at the target.
+- **Why:** the ring sat mid-screen and covered THROW on phones.
+- **Effect:** seen on a near target, a far target and in a raid. "Too far", phone sizes, touch and gamepad were not checked.
+- **Why it was missed:** the ring was placed once, for one window size.
+- **Rule:** feedback about a target belongs on the target.
+
+**7. Balance**
+- **What:** weak throws reach 85% of range (was 60%). Avalanche costs 5B (was 8B). Yeti damage for a Perfect is 3 (was 4), and its HP is 40 per ball tier.
+- **Why:** at 60% a tapper never reached the newest zone, and each zone pays about 10 times the last.
+- **Effect:** live runs, one each, same bot:
+
+| Run | Spam $/s at the end | Perfect $/s | Ratio | Ratio of total earned |
+|---|---|---|---|---|
+| 60 s | 108 | 776 (with a 1 in 3,030 catch) | 7.2x | 2.6x |
+| 120 s | 3,208 | 5,768 | 1.8x | 4.9x |
+
+  Sim medians (`sims/econ_sim_cycle6_results.txt`, 15 runs): total earned 2.9x, 2.3x and 2.5x at 1, 2 and 10 minutes. Longest purchase gap for the half-Perfect player: 25.4 -> 17.5 minutes. **The 2.5-3.5x target is not confirmed live.** In the sim, fast tapping also out-earns a relaxed player who throws every 3.5 s, so calm play needs a reason of its own.
+- **Why it was missed:** the old sim let unaimed throws reach 6 m further than the game does. A live run exposed it.
+- **Rule:** compare the sim's catches per zone with a live run before using its ratios. One 60 s run mostly measures when a zone was crossed.
+
+**8. Script error in shelf globes (review row 20)**
+- **What:** `CritterDisplay` retries until the bones have arrived.
+- **Why:** the globe's tag can reach the client before its bones.
+- **Effect:** about 20 errors across the two 60 s runs before, none in the two 120 s runs after.
+- **Why it was missed:** it needs many globe rebuilds in a short time.
+- **Rule:** read the console after a spam run, not only after a careful one.
+
+**Not done:** critter spacing (row 12), blank painted plot signs (row 18), faster T2 reveals for spam (row 14).
+
+### Animator
+
+Evidence: `games/snowball-for-yetis/media/cycle6/an_*.jpg`. Tested in Studio on a fresh profile. An independent reviewer has not judged it yet.
+
+**1. The new Yeti in the raid (review rows 2, 3, 10, 17)**
+- **What:** YetiV2 (22 joints) replaces the old boss. `Shared.YetiRig` drives every joint with springs: idle, roar, wind-up with the snowball growing in its palm, strike, stagger, and a belly-flop toward the win camera. Recoil scales with Weak, Good and Perfect. The old model is `ServerStorage.GiantYeti_v1_backup`.
+- **Why:** the old boss was a stiff mesh that slid and tilted, so the raid had no readable attack.
+- **Effect:** every pose was seen in play and the console stayed empty. Stagger and defeat were forced through workspace attributes. One real Perfect hit was seen; a raid won by real hits was not.
+- **Why it was missed:** the old boss had no joints, so it was only ever judged standing still.
+- **Rule:** preview each pose from the camera the player will have. The first topple fell backward and hid the face from every angle.
+
+**2. Five reveal events instead of one template (rows 4, 5, 19)**
+- **What:** T2 is a gold medal over the bright lane (1.7 s, 2.4 s for a first-of-its-kind catch; a new press skips after 0.7 s). T3 is a dark stage where the critter drops into a spotlight (5 s, locked). T4 is lights out, a climbing number, then a giant landing in the lane under an aurora (8 s, locked). Other players see the giant and the aurora. Backgrounds use `ScreenInsets.None`; text stays in the safe area.
+- **Why:** T2 to T4 were one card in new colours, and T2 was the loudest.
+- **Effect:** all five seen in play with test results sent from the server, T3 and T4 also on a simulated iPhone 17 Pro. A real roll also gave a T3 ("COLOSSAL FROSTED SNOW BUNNY", 1 in 1,429). The other player's view was tested with a fake feed message, not a second client. The T2 share of a 2 minute run was not measured again.
+- **Why it was missed:** each tier was checked alone, never side by side.
+- **Rule:** judge tiers as a strip with the sound off. Each one should differ in what happens, not in its colour.
+
+**3. Size and finish (row 7)**
+- **What:** 45 baked textures (15 critters x Golden, Frosted, Aurora; `art_src/finish_textures.py`) replace the tinted shells. Headlines carry size and finish. The critter grows to its real size in the lane, and from Huge up a Normal one stands beside it. Globes are 0.98 scale (was 1.25) with clearer glass, and size shows inside the dome.
+- **Why:** the shell painted over the eyes and turned gold into beige.
+- **Effect:** faces stay readable in all three finishes, and globes fit under the planks. The 45 textures (512 px) add to the download; phone memory was not measured.
+- **Why it was missed:** finishes were approved on the shell's colour value, not on a face.
+- **Rule:** recolour with a brightness ramp, not an overlay. Shading and eyes survive because dark stays dark and light stays light.
+
+**4. Weak, Good, Perfect (row 10)**
+- **What:** new `ThrowPose`: the arm cocks back and the ball in the hand grows with the charge, gold at Perfect. The ball size, trail, burst, hit-stop (0 / 0.05 / 0.11 s) and shake differ by quality, in the lane and on the Yeti.
+- **Why:** all three landed with the same puff, and the body never moved.
+- **Effect:** all three seen in play, with the ring slowed to 4-5 s so the test could hit each window. Perfect is clearly bigger. Weak and Good contacts are still close, because the coin burst covers both.
+- **Why it was missed:** the landing code was never told the release quality.
+- **Rule:** pass the quality all the way to the contact frame.
+
+**Open:** "+$" covers the Yeti's chin on the win shot; on narrow windows the cash chip hides the thrower's wind-up; the Aurora finish is multicoloured but does not shift over time; pop-up words ("KAPOW!") do not appear in Studio captures although the labels exist, so check them on a device; Reduced Motion was coded but not tested.
+
+## Cycle 7
+
+### Modeler: animals that read on snow (critters_v4)
+
+Self-checked only; an independent reviewer decides. Nothing here has been uploaded or seen in Roblox.
+
+#### Play-distance test comes first
+- **What:** `exports/critters_v4/readtest.py` renders each animal on snow, at dusk and in overbright light, from four sides, at 110 px (aimed) and 48 px (in a row). It measures the colour difference between coat and snow, how much of the side view is lost into the snow, and the visible eye area.
+- **Why:** the comparison grade said our animals were white lumps with no face.
+- **Effect:** it reproduced the complaint: in bright light the old fox had a colour difference of 0 and 88% of its side view was lost. Sheets: `media/models/critters_v4/readtest_before_sheet.png` and `readtest_after_sheet.png`.
+- **Why it was missed:** models were approved at 512 px on a blue-grey floor. The snow thumbnail was 150 px in soft light and was never measured.
+- **Rule:** run `readtest` before the first paint review and after every change. The bright row decides.
+
+#### Arctic Fox recoloured; Bunny and Penguin adjusted
+- **What:** the fox has a frost-blue coat, indigo points, a cream mask and larger eyes turned outward. Bunny has a deeper coat and Penguin a warmer, outlined belly; both have eyes turned further outward. Bone names and rest poses are identical to v3.
+- **Why:** pale fur on pale ground, and eyes that faced forward only, so the side view had no face.
+- **Effect:** side view lost in bright light: fox 88% to 12%, bunny 30% to 18%, penguin 14% to 12%. Visible eye area from the side: fox 107 to 167 px, bunny 107 to 134, penguin 82 to 109.
+- **Why it was missed:** "arctic fox" was taken to mean white.
+- **Rule:** no pale colour on the outline of a snow animal. Pale areas sit inside a darker border, including the bridge of the muzzle.
+
+#### Owl, Seal, Reindeer and Lynx rebuilt with the rigged recipe
+- **What:** furious short Owl (0.50 m), laughing low Seal (0.43 m), shy tall Reindeer (0.86 m), smug Lynx in a play-bow (0.56 m). 8,720 to 9,500 triangles and 7 to 16 bones.
+- **Why:** the first three shared one height and one expression.
+- **Effect:** four new heights, poses and moods. Painted eyelids (`lid` in `paint_eyes`) carry most of the mood.
+- **Why it was missed:** the recipe had one eye painting for every species.
+- **Rule:** choose height, pose, mood and one want-feature before modelling, and compare them with the animals already made.
+
+#### Found only by the play-size sheet
+- **What:** the seal's raised tail looked like ears from the front, the lynx's tail like a third ear, and pale muzzles vanished so the nose floated. All three were changed.
+- **Why:** the game camera looks down slightly, so anything high at the back shows above the head.
+- **Effect:** tails now sit below or behind the head, and muzzles have a coat-coloured bridge.
+- **Why it was missed:** close-up front renders use a lower camera.
+- **Rule:** check the front view from the game's camera height before painting.
+
+#### Process
+- **What:** one delivery round had to be repeated. Blender will not save over a file it has appended from, and new textures had landed on older meshes.
+- **Why:** the test appends from the `.blend` files, and textures were stored outside them.
+- **Effect:** textures are now packed into each `.blend`.
+- **Why it was missed:** the test was first used only on v3 files.
+- **Rule:** open `stage.blend` before building, and reopen it after `readtest`. Build at most two animals per call: three passed the 180 s limit, although Blender did finish.
+
+**Open:** real game light is untested; headwear was not refitted to v4; Penguin's lit belly edge still clips to white in bright light; small neck creases show at extreme head turns.
+
+### Modeler: one fox to set the style (critters_v5)
+Score pending: an independent reviewer grades it. Sheets: `media/models/critters_v5/`. Rules: `exports/critters_v5/STYLE.md`.
+
+#### Shape chosen before paint
+- **What:** three untextured variants (plume tail, giant ears, snowball) compared as silhouettes. The plume tail won. The head is now 58% of the height to the crown, with no neck and stub legs.
+- **Why:** the v4 review found small, realistic bodies where live pets are one bold shape.
+- **Effect:** the tail, the fox's best feature, now shows from front, side and rear.
+- **Why it was missed before:** v3 and v4 refined one body plan and never compared alternatives.
+- **Rule:** compare three flat shapes first. Reject any that read as another animal.
+
+#### Simple face, flat colours
+- **What:** plain ink eyes with two highlights, a lopsided grin with one fang, and white, blue and pink with hard edges. Rings, irises, brows, blush and gradients are gone.
+- **Why:** the shared painted eye and airbrushed edges were the clearest AI tells.
+- **Effect:** in our own side-by-side the face still reads at 50 px. Eyes and mouth were enlarged after the first comparison.
+- **Why it was missed before:** detail was judged in close-up, where more looked better.
+- **Rule:** judge the face at 50 px beside live pets before adding anything.
+
+#### White animal on white snow
+- **What:** the blue hood now runs down behind the cheeks, and the coat is slightly icier.
+- **Why:** in the first paint the cheeks and body vanished in bright light.
+- **Effect:** side-view area close to the snow colour fell from 45% to 25% in normal light and from 58% to 48% in bright light. The face outline now holds; the body and lower tail still wash out in bright light.
+- **Why it was missed before:** v3 was all pale and v4 solved it by dropping white. Neither tried a dark rim around a white face.
+- **Rule:** give pale animals a dark rim behind the face, and dark feet.
+
+#### Head and tail as separate shells
+- **What:** head and tail are closed shells set into the body.
+- **Why:** v3 and v4 creased at the neck.
+- **Effect:** 45-degree head turns show no stretching.
+- **Why it was missed before:** one continuous skin was treated as a quality goal.
+- **Rule:** separate the parts that turn a lot; blend only legs into the body.
+
+**Open:** not tested in Roblox light; v3 tail animations need re-authoring for the new rest pose; headwear not refitted.
+
+### Modeler: fox v5b after the 64/100 review
+v5 failed (pass is 70). v5b awaits re-review. Sheet: `media/models/critters_v5/05_v5_vs_v5b_bright_snow.png`.
+
+#### Connected on bright snow
+- **What:** blue now runs unbroken from crown to back to the tail's outer edge. Body, tail stem, chin and muzzle top are mid ice blue; white stays on the face and chest.
+- **Why:** on bright snow the tail tip floated and the muzzle vanished.
+- **Effect:** side-view area close to the snow colour fell from 48% to 25% in bright light and from 25% to 9% in normal light.
+- **Why it was missed before:** v5's bright row showed it. I logged it as a worst case instead of a fail.
+- **Rule:** a part that floats in any test row is a fail.
+
+#### Fox, not husky
+- **What:** wedge face, slimmer and longer muzzle, curved hairline, one thick tuft per cheek, white-blue nape points.
+- **Why:** the cap, forehead point and blunt muzzle were husky markings.
+- **Effect:** the side silhouette now has a clear fox snout.
+- **Why it was missed before:** I checked "does it look good", not "which other animal has these marks".
+- **Rule:** name the nearest wrong animal and remove its marks.
+
+#### Chest tuft, joined tail, curls
+- **What:** a three-point chest tuft, a tail fused into the rump and three tail curls.
+- **Why:** the body was a bare tube, the tail root pinched and head-up opened a gap.
+- **Effect:** the gap is covered at 22 degrees up and the root pinch is gone.
+- **Why it was missed before:** head-up was not in the pose list. It is now.
+- **Rule:** test each joint in both directions.
+
+#### Scrambled texture in the delivered v5 GLB
+- **What:** v5's `ArcticFox.glb` and `.blend` hold an old texture on newer geometry. A repaired copy is `ArcticFox_v5_texture_fixed.glb`.
+- **Why:** a packed image keeps its old pixels after a rebuild, and the exporter used those.
+- **Effect:** export now stops if the GLB's texture differs from the PNG. v5b matches exactly.
+- **Why it was missed before:** renders used the live image, and the GLB check read only counts and names.
+- **Rule:** check the exported file itself, including its texture.
+
+#### Style guide split
+- **What:** STYLE.md now has short shared rules plus a brief for each animal.
+- **Why:** the first version described the fox as if it were the rules, and would have made one animal in costumes.
+- **Effect:** each brief has its own body, palette, markings, expression and feature. None of the six is tested yet.
+- **Why it was missed before:** it was written from a single example.
+- **Rule:** a shared rule must make sense for a penguin as well as a fox.
+
+**Open:** not tested in Roblox light; the white face still blends into bright snow between eye and cheek in side view; legs still bunch in very wide steps; tail animations and headwear need refitting.
+
+## Cycle 8: gameplay, "Ride the throw"
+
+#### Gate choice
+- **What:** three gates with the prize critter, lift side and rock count. Click, tap, D-pad or walk in front to choose. Hitboxes are thin and fit the gate.
+- **Why:** the first throw had no choice, and a click in the sky could change it.
+- **Effect:** 12 of 12 mouse throws and 11 of 11 touch throws used the gold gate. Choosing by walking was changed twice and is NOT confirmed by a live test.
+- **Why it was missed before:** only clicks on the gate itself were tested.
+- **Rule:** test input on the target, beside it, behind it, and let go over something else.
+
+#### Pack, buddy and real odds
+- **What:** Light, Normal and Heavy steps that never swing back, three buddies from the first throw, and luck fixed when packing starts.
+- **Why:** the player must control the prep and luck the result.
+- **Effect:** 10,000 rolls at each of 8 luck levels were within 0.91 points of the displayed table.
+- **Why it was missed before:** the greybox never compared the display with the server roll.
+- **Rule:** the display and the roll call the same function, and a test rolls it.
+
+#### Finish for every critter, best last
+- **What:** every critter in the haul rolls a finish. Cash is credited after the last one opens.
+- **Why:** luck touched one critter per run.
+- **Effect:** no total leaks early. Finishes still explain only about 0.6-0.8 as much of the pay spread as haul size, so that target FAILS.
+- **Why it was missed before:** nobody had measured skill against luck.
+- **Rule:** split pay variance into skill and luck in the simulator before tuning.
+
+#### Pens, buddy, sell and upgrades
+- **What:** the best catch goes to a chosen pen, becomes a buddy or is sold. Upgrades change the next run.
+- **Why:** cash had nothing to buy.
+- **Effect:** first buy at 26-48 s in simulation. The longest wait between buys was over 4 minutes in 3 of 8 sessions, so that target is a partial FAIL. Progress is not saved.
+- **Why it was missed before:** no economy simulation existed for Ride.
+- **Rule:** simulate 25 minutes before calling an economy even.
+
+#### Boost lost with the ball
+- **What:** the next-throw luck boost comes back if the ball is lost.
+- **Why:** it was used up without any roll.
+- **Effect:** the server test confirms it returns after a loss and is used on a bank.
+- **Why it was missed before:** boosts were only checked on runs that banked.
+- **Rule:** test every paid effect on the failure path too.
+
+#### Classic leaking into Ride
+- **What:** Classic's blizzard, raid and screens stay hidden, and clicks no longer start Classic throws.
+- **Why:** Classic listens to the raw mouse and turns its own screens back on.
+- **Effect:** with a forced blizzard, no Classic screen showed and the one click tested sent 0 Classic throws. Ride, Classic, Roll and back worked once each.
+- **Why it was missed before:** screens were hidden once and not watched.
+- **Rule:** when hiding a system, stop its input as well as its display.
+
+#### A black view that was not a bug
+- **What:** late captures had no 3D world and key input failed.
+- **Why:** the owner had minimised Studio and it ran at about 1 frame per second.
+- **Effect:** server checks moved to a harness that runs the real server module with stand-in players (34 checks passed). Window checks stayed not run.
+- **Why it was missed before:** I looked for a game fault before checking the window.
+- **Rule:** check that Studio is visible before trusting a capture or a failed input.
+
+## Cycle 8: Ride UI and paid items
+
+Not playtested and not seen on screen: the owner's Roblox player was open and Studio was minimised the whole time. "Checked" below means the real RideServer, RideClient and shop code ran together in Edit mode with a stand-in player, stand-in remotes and a stand-in Marketplace, on a virtual clock.
+
+#### Prep screen
+- **What:** one title and one reason line, buddy or pack cards with the selected one lit, an odds strip that shows "20% > 27%" when a choice changes it, and THROW as the largest button. Yard labels stay off in the first lesson.
+- **Why:** the choices were small text boxes among about 15 equal labels.
+- **Effect:** checked at 1280x662, 844x332, 390x745 and 360x580 usable pixels: no overlaps left. Looks are unseen.
+- **Why it was missed before:** the greybox put every fact on screen at once.
+- **Rule:** per screen, name the one thing to press and measure that it is the largest.
+
+#### Ride and payoff
+- **What:** haul, multiplier and lift bar at the top. BANK and STAY OUT stand on the side you steer to, and the one your line leads to is lit. In the payoff, one row of five, prices in the snow at their feet, and the finish with its real chance at the top.
+- **Why:** the choice was a two-line sentence, and prices covered the faces of the row behind.
+- **Effect:** rides reached the choice, bank, loss and keep screens at three sizes without overlaps. Whether labels in the 3D world cover anything is unseen.
+- **Why it was missed before:** only the HUD was checked, not labels against the models behind them.
+- **Rule:** a label belongs under its subject when another subject can stand behind it.
+
+#### Paid items and receipts
+- **What:** RideShopConfig (all items, ids 0), RideShop (server), RideShopUI (rail, one offer, one panel with full odds). Receipt order: deliver, record, confirm. Unused paid boosts are saved, and an unfinished ride gives them back on leaving. Passes are re-applied from ownership.
+- **Why:** there were no paid items, and Ride progress is not saved.
+- **Effect:** checked: repeated receipt not doubled, store failure not confirmed, second luck and raid receipts wait, boosts return after leaving, restricted players get no luck items, id 0 sells nothing live. No real or Studio purchase prompt was tested.
+- **Why it was missed before:** grants were tested alone, not with failures around them.
+- **Rule:** test every receipt twice, with the store down, and with the player leaving mid-ride.
+
+#### A throw nobody asked for
+- **What:** holding a gate now packs only if that gate was already chosen, after 0.4 s instead of 0.25 s. Losing window focus cancels it, and throwing unlocks 0.6 s after a ride.
+- **Why:** a click that only picked a gate threw a Light ball if it lasted over 0.25 s. At the 1 frame per second of a minimised Studio, any click could.
+- **Effect:** a long press that only picks a gate no longer throws (checked). This is the likely cause of the logged throw, not a proven one.
+- **Why it was missed before:** click tests were short and ran at full frame rate.
+- **Rule:** one press does one thing. Picking and starting need separate presses.
+
+### Coordinator: fresh new-player review (Cycle 8, v99)
+- **What:** a reviewer with no project knowledge played first and read the rubric later. Overall 36 (Loop 40, Models 36, World 8 as placeholder, UI 44, Feel 32).
+- **Why:** the user asked for a reviewer who plays as someone who just started and catches gameplay bugs.
+- **Effect:** it reproduced the unasked throw two ways, found that steering is never taught, that the first four rides paid $0, and that a 129 Robux item didn't let the player keep the critter.
+- **Why missed before:** the builders tested with scripts and already knew the controls. The server tests passed 34 of 34 while a first-time player earned nothing.
+- **Rule:** a feature isn't done when its tests pass. Have someone new play it, and check the first reward arrives on the first or second try. For every paid item, follow it to the end: does the player still have what they paid for?
+
+## Cycle 9
+
+### Environment Modeler: ride kit v1
+
+Seen only in Blender, not yet in Roblox or on a phone. Files: `exports/ride_kit_v1/` (start with `KIT_SPEC.md`), renders in `media/models/ride_kit_v1/`.
+
+#### A kit to replace the flat blocks
+- **What:** 22 pieces: gate, pen, upgrade stand, lift and landing pad, three rocks, log, three trees, lamp, hut, ridge, snow track, banks and yard floor. Painted textures are shared between related pieces.
+- **Why:** the new-player review scored the world 8 out of 100 and said it did not read as snow.
+- **Effect:** the four game-camera renders show a village yard, a snow canyon and a green lift visible from the yard. No reviewer has judged it yet.
+- **Why missed before:** the loop was deliberately proven with placeholder blocks first.
+- **Rule:** block out the scene from the real game cameras before modelling any piece.
+
+#### Scene renders found what single-piece renders hid
+- **What:** fixed holes in the yard floor, open bank ends, a lamp in front of a gate, rocks that seemed to hover, and sled lines that jumped where two track variants met.
+- **Why:** each piece looked fine alone.
+- **Effect:** none of these show in the final renders. Two pieces were added for it: the bank end and the yard floor.
+- **Why missed before:** the piece list came from the brief, and nobody had checked how pieces meet.
+- **Rule:** for every tiling piece, render A next to B, the first one and the last one.
+
+#### State shown by a separate plain mesh
+- **What:** gate lights, stand button and stand cloth are separate untextured white meshes.
+- **Why:** Roblox ignores part colour on our textured meshes, so a painted gate could not light up.
+- **Effect:** one colour change should switch a gate between chosen and not chosen. Shown in Blender, untested in Roblox.
+- **Why missed before:** it was recorded in MODELS.md for the Yeti but never turned into a modelling rule.
+- **Rule:** anything that changes colour in play gets its own untextured mesh.
+
+#### Export check by picture
+- **What:** every GLB was re-imported and rendered from the same camera as its source.
+- **Why:** an earlier export was scrambled while its renders looked fine.
+- **Effect:** all 22 match in size and triangles, with no visible pixel difference.
+- **Why missed before:** earlier checks counted triangles and did not look at the texture.
+- **Rule:** compare the re-imported file with the source as images before handing it over.
+
+### Environment Modeler: ride kit v2 (after the independent review)
+
+Blender only, not yet in Roblox. Files: `exports/ride_kit_v2/` (start with `KIT_SPEC.md`). Comparison: `media/models/ride_kit_v2/v1_v2_side_by_side.png`. v2 has not been reviewed yet.
+
+#### The slope was a straight, even corridor
+- **What:** an ice cave with glowing eyes on the left, a crashed gift sled on the right, four bank variants instead of two lookalikes, a cable with gondolas overhead, and trees in clumps.
+- **Why:** the review scored the slope start 56, the lowest view, for even banks and tree rows.
+- **Effect:** each of the four views now has a different landmark. Everything beside the slope measures at least 24 studs from the centre line.
+- **Why missed before:** I checked that the lane read clearly, not whether there was anything to look at.
+- **Rule:** every stretch of a ride needs one thing that appears nowhere else.
+
+#### Copies that looked like copies
+- **What:** three gate toppers on one frame, angled gates, and goods on each stand that show the upgrade it sells. Signs moved above the awnings.
+- **Why:** three identical gates and four identical stands read as AI-made, and awnings shaded the signs.
+- **Effect:** a stand can be told apart without reading its sign.
+- **Why missed before:** I changed only the cloth colour and counted that as variety.
+- **Rule:** vary the silhouette, not just the colour. Judge it in a row of copies.
+
+#### Snow contact
+- **What:** one unbroken drift follows the foot of each changed rock and the log, replacing loose mounds.
+- **Why:** mounds placed beside a rock read as separate discs.
+- **Effect:** no detached clumps on RockA, RockB or the log in close-ups.
+- **Why missed before:** earlier checks viewed rocks on flat ground, not on the slope.
+- **Rule:** build contact snow from the object's own outline, and check it on the real slope.
+
+#### The snowball surface took three tries
+- **What:** bold stripes looked like a marble and broken patches looked like a cow. The kept version is a soft cream and grey-blue swirl.
+- **Why:** a plain white ball vanished into the slope.
+- **Effect:** it stands off the snow in all three ride views. Whether the spin reads needs motion.
+- **Why missed before:** v1 treated the ball as a stand-in, though it fills the middle of the screen all ride.
+- **Rule:** the largest object on screen is never a placeholder.
+
+#### Measuring the lane
+- **What:** measured every side object against the lane edge. The cave stuck out 1.85 studs and was moved.
+- **Why:** the render looked clear.
+- **Effect:** the layout file and the renders now agree.
+- **Why missed before:** I had judged clearance by eye.
+- **Rule:** measure the steering path from the final layout before handing it over.
+
+### Gameplay and UI: fixes from the new-player review
+
+Frames: `games/snowball-for-yetis/media/cycle9/fix_*.jpg`. Economy run: `games/snowball-for-yetis/sims/ride_sim_cycle9.luau`.
+
+#### A throw is one deliberate hold
+- **What:** a press belongs to the screen, finger or key that started it. A hold under 0.35 s packs nothing. Sliding off the button, Q, Backspace or B cancels, and the screen says so. Buttons ignore the second click of a double click after a screen change.
+- **Why:** PEN IT and THROW are the same button in the same place, and release always threw.
+- **Effect:** the old build threw on a 50 ms tap and on a double click of PEN IT. The same steps now throw nothing. Slide-off works with mouse and with simulated touch.
+- **Why it was missed before:** tests pressed each button once, on the right screen, for long enough.
+- **Rule:** test every button with a double click, a tap, a slide-off, and a press held across a screen change.
+
+#### Steering is taught until it is done
+- **What:** A and D keys, or a thumb to drag, stay on screen until the player has steered both ways. The ball rolls slower until then. Only one message shows at a time.
+- **Why:** nothing on the first ride said the ball could be steered.
+- **Effect:** seen on desktop and in both phone orientations. The stick version has not been tested.
+- **Why it was missed before:** the builders and the test bot already knew the controls.
+- **Rule:** a control counts as taught when the player has used it, not when a text has been shown.
+
+#### The first ride always pays
+- **What:** on ride 1 the ball cannot break, no critters fall off, the lift is as wide as the slope, and $20 is added. Rides 2 to 4 have fewer rocks and a wide lift, but a broken ball loses the haul.
+- **Why:** the reviewer earned $0 on four rides. With the old build I got $0, $0 and $4.
+- **Effect:** no simulated first ride paid $0, including a player who never steers. First rides I played paid between $28 and $476, counting the critter offered to keep.
+- **Why it was missed before:** the test bot steered well from the first second.
+- **Rule:** every economy run includes a player who does nothing.
+
+#### Shorter waits between upgrades
+- **What:** lower prices (the first is $40), and a repeatable upgrade, TOP PRICES: +10% cash per level.
+- **Why:** the first upgrade cost $120, and late players ran out of things to buy.
+- **Effect:** 100 simulated 30-minute sessions per skill level, saved as place version 114. First purchase, median and worst: weak 36 and 92 s, mid 34 and 35 s, good 32 and 33 s. Longest wait in a session, median and worst: weak 160 and 228 s, mid 144 and 215 s, good 139 and 195 s. A player who never steers still waits up to 752 s. In my own play the first purchase came 38 s after joining.
+- **Why it was missed before:** averages were reported, not the worst case.
+- **Rule:** report the median and the worst gap for each skill level.
+
+#### Paid items followed to the end
+- **What:** the golden visitor never falls off and is offered first, followed by the best other catch. Raid dodges count as they happen, and winning pays cash plus x2 luck. Upgrades can be bought with Robux at three prices, and the levels are kept.
+- **Why:** a caught visitor was turned into cash, and nobody had seen the raid prize.
+- **Effect:** all items except Lucky Snowball and the large upgrade were delivered in Studio and checked in the server log. Tough Snowball, Extra Pen and Blizzard were bought through the shop panel, the rest through test triggers. The visitor was penned at $1.40/s with x2 Cash on. The raid paid $1,280 and x2 luck. The raid's x2 luck survived a lost ride. Lucky Snowball (x5), the large upgrade, real purchases and saving across servers are untested.
+- **Why it was missed before:** tests stopped at "granted" and never checked what the player ended up with.
+- **Rule:** a paid item passes only when the promised thing is seen in the player's hands.
+
+#### Phones and covered text
+- **What:** upright phones get their own camera and layout. Details for the chosen gate moved to one readable line. The shop tiles start below the last event line. Roblox's player list is hidden in Ride. The payout headline counts only cash received.
+- **Why:** tiles covered gate names, messages piled up, and event text covered Passes.
+- **Effect:** a full touch cycle upright on a simulated iPhone 13 had no overlaps, with three events running.
+- **Why it was missed before:** screenshots leave out Roblox's own interface. The player list covering Passes showed up only by chance, while Studio was minimised.
+- **Rule:** list Roblox's own interface (player list, chat, jump button) in every layout check.
+
+#### Smaller fixes
+- **What:** the YetiRig:107 error, three different critters on the gates, a visible buddy, a star on wanted critters beside the green or red ring, zone and lift signs apart, no walking after a ride until the key is let go, a SPACE label on HOP, and no reaction from upgrade pads that are still hidden.
+- **Why:** review findings, plus three found while retesting.
+- **Effect:** no script errors in a session of almost six minutes, or when the Yeti's wind-up was forced while he slept.
+- **Why it was missed before:** the error came from Classic code running in the background of Ride.
+- **Rule:** read the error log at the end of every play session, not only after a visible fault.

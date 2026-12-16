@@ -31,8 +31,10 @@ Reusable **mechanics**: how each works, why, how to build it in Roblox.
 - [[Percent Complete Meter]]: A big on-screen percentage of how much of the current space or task is done. It turns any chore into a countdown.
 - [[Plus One Per Action]]: Every click or second adds +1 to a stat that drives everything, the simplest possible progression engine.
 - [[Public Status Displays]]: Make every player's progress visible to others in the world: billboards, giant trophies, counts over heads.
+- [[Rarity Presentation Ladder]]: Each tier adds one new thing to the reveal, and the top tier changes the whole world.
 - [[Rebirth and Prestige]]: Voluntarily reset your progress in exchange for a permanent multiplier. It restarts the fun early game at higher speed.
 - [[Resource Constraints]]: Secondary limits such as power, heat, space or RAM that make upgrading a light puzzle instead of just "buy the next one".
+- [[Skill Beat per Cycle]]: One small moment per loop the player can do well or badly, so spamming isn't the best strategy.
 - [[Social Growth Hooks]]: Built-in reasons for players to bring others or engage with the game's community: likes, group joins, invites, codes.
 - [[Sorting Rules]]: Adding a simple rule about *where* things go (bin types, colours, categories) to a collect loop.
 - [[Steal and Defend]]: Other players (or guardians) can take what you're carrying or what sits in your base, which makes ownership exciting and social.

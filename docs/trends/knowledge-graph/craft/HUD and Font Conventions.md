@@ -35,6 +35,11 @@ Built-in families present in the client [LOCAL]: FredokaOne, LuckiestGuy, Banger
 | Body, lists, odds | **BuilderSans Extra Bold** | Roblox's platform font; good digits at small sizes. Grow a Garden rows use a plain bold sans with a stroke [OBS]. |
 | Avoid | **Gotham / GothamBlack, Arial** | Deprecated; remapped to Montserrat / Arimo. [forum](https://devforum.roblox.com/t/introducing-builder-font-deprecating-gotham-and-arial/2868222) |
 
+**Update 2026-12-15 [OBS]**, matched against Roblox's own font files (`games/snowball-for-yetis/media/refs/fonts/font_match_sheet.jpg`):
+- **Fredoka One:** Snipe For Animals, Chop a Tree and Grow an Egg, Cast For Sea Monsters (HUD).
+- **Montserrat Black:** Throw An Egg Into Space, Be a Sniper, Cast For Sea Monsters (reveal cards).
+- Fredoka One is not an AI tell by itself. Using it for every size, in all caps, is. **Our choice:** Montserrat Heavy for display, Builder Sans for lists.
+
 PS99 / Adopt Me exact fonts are **not documented publicly**, so treat any claim about them as unverified.
 
 ## "Sticker text" recipe

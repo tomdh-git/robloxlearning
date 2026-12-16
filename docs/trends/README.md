@@ -38,6 +38,7 @@ Tip: opening **`docs/trends/`** itself as the Obsidian vault also resolves the `
 | Date | Focus | Report | Played hands-on | Games in data |
 |---|---|---|---|---|
 | 2026-12-13 | Short-session ("cash grab") games | [2026-12-13_short-session-trends.md](2026-12-13_short-session-trends.md) | Clean The Ballpit, Snipe For Animals, Steal An Egg, IT HELPS YOU CLEAN, Build an AI, +1 Heat a Knife (+ Burn Every Pixel inspected) | 73 |
+| 2026-12-15 | Full loop (1/10/60 min) of five live throw, shoot and catch games | [../learnings/2026-12-15_live-loop-research.md](../learnings/2026-12-15_live-loop-research.md) | None (video, store pages, public API) | 5 |
 
 ## Conventions
 - ISO dates at the start of dated files.

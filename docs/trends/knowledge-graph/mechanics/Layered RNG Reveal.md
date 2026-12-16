@@ -21,6 +21,7 @@ Each stage is its own [[Reward Prediction Error]] moment. Combining layers creat
 - Make luck a visible, buffable stat (weather, passes, friends).
 
 ## Pitfalls
+- Never let the action key also skip the reveal (see [[Rarity Presentation Ladder]]).
 - Reveal time that can't be skipped becomes a tax. Rarity that is only cosmetic, with no gameplay value, gets ignored. Tie it to income.
 
 ## Seen in
