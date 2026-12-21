@@ -1349,3 +1349,275 @@ Frames: `games/snowball-for-yetis/media/cycle9/fix_*.jpg`. Economy run: `games/s
 - **Effect:** no script errors in a session of almost six minutes, or when the Yeti's wind-up was forced while he slept.
 - **Why it was missed before:** the error came from Classic code running in the background of Ride.
 - **Rule:** read the error log at the end of every play session, not only after a visible fault.
+
+### Character Modeler: snow bunny and penguin chick (v5 family)
+
+Files: `exports/critters_v5/SnowBunny_v5.glb` (9,140 triangles), `PenguinChick_v5.glb` (8,960), nine finish textures, `petlib6.py`. Pictures: `media/models/critters_v5/`. Not yet seen in the game or by an independent reviewer.
+
+#### Two new animals in the fox's style
+- **What:** a low bunny with one ear up and one folded, buck teeth and a lumpy snowball tail; an egg-shaped penguin with wide flippers, a raised beak and a crown tuft.
+- **Why:** the old pair had ringed eyes, soft paint edges and small features, and did not match the new fox.
+- **Effect:** in my own renders each outline reads as its animal in black at 60 px from the front, side and three-quarter view. Colours stay apart from snow, except the bunny's pale tail in the brightest side view.
+- **Why it was missed before:** v4 shared one painted face and realistic proportions across all animals, and nobody compared them as a set.
+- **Rule:** judge each animal in a line-up with the finished ones, in black first.
+
+#### Thin parts disappear when turned
+- **What:** ears were widened by about a quarter and thickened by about a third, and the folded ear now twists toward the front at its tip.
+- **Why:** the first folded ear was a thin hook in three-quarter view.
+- **Effect:** it reads as a broad ear from the front and three-quarter view. From straight behind at an angle it is still narrow.
+- **Why it was missed before:** the shape was planned from the front only.
+- **Rule:** check every flat part from four angles before painting.
+
+#### White on cream vanished
+- **What:** a dark open mouth behind the teeth, and a tan lower half on the tail.
+- **Why:** white teeth on a cream muzzle could not be seen in the line-up.
+- **Effect:** the teeth are clear in close views. At 60 px they still melt into the cream, and the dark mouth corners look like two small fangs. The tail is better, not solved.
+- **Why it was missed before:** it looked fine in the first large render.
+- **Rule:** small pale features need a dark shape directly behind them.
+
+#### Finishes from roles
+- **What:** Frosted, Golden and Aurora textures for all three animals, from the same paint code with other colours. The first Aurora repeated its stripes and looked like camouflage, so it became four wide bands.
+- **Why:** the old finish textures do not fit the new UVs.
+- **Effect:** all four looks can be told apart at 60 px in renders. The fox's repaint differs from its shipped texture by 0.0004, so its finishes fit.
+- **Why it was missed before:** finishes were made per model afterwards, so every new model broke them.
+- **Rule:** write paint by role (coat, light, deep, accent) so each new animal gets its finishes in the same step.
+
+#### Blinking without scaling
+- **What:** closed eyes wait inside the head on their own bones and slide out as the open eyes slide in.
+- **Why:** the fox's eyes are fixed to the head, so it cannot blink or sleep.
+- **Effect:** blink, wink and sleep work in Blender, including from the re-imported GLB. Untested in Roblox.
+- **Why it was missed before:** the rig was planned for walking, not expressions.
+- **Rule:** list the expressions an animal needs before rigging it.
+
+### Character Modeler: v5b/v5d fixes and shared rare add-ons
+Why: the isolated review scored fox 64, penguin 52, bunny 48. Rare versions read as recolours. Not yet reviewed again.
+
+| What | Why | Effect | Why it was missed before | Rule for next time |
+|---|---|---|---|---|
+| Bunny: one round muzzle, two separate teeth in a dark mouth, oval bib under a coat-colour band, one round tail | Teeth read as a fang, bib as a smudge, tail as popcorn | At 60 px the teeth show as a pale pair and the tail shows from the side | Teeth were judged at render size | Model teeth as separate pieces on dark |
+| Bunny: wider hip weights | Skin stretched in the run push | Maximum stretch 6.75 to 3.69. The test pose's lower-leg angle was also cut from 25 to 8 degrees, so weights are only part of this | The first pass accepted the number | Keep the test pose fixed when comparing |
+| Penguin: separate head, closed scarf band, snowflake on the back of the head, three-point crest, fan tail | Back was an empty egg, body one piece | Head, back and tail each read at 60 px | Only the front had a design | Give every rear view one bold mark, clear of the tail |
+| Fox: blue band under the chin, night-sky tail tip, blink bones | Cheeks and chest merged; nothing to show off | Outline unchanged, chin separates | White on white passed in close-up | Put a dark band between two white areas |
+| Eight add-on GLBs and `rare_fitting.json` | Paint alone didn't feel rare | 376-816 triangles per finish; they follow the bones in one test pose | Finishes were planned as textures only | Rare means a new outline |
+| Golden metal maps; Frosted changed from blue to mint | Gold was flat yellow; ice fox looked like the normal fox | Gold reflects; the two foxes no longer share a main colour | Finishes were compared side by side, not against the normal animal | Compare each finish with the normal version first |
+
+Fixes after looking:
+1. Aurora stars and zigzag burned to white on snow: glow cut from 1.6 to 0.55, stronger colours.
+2. Golden set was 1,028 triangles: cut to 816.
+3. The bunny's crown was lost between its ears: moved to the upright ear tip.
+4. Antlers were a single line from the side: swept backward and thickened.
+5. Zigzags lay where nobody could see them, one of them hanging off the fox's tail: turned to face backward.
+
+Still visible: chin icicles on fox and bunny can look like drool; bunny medal sits half hidden; the fox's crown is partly lost between its ears in solid black; Aurora stars are small at 60 px. The penguin's UV layout has one overlapping texel.
+
+Not checked: anything in Roblox (metal, glow and transparency on import), dusk light, full animation clips.
+
+### Character Modeler: reindeer calf, snow owl and add-on corrections
+Not yet reviewed by anyone else.
+
+| What | Why | Effect | Why it was missed before | Rule for next time |
+|---|---|---|---|---|
+| Chin icicles removed from fox and bunny; fox gets a cluster on one cheek | They read as drool | Mouths are clean | The design said "under the chin" and I followed it after noticing the problem | Nothing hangs from a mouth |
+| Fox crown on one ear; bunny medal in front of the chest; stars 1.4x bigger | Crown was lost between the ears, medal hidden, stars tiny | All three show at 60 px or in the family sheet | Fitted by position, not by outline | Check each add-on in solid black |
+| Reindeer calf, 9,440 triangles: teal antlers in bloom, dark matte nose | New animal, must not read as Rudolph | Antlers and blossoms show front and back | New work | Name the one feature before modelling |
+| Owl, 9,040 triangles: folded wings open to show giant golden eyes; second face on the back of the head | New animal, wings must open wide | 0.79 m span, no stretching in the wing poses | New work | Build the open pose as a calculated rotation, not by eye |
+
+Fixes after looking:
+1. Owl chest bars looked like a rib cage: changed to pale wavy lines.
+2. The owl's first wings were too short when open: rebuilt along a backward diagonal.
+3. A dark spot on the owl's back came from the tail paint reaching too high: limited by height.
+4. The reindeer's blossoms only showed from the front: two added behind.
+5. Aurora stars on the reindeer's blossoms were cluttered: moved to the antler tips.
+
+Still visible: the reindeer looks smaller than the others because its antlers count toward the shared 0.56 m height; its foreleg creases against the chest ruff in the run pose; Aurora changes it least of the five in solid black; the Frosted penguin still has icicles under its beak; folded, the owl's wing eyes barely show.
+
+Not checked: Roblox import, dusk light, full animation clips.
+
+## Cycle 9 (simple build): words and choices removed
+- **What:** rules (bigger ball always better, no buddy, no Wanted, auto hop/dash, auto-sorted haul, one event, one upgrade at a time), then home, ride and shop screens cut to a goal button, one HOLD button, a clover, a SHOP tile and short signs.
+- **Why:** the owner said there were too many words and too many things to figure out. Words per screen (counter): home first screen about 85 to 9, holding about 87 to about 9, ride about 23 to 3, after-haul about 50 to 16.
+- **Effect:** 3 rides with real keys, a 50 ms tap, a double click and a slide-off gave 1 throw (the asked one) and cancels only; shown and rolled odds match over 10,000 rolls with and without the lucky gate. Costs went x0.7 so the sim passes on median; the weak worst case (340 s longest gap) still fails the 240 s target.
+- **Why it was missed before:** every new mechanic added a label, and nothing counted words.
+- **Rule for next time:** keep the temporary word counter running during every UI change and hold each screen to its budget before adding a feature. Check arrow directions in a capture (the steering arrows shipped pointing the wrong way and were fixed late, not re-captured).
+
+## Cycle 9 (finish pass, builder agent)
+
+- Ball looked see-through. What: RideClient.makeBall now finds the kit mesh recursively (`FindFirstChildWhichIsA("MeshPart", true)`), then sets colour, outline, lumps, contact shadow. Why: the old non-recursive search returned nil, so the greybox sphere was used as "the snowball". Effect: solid white ball with blue outline and lumps seen in play. Why missed: earlier checks looked at kit pieces in isolation, never at which object the client actually drew. Rule: after wiring a kit piece, print the class and name of the object on screen and capture it in play.
+- Arrow direction. What: kept A left, D right; lift edge arrow +180. Why: the arrow image points DOWN at rotation 0. Effect: seen correct. Why missed: I assumed "up". Rule: capture a new image asset at rotation 0 before rotating it.
+- Powder patch invisible. What: SurfaceGui on a Transparency 1 part did not render; a Decal did. Rule: use Decals for flat ground pictures; check a high-contrast test colour first; white powder on white snow needs blue shading or the ball loses contrast.
+- Sky: a grey band came from the gradient passing peach to blue and from Atmosphere Haze 1.2. What: lavender-white bridge stop, Haze 0. Rule: add a bridge stop between warm and cool, and check the horizon in four directions.
+- Stalls pop, luck 2, bad-luck ease on two smashes: done in code, stalls and luck seen; streak ease not tested in play. Simulation (weak, 30 seeds): worst gap median 234 s, p90 275 s, max 293 s, so the tail is still over 240 s.
+
+## Cycle 9 (finish pass 2 and v5 animals, Sonnet builder)
+
+- **Luck, powder, ball, ease.** What: HUD number now prints the rolled luck (`mul` with up to 2 decimals); powder picture v3 (body #CFE0FF, hollows #9FBEF5, white tops) plus a 14/s white spray; ball outline #2F55A8, lumps #5F8FE0, shadow #3F5FA8 at 0.35; HOME sign raised above the lift roof. Why: plan 2. Effect: 10,000-roll clone test gave home 2, lucky gate 4, Forest lift 3 (max shown-vs-rolled gap 0.0027 / 0.0096 / 0.0090); ride 7 after two smashes was an ease ride on server and client, no desync. Why missed before: nobody rolled the HUD number against the server number; the lift sign hid behind its own roof. Rule: print the shown value beside the rolled value in a test, and check every sign from the camera, not from the part list.
+- **v5 animals.** What: uploaded 13 models and 30 maps (ids in ANIMAL_IMPORT_PROGRESS.md), replaced Fox, Bunny, Penguin, Reindeer, Owl in Assets.Critters (Root, HitBox, 2.0 high, Reindeer 2.5 so its back matches the fox back), new `CritterModels.applyV5` (SurfaceAppearance) and add-ons riding Bone attachments from `CritterAddons`. Why: plan. Effect: all five x four versions seen at gate size in the yard, on the slope and in the haul; Frosted, Golden and Aurora read clearly. Why missed before: old finishes were tinted shells over one texture. Rule: never rename or scale a skinned mesh without checking bone positions; place add-ons from the bone-relative offset in the fitting file, not from the model origin.
+- **Own slips.** I destroyed the old Penguin before it was backed up (rerunning a half-finished script); rebuilt the backup from its asset id (mesh only). Rule: make the backup in its own call and check it before the next call. The first import centred the mesh on the Root part; fixed by lifting it half its height.
+- **Not proven.** Golden metalness and roughness have no visible effect in Studio captures (EnvironmentSpecularScale 0.2 or 1 looked identical, and Studio logged "Failed to upload TexturePack ... Referenced Asset 3 is NOT found"); Golden reads as bright glossy gold, not dark. Rule: check PBR in a published test place before promising metal.
+
+## Cycle 9 (character Modeler: lynx, seal, walrus, narwhal, bear cub, golem)
+
+Six of seven animals finished; the Frost Dragon is not started (usage limit). Not yet reviewed by anyone else.
+
+| What | Why | Effect | Why it was missed before | Rule for next time |
+|---|---|---|---|---|
+| Every shape went through a black 60 px line-up with the finished animals before paint | Cheapest place to fix an animal | Lynx had rabbit ears and a dog's ruff; walrus moustache read as horns; golem stood on points. All fixed in clay | Earlier animals were mostly judged in colour | No paint until the black line-up names the animal |
+| Seal mouth is sculpted in, not painted | Laugh is its feature | Chest then poked into the mouth in squash and sleep; chest made smaller | Only the rest pose was checked at first | A hollow needs checking in every pose that moves its neighbour |
+| Polar bear wears a green jumper | A white bear vanishes on snow | Reads at 60 px and adds a colour no other animal has | The first brief used raspberry, close to the dragon's red | Check a new palette against the planned animals too |
+| Golem carries a pine sapling, not the flower in my first brief | A golem with a flower belongs to other games and films | Own idea: a mountain that woke up | The brief was written before the originality check | Do the originality check on the brief |
+| `Aurora_Tusk` add-on, 76 triangles | Animals with their own tusks, horns or flukes should not get antlers | Light grows from walrus tusks, narwhal flukes and golem back | Antlers were the only big Aurora shape | Extend the animal's own feature |
+| `petlib8.py`: one call builds, checks, re-imports, fits and renders | Speed | Two or three builds per animal | Steps were run by hand | Keep one command per animal |
+
+Mistake: a `sed` that updated the finished list also renamed three fitting keys. The family build failed on it and I repaired them. Rule: anchor edits to one line.
+
+## Cycle 10
+- **Animation builder, step 1 only (Sonnet).** What: new ReplicatedStorage.LoopProto.Motion (SheetText with the 74 sheets, Sheets parser, Species, Calm, Motion driver, TestRow with frozen-moment strips) and RideClient hooks (gate, pen, buddy, course and haul animals handed to Motion; old abs(sin) hops removed; Motion.step at the end of frame). Light values from fix 1 set. Why: every state needs motion, driven from the sheets, writing Bone.Transform on the client only. Effect: animals in the live yard have moving bones (7 of 20 bones off identity on each gate animal); fox HW 40 turns to its own left (media/cycle10/anim_01_*). Why missed before: nothing drove bones in Ride mode (rigs were static poses). Rule for next time: Studio MCP execute_luau has its own module instance, so rig lists cannot be read through require; check bone Transforms on the models instead. Editing scripts needs play stopped, so batch edits. The sheet file has 74 sheets, not 79. Steps 2 to 6 and fixes 2 to 7 not done: see ANIMATION_PROGRESS.md.
+
+## Cycle 10, one hill run 1 (2026-12-16, v155)
+- **What:** freeze after a haul fixed; one gate; every animal can be grabbed.
+- **Why:** a haul with a shiny animal called a write that Studio refuses at run time (`SurfaceAppearance.ColorMap`). The error killed the line-up, so HOLD never returned.
+- **Effect:** five rides in a row, HOLD back within 8 s each time, no errors of ours. First screen now has one button and one gate.
+- **Why missed before:** the bug only appears with a rare finish, and tests mostly saw plain animals. The coordinator blamed the newest code (Motion); the log showed otherwise.
+- **Rule:** test the rare path on purpose; anything hiding the main button gets a time limit; read the log before naming a cause.
+
+## Cycle 10, one hill run 2 (2026-12-16, v160)
+- **What:** the hill always ends at a lift across the whole width; a clear path exists on every hill (1,600 seeds, 0 failures); rarer animals stand beside danger; ball size changes grab and turning.
+- **Why:** choosing when to go home and MISSED! confused new players; risk should be something they can see.
+- **Effect:** the ride has one goal. A small and a big ball are plainly different.
+- **Why faults were missed:** the builder checked its own steps, not the seconds between them. The launch camera flew through the gate's scarf and filled the screen with red; the lift's beam was repeated four times.
+- **Rule:** watch the moments between states, especially camera moves. Repeating a kit piece repeats its lights and signs too.
+
+## Cycle 10, one hill run 3 (2026-12-16, v168)
+- **What:** one LONGER HILL upgrade; shown and rolled odds come from one function (largest gap 0.7 points over 10,000 rolls); prices down 30%, animals worth 25% more; Long Throw removed.
+- **Why:** three upgrades were one idea; rarer animals had lowered income; the client showed the first zone's luck while the server paid the last zone's.
+- **Effect:** first purchase median 23 s. Longest wait still 231 to 265 s (target 240).
+- **Why faults were missed:** the builder couldn't play its own clip and reported a bank in "the right third". The clip showed the ball completely hidden. The deeper zones had never been ridden in full.
+- **Rule:** the coordinator watches every clip. Ride every metre of a new track at both edges.
+
+## Cycle 10, one hill run 4 (2026-12-16, v178)
+- **What:** nothing stands between the camera and the ball on the whole hill; one lift beam; words beside the ball; test buttons Studio-only; MORE CASH x1.25 per level.
+- **Why:** background mountains, not the snowbanks, stood across the longer track; they were placed for the old short hill.
+- **Effect:** a full ride at both edges is clear. Longest wait 152 to 220 s, but the shop is empty after about 17 minutes.
+- **Why missed before:** we only measured the longest wait. Fixing it alone made the game run out.
+- **Rule:** measure both ends of the economy. After changing the playfield's size, recheck the background too.
+
+## Cycle 10, zone art (2026-12-16, Blender only)
+- **What:** Forest, Lake and Glacier each got their own ground, light, edges and landmark; one wide lift with one tower.
+- **Why:** the main upgrade bought more of the same place.
+- **Effect:** in renders each zone is recognisable at thumbnail size and shows the next. Not yet seen in the game's light.
+- **Why missed before:** the zones were only ever built and judged one at a time, in the Meadow. Nobody put stills of all four side by side.
+- **Rule:** compare all places in one sheet at thumbnail size. If two could be swapped without anyone noticing, one isn't finished.
+
+## Lifecycle gap (2026-12-16, found by the user)
+- **What:** no custom loading screen, no designed transitions, no plan for rejoining, interruptions or leaving.
+- **Why it was missed:** each role owned a thing (models, screens, loop). Nobody owned the moments between things, and playtests always started inside Studio, after loading.
+- **Fix:** `docs/system/LIFECYCLE.md` for any game, `LIFECYCLE_PLAN.md` for this one; UI owns it; audit line added.
+- **Rule:** record from pressing Play, not from the first frame of play. Leave and rejoin in every review.
+
+## Cycle 10, zones in the game (2026-12-16, v194)
+- **What:** the Forest, Lake and Glacier ground, light, edges, landmarks and the wide lift went from Blender into the game.
+- **Why:** the main upgrade has to take the player somewhere new.
+- **Effect:** each area is clearly its own place in a real ride, and the next landmark shows ahead. **Missed:** triangles (212K to 308K against a target of 150K), a flat sky band in three zones, a launch puff covering half the screen, and the Forest's tree standing exactly behind the gate.
+- **Why missed before:** the zones were judged in Blender's own sky with no gate, no puff and no other animals in front, and weight was counted per piece, not per view.
+- **Rule:** a place isn't done in the modelling tool. Judge it through the game's camera, with the game's sky, effects and first-screen objects in view, and give every view a triangle budget before modelling.
+
+## Animation plan trimmed (2026-12-16)
+- **What:** sheets for choosing gates, red rings and lifts removed; all twelve animals now use bones; 14 build steps became four batches of three.
+- **Why:** the design changed after the sheets were written, and an earlier 14-step brief used a whole run on one and a half steps.
+- **Effect:** not built yet.
+- **Rule:** when a design changes, trim the build plans the same day, before anyone builds from them.
+
+## Cycle 10, one hill run 5A (2026-12-16, v200)
+- **What:** animals past the gate, small launch puff, signs, empty platform gone, painted skies, HOME fills its sign.
+- **Why:** the first screen gave no reason to press, and the launch hid the ball.
+- **Effect:** the loop now reads in stills: hold, let go, ride, home, haul. **Still wrong:** yard camera so wide that the player is a speck; sky still beige; snowflake under the sign, not on it; haul small.
+- **Why missed:** I painted the sky's colour from 14 degrees up, but the game camera sees only 0 to 15. The builder moved the camera sideways to pass one check and nobody measured how big the player was. The builder reported "yes" to words it had only partly met.
+- **Rule:** preview a sky as the game camera sees it, not as a flat picture. Give the first screen sizes in percent (player, goal, reward) and measure them. The person who designed the step checks the pictures, never only the builder.
+
+## Cycle 10, one hill runs 5B and 5C (2026-12-16, v204 and v212)
+- **What:** yard camera moved in and measured, skies redrawn, snowflake on the sign, endless cash upgrade, haul seen at eye level, gate bulbs fixed, fewer triangles.
+- **Why:** the player was a speck, the haul was seen from above, and average players ran out of things to buy after about 17 minutes.
+- **Effect:** the first screen is the best picture of the game so far. Longest wait for an average player about 3 minutes over a simulated hour. Forest 309K to 229K triangles. **Not proven:** everything after v204 lacks final captures, because Studio was minimized.
+- **Why missed before:** "fits on screen" was the only camera rule for the haul, so a view from above passed. The bulbs fell because the pieces were saved unanchored, which a still render never shows.
+- **Rule:** collectibles are seen at their own eye level, faces first. Check after 10 s of physics that nothing has fallen. Before a capture run, check that the window really draws.
+
+## Saving was missing (2026-12-16, v215)
+- **What:** a builder's side remark showed that Ride keeps nothing but paid items between sessions. Saving moved ahead of the animations.
+- **Why missed:** the game mode began as a throwaway prototype with "session only" written in its code, and it became the real game without anyone going back over what prototypes leave out. "Saving" sat as the seventh step of a later plan, and tests always started with a fresh profile.
+- **Rule:** the day a prototype becomes the game, list what it skips (saving, joining late, leaving, errors, several players) and put those first in the queue.
+
+## Cycle 10, one hill run 5E (2026-12-17, v223)
+- **What:** saving (own module, store passed in, 23 mock tests), gate sign, sky back to blue at home, buddy hidden in the haul, one pen number at a time.
+- **Why:** nothing earned was kept, and small leftovers made good screens look unfinished.
+- **Effect:** a mock rejoin brings everything back; corrupt or locked records never get overwritten. Not yet tried on the live store. Still wrong: haul step, launch edge, one flash of Roblox's default sky.
+- **Why missed before:** the sign was "fixed" twice without finding the cause: its plate sat inside the gate's body. The haul step was restyled three times instead of asking whether it was needed.
+- **Rule:** after a second failed fix, find the cause before trying a third. When a prop keeps looking wrong, try the screen without it.
+
+## Empty haul showed the old game (2026-12-17, v223)
+- **What:** getting home with no animals pointed the camera at the first prototype's base, with "+$0". Found by the coordinator in the clip; being fixed.
+- **Why missed:** every haul test used 1, 3 or 6 animals. Nobody tested none, and the builder said it had not watched its own clip.
+- **Rule:** test each result at zero, one and the maximum. Watch the whole clip, not just the planned moments.
+
+## Cycle 10, animation batch A (2026-12-17, v230)
+- **What:** effects and camera helpers, snowball packing and rolling, animals noticing, scooped and riding; haul as one row.
+- **Why:** the ride worked but nothing reacted to anything.
+- **Effect:** the ball reads clearly and the haul row is clean. **Wrong:** new ground poked through the yard's deck, spray looked like popcorn, riders small.
+- **Why missed:** the launch edge fix was checked only during the ride, never from the yard. The spray reused the snowball mesh because it was at hand.
+- **Rule:** after adding or moving anything big, look at every screen that shares that space. Powder is soft sprites; solid lumps are only for breaking things.
+
+## Cycle 10, animation batch B part 1 and 2 (2026-12-17, v237 and v246)
+- **What:** Yeti dive with a landing ring, hit; smash with animals tumbling out; home with cheering; the player packs, throws, cheers and slumps.
+- **Why:** the three moments that matter most (danger, loss, safety) were only words on the screen.
+- **Effect:** danger can be read before it lands, and losing is funny. **Wrong:** the home camera swung past poles and got too close; near snow is pink with a hard line; near miss not seen yet.
+- **Why missed:** the camera swing was designed on paper without the lift's posts. One edit had also deleted the line that advances the ride; it was found only because rides were played to the end.
+- **Rule:** plan a camera move only after checking what stands along its path; prefer staying behind the player's object. After every edit to the main loop, play one ride to its natural end.
+
+## Cycle 10, animation step B3 (2026-12-17, v252)
+- **What:** the haul arrives as snow lumps, animals pop out one by one, the Frosted one freezes and shatters, coins fly to the counter, a tap skips. Home camera stays behind the ball. Pink snow gone.
+- **Why:** the haul is the reward, and it was a row of animals that simply appeared.
+- **Effect:** the strongest sequence in the game so far; a haul of five takes 3.9 s, as before. **Wrong:** rings become thick tubes near the camera, the Frosted star is cut off at the edge, the roof still covers the first moment of home.
+- **Why missed before:** pink snow was blamed on tints for several runs; it was a warm top light that only flat ground faces, plus a lamp left on after its gate had faded.
+- **Rule:** for a colour that differs between two surfaces, compare which way they face and list every light that reaches them. A single-step builder run finished in a third of the calls of a three-step run.
+
+## The Yeti couldn't be dodged (2026-12-17, v257)
+- **What:** he now commits to his dive 38 studs away instead of 26 (`R.DIVE_GAP`).
+- **Why:** the warning lasted 0.36 to 0.48 s. With a 0.3 s human reaction, 0 to 10% of dodges worked.
+- **Effect (simulated, 200 hills each):** with a 0.3 s reaction, 100% in Meadow and Forest; with the biggest ball in Lake and Glacier 37%, so ball size is a real gamble. The economy simulator hasn't been re-run with this change.
+- **Why missed:** earlier checks used perfect steering with no reaction time. It came up only because a builder could not film a dodge; its own test was also wrong.
+- **Rule:** test every dodge, catch and timing with a human delay of 0.2 and 0.3 s. Any warning must last at least 0.6 s from when it can be seen.
+
+## Loading screen, and a first screen that slipped (2026-12-17, v260)
+- **What:** own loading screen (snowball grows with real progress and picks up three animals) and a reusable snow wipe. The same stills showed that the gate animals have been tiny since v230.
+- **Why:** the first seconds were Roblox's default screen.
+- **Effect:** the game has a face before it starts. The first screen lost its reason to press; fix queued first.
+- **Why missed:** "fit the three widest animals" was tested only with the widest ones, and later yard pictures were checked for the deck, not against the first-screen picture set as the bar.
+- **Rule:** keep one approved picture per screen and compare every new capture of that screen with it, whatever the capture was for.
+
+## Gate animals and the near miss (2026-12-17, v263 to v266)
+- **What:** gate animals sized from their visible body; the near miss filmed for the first time; economy re-run.
+- **Why:** every animal carries the same invisible hit box, so the old measurement shrank all of them. The near miss could not happen before the dodge fix.
+- **Effect:** the first hill's animals fill the gate again. The dodge reads without sound. Average longest gap between purchases is 173 s, inside the target.
+- **Still wrong:** see-through puffs close to the camera, and the snow pile isn't clearly on the Yeti's head.
+- **Why missed:** the effect had been accepted from code without a picture.
+- **Rule:** an effect nobody has seen in play counts as not built.
+
+## Lucky hauls were cut short (2026-12-17, v271)
+- **What:** rares before the best one now open 0.9 s apart instead of 1.6 s, the time limit follows the planned length, and the home building fades as one piece.
+- **Why:** two of three ordinary rides with several rares hit the 8 s safety limit, so the best moment of the game was cut off. The roof rule looked for roof pieces, but the building is one mesh.
+- **Effect:** real rides 6.2 and 6.3 s, five rares 7.4 s, no warnings. The fade itself hasn't been seen in a picture.
+- **Why missed:** hauls were timed only with common animals, never with several rares. The limit printed a warning that nobody read.
+- **Rule:** time every sequence with the luckiest result. A safety limit that fires in normal play is a bug.
+
+## Welcome back (2026-12-17, v273)
+- **What:** a returning player's pens pay for time away, shown as coins flying into the counter. No text, no panel.
+- **Why:** coming back looked exactly like leaving; nothing said the pens had worked.
+- **Effect:** unproven with a real returning join; the formula and a mock store passed.
+- **Why missed before:** every test starts as a new player (FreshProfile).
+- **Rule:** keep a mock returning profile that loads through the real join, so day two can be tested like day one.
+
+## Never stuck at the gate, smaller puffs (2026-12-17, v276)
+- **What:** the client asks again when offers or an answer go missing; ordinary snow puffs are small and short.
+- **Why:** one lost message could leave HOLD dead for good. Big translucent puffs hid the ball.
+- **Effect:** one dropped message recovered by itself in about 0.8 s. The ride view is clear.
+- **Why missed:** every test had perfect messages. The builder then capped every burst in the game, including the smash and the rare stars; caught by reading the change.
+- **Rule:** drop each server message once on purpose. When something is toned down, check it didn't also tone down the big moments.

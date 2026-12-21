@@ -58,11 +58,11 @@ Squash and stretch communicates mass, elasticity and energy without changing the
 
 An effect that cannot be read is not juice; it is noise. Readability is perceptual, so it is measured in contrast and size, not taste.
 
-- **Value contrast first.** Check the scene in greyscale: if target and background are the same value, hue changes will not save it. A white critter on white snow disappears; fix value (darker outline, coloured accent) before hue ([[Art Direction for Viral Roblox Sims]]).
+- **Value contrast first.** Check the scene in greyscale: if target and background are the same value, hue changes will not save it. A pale subject on a pale ground disappears; fix value (darker outline, coloured accent) before hue ([[Art Direction for Viral Roblox Sims]]).
 - **Text/UI minimums:** white text with a dark outline/stroke reads on any background. [[UI Juice and Timing]] uses `UIStroke` thickness 2–4 px and big rounded fonts; WCAG 2.x uses 4.5:1 contrast as a baseline for normal text and 3:1 for large text/UI components - useful floor, not a ceiling.
 - **Reserve "loud" colours for meaning.** Keep gold/rainbow/neon for rewards and goals; use muted/cool backgrounds. If everything glows, nothing is important ([[Art Direction for Viral Roblox Sims]]).
 - **Rarity colours must be consistent.** Grey → green → blue → purple → gold → rainbow/red is a common Roblox convention ([[HUD and Font Conventions]]). Consistency lets players decode value in under a glance.
-- **Additive glow fails on bright backgrounds.** White additive particles on white snow vanish; use low `LightEmission` (0–0.25) and carry hue in colour, not brightness ([[VFX Recipes]]). Conversely, additive glow reads well on dark scenes.
+- **Additive glow fails on bright backgrounds.** White additive particles on a white ground vanish; use low `LightEmission` (0–0.25) and carry hue in colour, not brightness ([[VFX Recipes]]). Conversely, additive glow reads well on dark scenes.
 
 ## Rarity escalation ladders (common → mythic)
 
@@ -125,7 +125,7 @@ The difference is not budget; it is intent per frame.
 | Same effect for every outcome | Escalates by rarity/value; common is quiet, legendary is earned |
 | Uniform colour, no ramp | Colour ramps hot → hue → dark; hue-shifted shadows, not black |
 | No anticipation or recovery | Anticipation → impact → follow-through with overshoot |
-| Ignores context (additive white on white snow) | Tuned for background/value, device size, and readability |
+| Ignores context (additive white on a white ground) | Tuned for background/value, device size, and readability |
 | "Feels like a debug effect" | "Feels like the game is reacting" |
 
 A useful test from Vlambeer's "Art of Screenshake": toggle each layer (shake, sound, pause, flash, knockback, particles) on/off. If removing one layer makes no difference, it was noise. If removing it makes the hit feel dead, it was doing work.
@@ -145,7 +145,7 @@ A useful test from Vlambeer's "Art of Screenshake": toggle each layer (shake, so
 - In-repo measurements: [[Audio Sourcing and Mixing]] (loopback capture, 2026-12-14) and [[UI Juice and Timing]] / [[Throw an Egg Into Space]] reveal timing (observed 2026-12-14)
 
 ## 2026-12-14: observed timing from front-page frames (Researcher)
-Frame strips are in `games/snowball-for-yetis/media/refs/animations` and `.../vfx`.
+Frame strips were saved in a game's reference library at the time.
 - **Hit (Snipe For Animals, 29.0–32.6 s):**
   - a full-screen white spiky starburst covers about 60 % of the width for about 1–2 frames;
   - the camera then follows the bullet into a swirling speed-line tunnel;
@@ -156,4 +156,4 @@ Frame strips are in `games/snowball-for-yetis/media/refs/animations` and `.../vf
   - each tier jump swaps the word (LUCKY/SUPER/ULTRA), the number colour (green → blue → gold) and the ray colour.
   The *number* is the anticipation device. It doubles as honest odds disclosure.
 - **Size roll (Snipe, 34.5–37.0 s):** "1 in N" ticks 4 times in about 2.5 s, and the model steps bigger with each tick. A cheap way to make one catch feel like four.
-- **Gap seen in refs:** none of them squash the model on each tick, and none use the target's own material change as the hit effect. For a freeze theme, frost spreading over the target in about 200 ms is a unique hero beat the genre doesn't have yet.
+- **Gap seen in refs:** none of them squash the model on each tick, and none use the target's own material change as the hit effect. A material change spreading over the target in about 200 ms (illustration: frost, paint, gold) is a hero beat the genre doesn't have yet.

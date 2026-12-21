@@ -5,7 +5,7 @@ tags: [craft, engineering, evergreen]
 ---
 # Under the Hood of Short-Session Sims
 
-> **In one line:** Underneath the sparkle these games are small: server-rolled rewards, client-drawn visuals, cheap moving critters, a per-second income tick, safe saves, and config tables that make new maps cheap.
+> **In one line:** Underneath the sparkle these games are small: server-rolled rewards, client-drawn visuals, cheap moving creatures, a per-second income tick, safe saves, and config tables that make new maps cheap.
 
 Before writing Luau, check the Roblox Studio MCP (`list_roblox_skills`, `get_best_practices`): APIs change faster than training data.
 
@@ -14,10 +14,10 @@ Before writing Luau, check the Roblox Studio MCP (`list_roblox_skills`, `get_bes
 - **Client-side visuals.** The client gets the result and plays the reveal, particles, sounds and tweens locally. Nothing cosmetic needs replicating.
 - Rate-limit remotes per player and never trust client numbers (power, distance, luck).
 
-## Moving lots of critters cheaply
-- **One anchored root + welded parts.** Each critter is a Model with one anchored root part; the rest are welded and non-collide (`CanCollide`, `CanQuery`, `CanTouch` off on details). Move it with `PivotTo`, or many at once with `workspace:BulkMoveTo`.
-- **Deterministic paths from server time.** Instead of replicating positions, the server sends each critter's spawn time, seed and path once. Every client computes `position = path(seed, workspace:GetServerTimeNow() - spawnTime)` each frame. Zero per-frame network traffic, and everyone sees the same thing. The server uses the same formula to validate hits.
-- Avoid Humanoids for crowds; animate with simple bob/rotate tweens or `AnimationController` only on near critters.
+## Moving lots of creatures cheaply
+- **One anchored root + welded parts.** Each creature is a Model with one anchored root part; the rest are welded and non-collide (`CanCollide`, `CanQuery`, `CanTouch` off on details). Move it with `PivotTo`, or many at once with `workspace:BulkMoveTo`.
+- **Deterministic paths from server time.** Instead of replicating positions, the server sends each creature's spawn time, seed and path once. Every client computes `position = path(seed, workspace:GetServerTimeNow() - spawnTime)` each frame. Zero per-frame network traffic, and everyone sees the same thing. The server uses the same formula to validate hits.
+- Avoid Humanoids for crowds; animate with simple bob/rotate tweens or `AnimationController` only on near creatures.
 
 ## Plots
 - On join, give the player the first free plot (`plot:SetAttribute("Owner", userId)`); free it on leave. Spawn their saved pets/pens on it.
@@ -51,7 +51,7 @@ Put everything tunable in ModuleScripts in ReplicatedStorage:
 ## Aiming: lower the skill floor
 - **Observed friction:** [[Snipe For Animals]] uses mouse-locked, scoped aiming at moving targets. It was genuinely hard to hit (even for an agent driving the client).
 - **Observed fix:** [[Throw an Egg Into Space]] replaced aiming with one big THROW button plus a **timing meter** ("Tap at the TOP!", rainbow bar, GOOD label). One tap, still a bit of skill, far lower floor, perfect for mobile.
-- If you do aim: **aim assist** (snap/slow the reticle near targets on touch), **generous hitboxes** (an invisible hit sphere 1.5–2× the critter), and server validation with tolerance for latency.
+- If you do aim: **aim assist** (snap/slow the reticle near targets on touch), **generous hitboxes** (an invisible hit sphere 1.5–2× the creature), and server validation with tolerance for latency.
 
 ## Related
 [[Craft Index]] · [[Core Loop Collect Sell Upgrade]] · [[Passive Income Plot]] · [[Offline Earnings Cap]] · [[Layered RNG Reveal]] · [[Content Cadence]] · [[Shoot or Throw Collector]]

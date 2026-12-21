@@ -21,6 +21,14 @@ Every **game** observed, with evidence level. Game notes are dated snapshots; ev
 
 - [[Burn Every Pixel]] · [[Erase Everything]]
 
+## INSPECTED (2026-12-17, grow and evolve)
+
+- [[Ant Evolution]] · [[Grow and Evolve]] (winner, fading)
+- [[Bug Evolution]] · [[Grow and Evolve]] (failed)
+- [[Fish Evolve]] · [[Grow and Evolve]] (rising)
+- [[Spider Evolution]] · [[Grow and Evolve]] (template copy)
+- [[Eat the World]] · [[Grow and Evolve]] (long-lived)
+
 ## CHART-ONLY
 
 - [[+1 Stand Evolution]] · [[Plus One Evolution]]
@@ -29,7 +37,6 @@ Every **game** observed, with evidence level. Game notes are dated snapshots; ev
 - [[ASMR Game]] · [[ASMR and Satisfying Toys]]
 - [[Adopt Me]] · [[Live-Service RPG]] (pet social)
 - [[Anime Pixel Legends]] · [[Live-Service RPG]]
-- [[Ant Evolution]] · [[Plus One Evolution]]
 - [[Be a Sniper]] · [[Job and Role Sim]] (contract shooter)
 - [[Blox Fruits]] · [[Live-Service RPG]]
 - [[Build A Rocket]] · [[Build or Sell Tycoon-Lite]]

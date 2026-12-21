@@ -58,7 +58,7 @@ This note is a builder-facing teardown for Pet Simulator 99, Grow a Garden, Stea
 | Palette | Dominant grass green + soil brown + sky blue, punctuated by saturated produce colors (red, yellow, purple). Rare mutation/event colors (gold, neon, icy, rainbow-like) are reserved for payoff. |
 
 **Pets/characters (model)**
-- **Construction:** Crops/pets/critters are simple stylized meshes with exaggerated proportions and clear color blocking. Mutation variants reuse base meshes with color/material/particle changes. [INF]
+- **Construction:** Crops and pets are simple stylized meshes with exaggerated proportions and clear color blocking. Mutation variants reuse base meshes with color/material/particle changes. [INF]
 - **Poly budget (working):** Small crops/props ~200-1,500 tris; larger plants/decor ~1,500-6,000 tris; characters/pets in the same low-poly toy range. Heavy instancing across plots keeps performance stable. [INF]
 - **Workflow:** Likely Blender-based low-poly mesh workflow (standard for this style): blockout -> bevel/subdivide lightly -> color materials -> export GLB/FBX. Live-ops cadence favors reusable base models with variant skins/effects. [INF]
 - **Who:** The experience is associated with the Garden Game team/community-facing developer Jandel; live updates have involved multiple collaborators. Public per-asset modeller credits are limited; avoid attributing individual models without a credited source. [OBS public attribution/DOC]
@@ -240,11 +240,11 @@ Research note: the user requested web search/fetch (DevForum, YouTube descriptio
 [[Craft Index]] · [[Art Direction for Viral Roblox Sims]] · [[Character Modeling for Roblox Pets]] · [[HUD and Font Conventions]] · [[UI Juice and Timing]] · [[VFX Recipes]] · [[Next Trend in UI and Visuals]] · [[Thumbnail Patterns]]
 
 ## 2026-12-14: frame-by-frame findings (Researcher, visual ref library)
-Images are in `games/snowball-for-yetis/media/refs/` (85 images, 8 topics, an INDEX.md each). These are observed from 1080p frames at exact timestamps, not from memory.
+Images were saved in a game's reference library (85 images, 8 topics, an INDEX.md each). These are observed from 1080p frames at exact timestamps, not from memory.
 - **Snipe For Animals, first screen** (`world/snipe_first_screen_lane_hd.png`):
   - a canyon lane with *asymmetric* banks and tunnel mouths;
   - a floating "MAX RANGE" world marker;
-  - 2 critters in the near-mid field, each with a yellow ▼ marker;
+  - 2 animals in the near-mid field, each with a yellow ▼ marker;
   - the goal "SHOOT AN ANIMAL!" at top centre.
   The first catch lands in about 15 s. Goal ladder: hunt first animal → buy training dummy → step on the circle → buy new gun.
 - **Throw An Egg Into Space HUD** (`ui_hud/eggspace_hud_toss_button_hd.png`). There are about 12 HUD elements, yet it reads clean because everything hugs an edge.
@@ -257,4 +257,4 @@ Images are in `games/snowball-for-yetis/media/refs/` (85 images, 8 topics, an IN
 - **Reveal grammar in both throw/snipe games:** silhouette or plain model → a **"1 in N" number that climbs** while you watch → tier word escalates (LUCKY → SUPER LUCKY → ULTRA LUCKY) → ray colour follows the tier. Snipe uses the same pattern for size ("1 in 3 → 1 in 30, LARGE!"), with the model scaling up per step.
 - **Store art pattern** (Snipe, Egg Space, Throw Food): one throw arc from avatar to target + one giant $/s number + a rarity word. A black "?" silhouette is used for mystery.
 - **Winter worlds** (Adopt Me Christmas 2025, PS99 winter): cool white/blue ground with **dense warm accents** (red roofs, gold, string lights, lamp posts, candy-cane red/white) at varied heights. No two sides of a path match.
-- **Yeti references** (Steal An Egg promo, Sonaria, Blox Fruits): menace = small head (18–22 % of height), shoulders about 2.2× the hips, horns, fangs, glowing eyes, chunky fur clumps. A plush round-headed yeti reads as a mascot.
+- **Menacing big-creature references** (Steal An Egg promo, Sonaria, Blox Fruits): menace = small head (18–22 % of height), shoulders about 2.2× the hips, horns, fangs, glowing eyes, chunky fur clumps. A plush round-headed version reads as a mascot.

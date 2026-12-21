@@ -1,5 +1,7 @@
 # Sixth user review (2026-12-15): aiming is bugged, prep needs control
 
+> **Partly replaced (2026-12-16):** choices no longer come before every go. They sit in the ride as visible risk. See the eighth review.
+
 **User:** throwing is "a little bugged in certain crosshair placements, and doesnt really do what we want. it needs to be more intentional, not like swaying back and forth. i cant really choose anything. and most of it needs to be luck anyways but it needs to make the player feel like they are somehow in control of the prep part."
 
 ## The aiming bug (classic loop)

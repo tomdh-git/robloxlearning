@@ -28,7 +28,9 @@ No visual transformation. Pay-to-win multiplier ladders.
 Anime-adjacent stand or slayer evolution · objects instead of characters · co-op boss zones
 
 ## Example games
-[[+1 Heat a Knife]] · [[+1 Stand Evolution]] · [[Slayer Evolution]] · [[Ant Evolution]]
+[[+1 Heat a Knife]] · [[+1 Stand Evolution]] · [[Slayer Evolution]]
+
+Not this format: games where you grow in a shared, dangerous world by eating (e.g. [[Ant Evolution]]) are [[Grow and Evolve]].
 
 ## How to re-theme it
 Find a stat that is funny to scale to absurd numbers ("lines of code per second", "vibes").

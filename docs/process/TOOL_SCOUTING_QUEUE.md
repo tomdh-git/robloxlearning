@@ -10,7 +10,7 @@ Full write-up with links, stats and scores: `docs/trends/knowledge-graph/craft/P
 |---|---|---|---|
 | Lemo-Opuscar | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (~29.8k stars, custom licence on styles/films) | **Skip** | Makes standalone code-rendered films at heavy token cost; licence unclear for outputs; no game asset value. |
 | Manim | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) (~44k, MIT) | **Skip** | Maths-explainer look; our UI motion is done in Luau. |
-| pixelfx | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) (~12.8k, MIT) | **Try later** | Pixel-art sprite sheets clash with our soft glow style; idea source only. Do not run its `patch.gg` install script. |
+| pixelfx | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) (~12.8k, MIT) | **Try later** | Pixel-art sprite sheets suit only pixel-art styles; idea source only. Do not run its `patch.gg` install script. |
 | librosa | [librosa/librosa](https://github.com/librosa/librosa) (~10.1k, ISC) | **Try later** | Beat/onset times to sync UI reveals to Creator Store music; safe, not urgent. |
 | Video ShotCraft | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) (~27k, Apache-2.0; Remotion licence separate) | **Skip** | Built for product-screenshot promos; auto-downloads and social-posting features add risk. Revisit for trailers. |
 | Blender MCP | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (~39k, GPL-3.0; renamed from blender-mcp) | **Use now (harden)** | Already our core tool. Two 2026 CVEs confirmed (CVE-2026-66004, CVE-2026-10688): update, keep telemetry off, bind to localhost, test `BLENDER_MCP_SAFE_MODE=1`. |

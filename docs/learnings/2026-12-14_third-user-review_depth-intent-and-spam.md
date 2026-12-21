@@ -1,5 +1,7 @@
 # Third user review (2026-12-14 evening): depth, intent and the spamming player
 
+> **Partly replaced (2026-12-16):** simplicity outranks stacking on-screen reasons to stay (seventh and eighth reviews).
+
 The user played build v42 themselves. This file records what they saw, **why our process missed each point**, and the **process rules** that follow.
 
 The game-design answers are deliberately **not** decided here. The user said: "I don't want you to just blindly add these things… these should be rules you derive from researching." Every design rule must come from the live-data research described below. The hypotheses section lists what that research has to confirm or reject.

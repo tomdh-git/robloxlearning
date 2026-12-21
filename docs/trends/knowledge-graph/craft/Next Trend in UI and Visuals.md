@@ -9,7 +9,7 @@ evidence: Roblox Home page (2026-12-14), public screenshots of PS99 / Steal a Br
 
 > **In one line:** The front page all looks alike: flat sticker text, a black outline, rainbow for "rare", blocky worlds and "???" thumbnails. Roblox has just shipped (Oct–Nov 2026) native soft shadows, glows, radial and conical gradients, scalable multi-strokes and style tokens, and almost no hit game is built with them yet. The opening is a **soft-3D, material-themed UI** that keeps the genre's thick outline (so it still reads on a phone) but adds depth, light and weather.
 
-Evidence tags: **[OBS]** seen in screenshots or on the Home page · **[KG]** our play notes · **[DOC]** Roblox release posts or docs · **[CONV]** my judgement, unverified. Screenshots: `games/snowball-for-yetis/media/research/ui/`.
+Evidence tags: **[OBS]** seen in screenshots or on the Home page · **[KG]** our play notes · **[DOC]** Roblox release posts or docs · **[CONV]** my judgement, unverified. Screenshots were saved in a game's reference library at the time.
 
 ## What is saturated now (with evidence)
 | Pattern | Where we saw it | Why it's saturated |
@@ -43,18 +43,18 @@ Each keeps the genre's non-negotiables: **thick dark outline on text, ≥ 48 px 
 - **Why it reads on a phone:** the outer dark stroke and big type stay; depth only adds contrast between layers.
 - **Risk:** the APIs are weeks old; there is a reported UIShadow layering bug and a dark-gradient banding bug [DOC]. Many shadows may cost frames on low-end phones (keep < 300 strokes, test shadows on a budget Android). Mitigation: a "Lite UI" token sheet that disables shadows, chosen automatically on small/low-end devices.
 
-### 2. A signature non-rainbow top tier ("Aurora" for a snow game)
+### 2. A signature non-rainbow top tier (illustration: an aurora)
 - **Look:** the top tier is a slow, deep aurora (teal → blue → violet → pink) drifting over a dark, starry card, with a conical shimmer, instead of a fast rainbow. Thumbnails use the aurora too, so the game's top-tier colour becomes its brand.
-- **Build:** `UIGradient` Linear aurora keypoints with a 3–4 s Offset scroll; a second gradient `Type = Conical`, `TileMode = Repeat` slowly rotating for rays; a `UIShadow` glow in the tier colour; a dark navy card with 20–30 tiny twinkling `sparkles_main.dds`-style stars. In the world: a `Beam` aurora ribbon over the summit during Blizzard.
+- **Build:** `UIGradient` Linear aurora keypoints with a 3–4 s Offset scroll; a second gradient `Type = Conical`, `TileMode = Repeat` slowly rotating for rays; a `UIShadow` glow in the tier colour; a dark navy card with 20–30 tiny twinkling `sparkles_main.dds`-style stars. In the world: a `Beam` ribbon in the tier colour over the landmark during a server event.
 - **Risk:** rainbow is instantly understood as "rarest". Always pair the aurora with the **odds text** ("1 in 250,000") and the biggest stamp, so meaning never depends on colour alone. → [[Rarity as Status]], [[Odds Display]]
 
 ### 3. Weather-reactive UI (the HUD lives in the same world)
-- **Look:** when a Blizzard starts, the HUD panels **frost over from the edges** (white radial vignette on each panel), the cash pill's highlight turns icy, and a few UI snowflakes settle on button tops; at night, panels get a warm lamplight glow. Readability is untouched because text and outlines never change.
-- **Build:** one StyleSheet per state (`Day`, `Blizzard`, `Night`) swapped through a `StyleLink`/`StyleDerive`; a frost overlay = `UIGradient` `Type = Radial`, `Transparency` 1 at the centre → 0.35 at the edge, white, on a child frame; tween its `Offset`/`Scale` in over 2 s. UI flakes = 6–10 small `ImageLabel`s with pooled tweens.
+- **Look:** when a weather event starts, the HUD panels take on its look from the edges (illustration: frost as a white radial vignette on each panel, the currency pill's highlight turning icy, a few UI particles settling on button tops); at night, panels get a warm lamplight glow. Readability is untouched because text and outlines never change.
+- **Build:** one StyleSheet per state (`Day`, `<Event>`, `Night`) swapped through a `StyleLink`/`StyleDerive`; an edge overlay = `UIGradient` `Type = Radial`, `Transparency` 1 at the centre → 0.35 at the edge, white, on a child frame; tween its `Offset`/`Scale` in over 2 s. UI particles = 6–10 small `ImageLabel`s with pooled tweens.
 - **Risk:** visual noise during gameplay. Limit to the panel edges, cap at 2 s transitions, and have a setting to turn it off. Live-event hook → [[Live Events and Weather]].
 
 ### 4. Diegetic-first HUD
-- **Look:** the screen HUD shrinks to cash + objective + left stack. Everything else is in the world: price signs on upgrade stations, a giant **MAX RANGE** flag on the slope, shelf billboards with "$X/s", a neighbour's best-globe billboard, a countdown painted on a giant snow-globe clock in the hub.
+- **Look:** the screen HUD shrinks to cash + objective + left stack. Everything else is in the world: price signs on upgrade stations, a giant range marker in the world, billboards with "$X/s" over each player's collection, a neighbour's best-item billboard, a countdown on a giant clock in the hub.
 - **Build:** `SurfaceGui` (`SizingMode = PixelsPerStud`, ~50 PPS) and `BillboardGui` (scale-sized, `MaxDistance` 120) using the *same* tokens and fonts as the screen UI so it reads as one system; `ProximityPrompt` for purchases.
 - **Risk:** small world text is unreadable on a phone at distance. Minimum 1.2-stud letters for anything you must read from 30 studs; test in the Device Emulator. Players still expect a Shop button, so keep it. → [[Diegetic UI]]
 

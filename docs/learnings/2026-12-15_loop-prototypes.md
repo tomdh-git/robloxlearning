@@ -1,5 +1,7 @@
 # Loop prototypes (2026-12-15)
 
+> **Partly replaced (2026-12-16):** the Ride loop won and is the game. Its gates, size limits and lift choice were removed; see the eighth review.
+
 Greybox tests of a new core loop, from the diagnosis in `2026-12-15_fifth-user-review_broken-loop-and-grader.md`. Only the owner can judge fun. The numbers below are about pace and structure.
 
 **Switching:** Workspace attribute `LoopMode` = `classic` (default, v73), `roll` or `ride`. The "LOOP" button at the top left does the same. Only the place owner sees it, or anyone in Studio. It changes the mode for the whole server.

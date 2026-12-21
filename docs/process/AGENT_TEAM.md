@@ -1,132 +1,64 @@
-# Agent team for each build cycle
+# Agent team
 
-From the user, 2026-12-14 at 14:20. Progress then was about **20% of a real game**, and the last 80% is the hardest part. These roles are a way of thinking, not a rigid checklist: adapt them every cycle.
+Who does what. **Which role works at which stage, on which model, with which inputs, outputs, gate and coordinator check: the stage table in `docs/system/README.md`.** This page defines the roles and the working rules; it doesn't repeat the table. Design rules live in `docs/system/RULES.md`.
 
-**Goal for the next iterations:** the game looks like a headliner, not something thrown together. Zero small artifacts reach the user: no sideways pointer arrows, no off-centre components, no wrong signs, no duplicated parts.
+## What outranks what
+1. Safety, ethics and the user's latest words
+2. **Simplicity** (word and idea budgets, cause test)
+3. The loop is fun in grey blocks
+4. Everything else: looks, effects, offers, extra depth
 
-## Roles
+A user review of one game is about that game: carry its lesson to other games only in the scope it was given, and only through a general page.
 
-### 1. Researcher (runs first, feeds everyone)
-- **Reads our docs first:** `docs/trends/`, the craft notes, the cycle logs and the reviews.
-- **Then studies close, adjacent games** by playing or watching them: effects, animations, gameplay, little details, UI. Sources: computer use in the Roblox app when the user is at the desk, the built-in browser, YouTube gameplay frames, store pages.
-- **The main output is VISUAL guides,** not just text. Build a reference library at `games/<game>/media/refs/<topic>/` (models, animations as frame strips, UI screens, VFX frame strips, world shots), and add an `INDEX.md` per topic saying what each image shows and what to copy or beat.
-- Writes new findings into the knowledge graph.
-- The other agents get their references from here, never from memory.
-
-### 2. Modeler
-- Builds in the **live Blender MCP** (with `look`). `generate_3d` is allowed as a base. Use Sculta only for simple props. No headless scripts.
-- **Token-efficient, but detailed where it matters.**
-- **Looks at the Researcher's visual refs and tries to one-up them.**
-- Every model gets an anatomy or part spec, a silhouette test and a part-count check, then the element audit.
-
-### 3. Animator
-- **Almost everything moves or has states:** critters (idle bob, look-around, hop, flinch, frozen), the Yeti (idle, stomp-in, roar, flinch, defeat), globes (wobble, sparkle), UI (pop-in, squash on press, idle breathing), props (sway, flicker), signs (swing).
-- **Nothing is linear.** Use easing with overshoot and squash, varied timing, and random offsets, so it feels alive and bouncy, not robotic.
-- Uses the Roblox animation tools (`generate_animation` and AnimationGraphs, checked via best practices) or tweened CFrame procedural motion where rigs don't exist.
-
-### 4. UI agent
-- Owns icons, visual clutter, on-screen ideas, fonts, sizes and **centring and alignment**.
-- Watches for oversized text taking up too much screen. Checks every UI state at phone and desktop size against the Researcher's UI refs.
-
-### 5. Gameplay agent
-- Makes the loop **play like a headline game**: pacing, goals, rewards, events and social features, compared with the refs.
-- Owns the economy simulation, onboarding, and the reasons to stay and come back.
-
-### 6. Reviewer (does most of the work)
-- Checks every element against **real front-page games** (the Researcher's refs, plus fresh captures if needed), not just the rubric. It then tells each sub-agent exactly **what differs**: element, reference image, the gap, and the fix. Builders work from that diff.
-- Runs the **element audit** (`ELEMENT_AUDIT_SYSTEM.md`) on everything, plus the age-persona play review (13–17).
-- **Compares against the Researcher's visual references side by side,** never from memory.
-- Fails by default and scores absolutely.
-- Sends FAILs back to the owning agent, re-audits the fixes, and **blocks anything with an open FAIL** from being shown to the user.
-- Every defect the user finds that the reviewer missed becomes a new rubric line.
-
-## Cycle flow
-Updated by the user 2026-12-14 evening. The Animator runs AFTER the Modeler has finished ALL models.
-1. **Researcher:** refreshes the refs for this cycle's focus.
-2. **Modeler:** remodels EVERY element to front-page level: critters, heroes, the Yeti, AND props (rocks, lamp posts, signs, fences, trees, shelves, deck). Each non-static model is built **rigged for animation**: an armature with bones per leg, arm, tail, ear, head and jaw (or separate pivoting parts), skinned and exported in the GLB so Roblox imports it as a rigged MeshPart model with Bones. Static props get clean pivots so they can sway or idle.
-   - UI and Gameplay run in parallel with the Modeler (separate files).
-3. **Animator (after all models are done):** animates every individual part in every state:
-   - critters: idle, look, hop, walk, flinch, frozen and caught;
-   - the Yeti: stomp-in, idle, roar, hit, defeat;
-   - even static props get idles: sway, flicker, glint.
-
-   Per-limb motion uses the bones, with no whole-body-only bobbing.
-3. **Reviewer:** runs the audit and the persona review, and produces the fix list.
-4. **Builders:** fix what was flagged. The **Reviewer** then re-audits, looping until there are zero open FAILs.
-5. **Log:** record the cycle in the cycle log (what, why, effect, why it was missed, rule), with the % estimate.
-
-**Usage:** each agent uses about 1.5–3% of the 5-hour window per minute. Send research and docs work to the free OpenCode swarm where it doesn't need vision.
-
-
-## Role shaping from the third user review (2026-12-14)
-See `docs/learnings/2026-12-14_third-user-review_depth-intent-and-spam.md`. These rules apply to every game.
-
-- **Researcher:**
-  - **Live data only:** the current Roblox Charts and player counts, dated. No faded hits (e.g. Grow a Garden, Steal a Brainrot as of Dec 2026).
-  - **Study the whole loop at 1, 10 and 60 minutes,** not just visuals and the first minute.
-  - **Write player journeys** (grinder, rare-chaser, social, spammer).
-  - **Derive the rules from evidence.** Never turn the user's examples straight into features.
-- **Gameplay:**
-  - Owns the **core verb's depth** (a skill or choice axis, so spamming isn't optimal) and **layered loops** (seconds, minutes, session, days).
-  - Owns the **felt rarity ladder** and **ethical paid advantages** (speed, luck, auto) with a real free path.
-  - Simulates the hour, not just the tier timings.
-- **Animator:** design for the spammer.
-  - Common results resolve instantly and can't block play.
-  - High tiers can't be skipped, and inputs during them are buffered or ignored.
-  - Presentation escalates with the rarity tier.
-  - Test with a held E.
-- **UI:**
-  - **Information design.** Give every piece of information a channel: in-world, edge chip or icon, sound or colour; centre text only for rare top moments.
-  - **Typography.** Choose a custom font that matches the references, never Fredoka One (an AI default). Write short, game-voice wording.
-  - **Coverage.** Check several viewpoints of every common map spot.
-  - **Shop.** Design the shop and purchase UI with the Gameplay agent.
-- **Lighting and VFX** (Animator and Modeler, or a dedicated pass):
-  - Model the real environment: a low sun, blue shadows, breath, snow sparkle and wind-blown powder.
-  - Use bloom only on things that really emit light. Effects should be intentional, not a default glow.
-- **Reviewer:**
-  - **Spam playtest:** hold E for 2 minutes. Did the player see the moments that matter?
-  - **Hour journey:** play or simulate 10 and 60 minutes as each persona.
-  - **AI-tell list** includes the default fonts (Fredoka One, Gotham everywhere, Luckiest Guy used blindly), blanket bloom and centre-screen text spam.
-  - Compares against **live** front-page games, not memory.
-- **Every-second pull (all roles):**
-  - Besides the 1–2 real tasks, design layered signals that say *stay*, *do this next* and *opportunity if you stay*, so the screen always gives a reason not to leave.
-  - The Researcher catalogues them in live games, with the psychological mechanism and how strongly each works for ages 13–17.
-  - UI, Gameplay and Animator implement the ones the evidence supports.
-  - The Reviewer counts the active reasons to stay on screen at any second, and fails fake ones.
-- **The user's ideas are directional:** research adds to and deletes from them, and records which and why.
-- **Silent research (all agents):** never play audio out loud on the user's computer. Mute and pause every video as soon as a page loads, and again after each navigation; grab frames while paused, and close video tabs when done. (2026-12-15: the Researcher's YouTube tabs played sound at night.)
-
-## Loop gate (fifth user review, 2026-12-15)
-No final art, reveals or polish until a greybox of the loop passes the criteria in `docs/learnings/2026-12-15_fifth-user-review_broken-loop-and-grader.md` **and an independent reviewer has played it and picked it**. Don't wait for the user: run all passes locally and publish once, privately, at the end (user, 2026-12-15). The reviewer must say what it could not judge.
-
-## Core design concepts (user direction, 2026-12-15): every role follows these
-1. **The player controls the prep; luck decides the result.** Prep choices really change the odds, and the odds shown are the odds rolled.
-2. **Intentional, never swaying.** No meter that moves by itself for the player to catch.
-3. **What is highlighted is what gets thrown at.**
-4. **Something to choose every cycle:** target, ball, what goes in it, risk more or bank.
-5. **Monetization is part of the design from the first UI pass:** `docs/process/MONETIZATION.md`. UI adds it, Gameplay makes it real.
-6. **The Reviewer starts as a brand-new player** and hunts gameplay bugs as hard as visual ones: last sections of `ELEMENT_AUDIT_SYSTEM.md`.
-
-Why and evidence: `docs/learnings/2026-12-15_sixth-user-review_aim-and-prep.md`.
-
-## Animation and effects (user direction, 2026-12-16)
-Every role follows `docs/process/ANIMATION_AND_EFFECTS.md`: an animation for every state and interaction, no clipping, the mute test, and spectacle that scales with rarity. Researcher studies effects in live games first. Animator starts from a filled-in state table.
-
-## Reviewer isolation (user direction, 2026-12-15): overrides anything above
-The independent Reviewer sees only the running game and pictures of other live games. None of our documentation, earlier scores, known bugs or intentions, and it starts negative. Follow `docs/process/REVIEWER_BRIEF.md`. Audits against our own rubric are a separate in-house check.
-
-## Which model does what (user direction, 2026-12-15)
-**Opus designs, cheaper models build.** This saves usage without lowering quality.
-
+## Models
 | Model | Work |
 |---|---|
-| **Opus** | Anything that needs taste or judgement: game and loop design, look and style, modelling new art, animation and effect design, economy, UI layout, unclear bugs, every independent review |
-| **Sonnet** | Building something Opus has already laid out step by step: placing a kit, coding a specified system, keyframing from a timing sheet, wiring UI from a layout |
-| **Haiku** | Mechanical work with no choices: uploads, renaming, filling in id tables, resizing, log tidying, running a fixed checklist |
+| **Opus** | Anything needing taste or judgement: game, loop, style, new art, animation and effect design, economy, layouts, unclear bugs, every review |
+| **Sonnet** | Building what Opus has laid out step by step |
+| **Haiku** | Mechanical work: uploads, renaming, id tables, resizing, fixed checklists |
 
-**Only hand work down when the design is finished.** The plan must give:
-- steps in order, with exact files, names, values, sizes, colours and timings;
-- what done looks like, as checks that pass or fail;
-- what to do when something doesn't fit: stop and report, never invent.
+**Set the model on every agent you start** (`model`: `opus`, `sonnet` or `haiku`). Left empty, it inherits the coordinator's model, so build work quietly runs on the most expensive one.
 
-If the builder would have to make a design choice, the plan isn't ready. Opus looks at the result before it counts as done. If a cheaper model fails the same step twice, move it up a model.
+Hand work down only when the plan gives exact files, names and values, pass or fail checks, and what to do when something doesn't fit (`docs/system/templates/BUILD_PLAN.md`). **At most three steps per run.** If a cheaper model fails a step twice, move it up.
+
+## Roles
+**Coordinator** (Opus, the main session)
+- Runs the stage table, starts each agent with its inputs, and personally checks what the table's "coordinator" line lists before the next step: the first render of any new model, re-imported exports, changed screens, small code fixes.
+- Writes picks and reasons into `HANDOFF.md` and keeps going; stops only where the stage table says.
+
+**Researcher** (Opus)
+- Studies live games **in this game's format**: charts and player counts of the day, the whole loop at 1, 10 and 60 minutes, and players' journeys (grinder, rare-chaser, social, spammer, builder, explorer; those the format has). Method: `docs/system/RESEARCH.md`. Flags anything about to be reused from an earlier game.
+- Main output is **pictures with a lesson each**, in `games/<game>/media/refs/<topic>/` with an `INDEX.md`. Other roles work from these, never from memory. Also puts unlabelled stills for the independent reviewer at `%USERPROFILE%\reviewer_refs\<game>\<cycle>\`.
+- Writes `games/<game>/SURPASS.md` (`RESEARCH.md` section 4).
+
+**Designer** (Opus; often the coordinator)
+- Writes the brief, the style bible and every build plan. Records every per-game decision with its evidence (`docs/system/DECISIONS.md`).
+
+**Modeler**
+- Tools: `docs/system/MODELING.md` "Tools". Method: `MODELING.md` (characters), `WORLD_KIT.md` (environment).
+- Every model: part spec, black-outline test, part count, exported file re-imported and looked at. Anything that moves gets bones per limb, tail, ears and head.
+
+**Animator** (after the models it needs)
+- Follows `ANIMATION_AND_EFFECTS.md`: every object and state, no clipping, mute test, spectacle that scales with rarity or step size.
+- Designs for the spammer too: common results are instant, rare moments and big milestones can't be skipped by accident.
+
+**UI**
+- One thing to press. Picture before word (`docs/system/SHOWING.md`). A custom display font that fits the references; avoid the most-used default fonts. Checks centring, upright phone, sideways phone and desktop.
+- Owns screen changes and the lifecycle: loading, first frame, transitions, panels, coming back (`docs/system/LIFECYCLE.md`). Places the offers (`MONETIZATION.md`).
+
+**Gameplay**
+- Owns the loop, the numbers (simulator: weak, average, good, idle), first minute, saving, offers that really work, and the reasons to come back.
+
+**Checker** (in-house, Opus, knows our docs)
+- Runs `ELEMENT_AUDIT_SYSTEM.md` side by side with front-page games and the inspiration (every `SURPASS.md` row), plays as a new player, and sends each fault to its owner with the gap and the fix. Open FAILs never reach the user.
+
+**Independent Reviewer** (Opus, knows nothing)
+- Sees only the running game and unlabelled pictures of other live games. Starts negative, role-plays the game's target age range. `REVIEWER_BRIEF.md` word for word.
+
+## Always
+- One writer per file set and one agent per live app (Studio, Blender). Models before their animations.
+- Save and log after every step. Fixed facts go in files, not messages.
+- **Silence:** never play audio aloud. Mute and pause every video when a page loads, and close it after.
+- **No desktop control** (computer-use, bringing windows to the front). Playing through the Studio MCP is allowed and expected: `docs/system/README.md` "Playing headlessly".
+- No purchases, chat, sign-ins or exploit tools. No public publishing.
+- **Builder run size** (observed 2026-12-17; recheck): builders tended to stop after about 200 tool calls and call it "out of budget". Give one animation step or two to three small fixes per run, say the budget is plentiful, and ask for the proof inside the same run.

@@ -1,0 +1,7730 @@
+{
+ "ant evolution": [
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99605,
+   "down": 6831
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4794,
+   "up": 13417,
+   "down": 2421
+  },
+  {
+   "name": "Build an Ant Army",
+   "uid": 10779008709,
+   "pid": 105769791755055,
+   "ccu": 1307,
+   "up": 767,
+   "down": 223
+  },
+  {
+   "name": "[🐜] Ant Queen Simulator ",
+   "uid": 10780510126,
+   "pid": 112713437370764,
+   "ccu": 29,
+   "up": 19,
+   "down": 4
+  },
+  {
+   "name": "Be an Ant 🐜",
+   "uid": 10782889465,
+   "pid": 140194268685181,
+   "ccu": 2592,
+   "up": 152,
+   "down": 30
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "[🦂 SCORPION] Build an Ant Colony",
+   "uid": 10778046457,
+   "pid": 109329263555796,
+   "ccu": 15,
+   "up": 243,
+   "down": 33
+  },
+  {
+   "name": "[⛄] 2D Ants",
+   "uid": 10774997682,
+   "pid": 123912798817520,
+   "ccu": 121,
+   "up": 225,
+   "down": 202
+  },
+  {
+   "name": "[UPD 2 🐜] Insect Evolution",
+   "uid": 10779205529,
+   "pid": 92735784247058,
+   "ccu": 224,
+   "up": 64,
+   "down": 9
+  },
+  {
+   "name": "Ant War 🐜",
+   "uid": 3989869156,
+   "pid": 11157166793,
+   "ccu": 247,
+   "up": 71473,
+   "down": 8455
+  },
+  {
+   "name": "Ant Wars!",
+   "uid": 10170098121,
+   "pid": 115536041585679,
+   "ccu": 4,
+   "up": 38,
+   "down": 17
+  },
+  {
+   "name": "(2 WEEKS) Simple Ants",
+   "uid": 3388012996,
+   "pid": 8987209191,
+   "ccu": 85,
+   "up": 4778,
+   "down": 2508
+  },
+  {
+   "name": "Grow A Colony🐜",
+   "uid": 10601273666,
+   "pid": 103154273080028,
+   "ccu": 13,
+   "up": 12825,
+   "down": 2754
+  },
+  {
+   "name": "[🏜️] Centipede Evolution",
+   "uid": 10774635069,
+   "pid": 85723695244849,
+   "ccu": 36,
+   "up": 23,
+   "down": 10
+  },
+  {
+   "name": "+1 Ant Evolution 🐜",
+   "uid": 10768844188,
+   "pid": 99535442832160,
+   "ccu": 3,
+   "up": 495,
+   "down": 105
+  },
+  {
+   "name": "[UPDATE] My Ant Colony🐜",
+   "uid": 10778715696,
+   "pid": 80929532028224,
+   "ccu": 22,
+   "up": 120,
+   "down": 40
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "[🦗] Mantis Evolution",
+   "uid": 10777945570,
+   "pid": 80157966427045,
+   "ccu": 32,
+   "up": 11,
+   "down": 6
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "[🦖] Dino Evolution",
+   "uid": 10774695951,
+   "pid": 85419934539949,
+   "ccu": 404,
+   "up": 1860,
+   "down": 667
+  },
+  {
+   "name": "Wormface!",
+   "uid": 2135430017,
+   "pid": 5942932659,
+   "ccu": 37,
+   "up": 134543,
+   "down": 68405
+  },
+  {
+   "name": "[REBIRTHS!] Evolve and Survive",
+   "uid": 10773593821,
+   "pid": 93535339229896,
+   "ccu": 32,
+   "up": 517,
+   "down": 131
+  },
+  {
+   "name": "Ant World 🌍 [CENTIPEDE]",
+   "uid": 4865765672,
+   "pid": 14049732897,
+   "ccu": 8,
+   "up": 3339,
+   "down": 1650
+  },
+  {
+   "name": "🐛+1 Worm Evolution",
+   "uid": 10769460022,
+   "pid": 124917616810851,
+   "ccu": 1379,
+   "up": 4377,
+   "down": 620
+  },
+  {
+   "name": "[🕷️] Bug Survival: Evolve",
+   "uid": 10780649458,
+   "pid": 91147353168220,
+   "ccu": 27,
+   "up": 9,
+   "down": 5
+  },
+  {
+   "name": "Ants Eat Everything",
+   "uid": 4088286058,
+   "pid": 11503592098,
+   "ccu": 32,
+   "up": 2636,
+   "down": 1401
+  },
+  {
+   "name": "Clean The Bugs 🐜",
+   "uid": 10773059991,
+   "pid": 126810262789538,
+   "ccu": 2387,
+   "up": 14291,
+   "down": 1843
+  },
+  {
+   "name": "🐛 +1 Sandworm Evolution",
+   "uid": 10774102472,
+   "pid": 133063662061683,
+   "ccu": 21,
+   "up": 1250,
+   "down": 165
+  },
+  {
+   "name": "[🎄] Fish Evolve",
+   "uid": 10775510971,
+   "pid": 139928235401175,
+   "ccu": 6744,
+   "up": 13487,
+   "down": 2873
+  },
+  {
+   "name": "[🦖DINO] Reptile Evolution!",
+   "uid": 10778106109,
+   "pid": 80037559264935,
+   "ccu": 415,
+   "up": 1638,
+   "down": 481
+  },
+  {
+   "name": "Ants 🍎🐜",
+   "uid": 7797783515,
+   "pid": 124180759222403,
+   "ccu": 1,
+   "up": 218098,
+   "down": 4665
+  },
+  {
+   "name": "+1 Animal Mog Evolution",
+   "uid": 10766896060,
+   "pid": 134820818906933,
+   "ccu": 291,
+   "up": 13234,
+   "down": 1473
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "🐜My Ant Nest",
+   "uid": 10771283283,
+   "pid": 104979325169848,
+   "ccu": 1,
+   "up": 975,
+   "down": 268
+  },
+  {
+   "name": "[🎄CHRISTMAS UPDATE🎄] Make Your Bug",
+   "uid": 10774449616,
+   "pid": 127533309082038,
+   "ccu": 322,
+   "up": 1061,
+   "down": 363
+  },
+  {
+   "name": "True Ants Chapter 1: Ant Dominance",
+   "uid": 10776295211,
+   "pid": 129265904802185,
+   "ccu": 11,
+   "up": 27,
+   "down": 19
+  },
+  {
+   "name": "[UPD] Ant Colony Sim 🐜",
+   "uid": 9968770437,
+   "pid": 110603682197735,
+   "ccu": 14,
+   "up": 1997,
+   "down": 784
+  },
+  {
+   "name": "+1 Insect Evolution",
+   "uid": 10780971577,
+   "pid": 114654986607891,
+   "ccu": 5,
+   "up": 14,
+   "down": 3
+  },
+  {
+   "name": "Become A Centipede 🐛",
+   "uid": 7196892896,
+   "pid": 118875452221996,
+   "ccu": 1,
+   "up": 8173,
+   "down": 1571
+  },
+  {
+   "name": "[Winter❄️] My Animal Life!🐾",
+   "uid": 10769693153,
+   "pid": 136154607988315,
+   "ccu": 190,
+   "up": 1547,
+   "down": 655
+  }
+ ],
+ "evolution": [
+  {
+   "name": "Brainrot Evolution",
+   "uid": 7332711118,
+   "pid": 111989938562194,
+   "ccu": 1528,
+   "up": 1980092,
+   "down": 65972
+  },
+  {
+   "name": "[🌍 WORLD 3] +1 Arm Evolution",
+   "uid": 10778049375,
+   "pid": 72471577462443,
+   "ccu": 2372,
+   "up": 183,
+   "down": 50
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "[🎄] Fish Evolve",
+   "uid": 10775510971,
+   "pid": 139928235401175,
+   "ccu": 6744,
+   "up": 13487,
+   "down": 2873
+  },
+  {
+   "name": "Evolve A Pet",
+   "uid": 10772162465,
+   "pid": 87702110422798,
+   "ccu": 7634,
+   "up": 23773,
+   "down": 1647
+  },
+  {
+   "name": "[🌍W6] +1 Jutsu Evolution",
+   "uid": 10772942575,
+   "pid": 74346700213676,
+   "ccu": 3634,
+   "up": 11059,
+   "down": 502
+  },
+  {
+   "name": "+1 Cat to Lion Evolution",
+   "uid": 10782455045,
+   "pid": 137882866571596,
+   "ccu": 207,
+   "up": 44,
+   "down": 10
+  },
+  {
+   "name": "[UPD] Mob Evolution",
+   "uid": 10778023138,
+   "pid": 79070535189448,
+   "ccu": 605,
+   "up": 394,
+   "down": 162
+  },
+  {
+   "name": "Eat to Evolve 🦖",
+   "uid": 10774861888,
+   "pid": 112312722531412,
+   "ccu": 901,
+   "up": 1957,
+   "down": 703
+  },
+  {
+   "name": "[🕷️] Spider Evolution",
+   "uid": 10775006022,
+   "pid": 124666159204259,
+   "ccu": 2365,
+   "up": 222,
+   "down": 25
+  },
+  {
+   "name": "+1 Sword Warrior Evolution",
+   "uid": 10770511289,
+   "pid": 109057858722721,
+   "ccu": 125,
+   "up": 699,
+   "down": 87
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "Capybara Evolution",
+   "uid": 6925369391,
+   "pid": 134257874794717,
+   "ccu": 184,
+   "up": 856210,
+   "down": 16679
+  },
+  {
+   "name": "[🦖DINO] Reptile Evolution!",
+   "uid": 10778106109,
+   "pid": 80037559264935,
+   "ccu": 425,
+   "up": 1638,
+   "down": 481
+  },
+  {
+   "name": "[W4🌍] +1 Cat Evolution",
+   "uid": 10772419911,
+   "pid": 83855269216949,
+   "ccu": 9915,
+   "up": 15626,
+   "down": 756
+  },
+  {
+   "name": "[🎄] +1 Venom Evolution",
+   "uid": 10769464063,
+   "pid": 116448925875915,
+   "ccu": 2598,
+   "up": 283761,
+   "down": 10140
+  },
+  {
+   "name": "[❄️UPD] Evolution Ocean",
+   "uid": 10775252593,
+   "pid": 80258102383533,
+   "ccu": 769,
+   "up": 1679,
+   "down": 1039
+  },
+  {
+   "name": "Dragon Evolution",
+   "uid": 10775516134,
+   "pid": 96273757378181,
+   "ccu": 73,
+   "up": 656,
+   "down": 248
+  },
+  {
+   "name": "[UPD] +1 God Evolution",
+   "uid": 10778598557,
+   "pid": 140541278975053,
+   "ccu": 1299,
+   "up": 2260,
+   "down": 162
+  },
+  {
+   "name": "+1 Corrupted Scythe Evolution",
+   "uid": 10779820295,
+   "pid": 83810373686987,
+   "ccu": 1542,
+   "up": 346,
+   "down": 43
+  },
+  {
+   "name": "Ape Evolution",
+   "uid": 10778738385,
+   "pid": 139818547052177,
+   "ccu": 216,
+   "up": 205,
+   "down": 39
+  },
+  {
+   "name": "[🦖] Dino Evolution",
+   "uid": 10774695951,
+   "pid": 85419934539949,
+   "ccu": 404,
+   "up": 1860,
+   "down": 667
+  },
+  {
+   "name": "+1 Aura Evolution",
+   "uid": 10766061942,
+   "pid": 118535235240973,
+   "ccu": 7,
+   "up": 1244,
+   "down": 185
+  },
+  {
+   "name": "+1 Kaiju Evolution",
+   "uid": 10468581783,
+   "pid": 122191623866866,
+   "ccu": 49,
+   "up": 12180,
+   "down": 1087
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "+1 Youtuber Evolution",
+   "uid": 10768591350,
+   "pid": 139172293907695,
+   "ccu": 75,
+   "up": 5738,
+   "down": 231
+  },
+  {
+   "name": "[🦈] Fish Evolution",
+   "uid": 10773950761,
+   "pid": 99793814609866,
+   "ccu": 3,
+   "up": 20,
+   "down": 21
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99605,
+   "down": 6831
+  },
+  {
+   "name": "[⛩️] +1 Karate Evolution ",
+   "uid": 10767814721,
+   "pid": 137626413669175,
+   "ccu": 219,
+   "up": 56302,
+   "down": 791
+  },
+  {
+   "name": "Grow Wings!",
+   "uid": 10775233577,
+   "pid": 135213262003668,
+   "ccu": 16384,
+   "up": 144240,
+   "down": 5418
+  },
+  {
+   "name": "[🎅] +1 Cyborg Evolution",
+   "uid": 10774762393,
+   "pid": 82362889280033,
+   "ccu": 184,
+   "up": 317,
+   "down": 29
+  },
+  {
+   "name": "Squid Evolution",
+   "uid": 7779759515,
+   "pid": 126256521685154,
+   "ccu": 91,
+   "up": 239702,
+   "down": 4686
+  },
+  {
+   "name": " +1 Carnage Evolution! 🩸",
+   "uid": 10777040362,
+   "pid": 90894235725938,
+   "ccu": 130,
+   "up": 476,
+   "down": 86
+  },
+  {
+   "name": "[👑MONARCH👑] +1 Leviathan Evolution",
+   "uid": 10774223573,
+   "pid": 73435402573922,
+   "ccu": 751,
+   "up": 16927,
+   "down": 1964
+  },
+  {
+   "name": "[W4👹]+1 Slayer Evolution",
+   "uid": 10774392377,
+   "pid": 74393633879893,
+   "ccu": 2047,
+   "up": 19964,
+   "down": 606
+  },
+  {
+   "name": "Duck Evolution",
+   "uid": 8309059073,
+   "pid": 82712752264199,
+   "ccu": 30,
+   "up": 64887,
+   "down": 1496
+  },
+  {
+   "name": "+1 Stickman Evolution",
+   "uid": 10772831336,
+   "pid": 74839641911648,
+   "ccu": 1470,
+   "up": 4527,
+   "down": 316
+  },
+  {
+   "name": "+1 Speed Evolve 🦊 [Event]",
+   "uid": 10057343903,
+   "pid": 83569851223739,
+   "ccu": 777,
+   "up": 233107,
+   "down": 13235
+  },
+  {
+   "name": "Animal Evolution ",
+   "uid": 10769621197,
+   "pid": 95558786904444,
+   "ccu": 26,
+   "up": 1696,
+   "down": 115
+  },
+  {
+   "name": "Evolve a Cell",
+   "uid": 10768084263,
+   "pid": 75545101555306,
+   "ccu": 34,
+   "up": 11524,
+   "down": 3621
+  }
+ ],
+ "bug evolution": [
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 357,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "[🎄CHRISTMAS UPDATE🎄] Make Your Bug",
+   "uid": 10774449616,
+   "pid": 127533309082038,
+   "ccu": 339,
+   "up": 1061,
+   "down": 363
+  },
+  {
+   "name": "Little World 🌎",
+   "uid": 1946019424,
+   "pid": 5569431582,
+   "ccu": 7,
+   "up": 525461,
+   "down": 30642
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2209,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "[UPD 2 🐜] Insect Evolution",
+   "uid": 10779205529,
+   "pid": 92735784247058,
+   "ccu": 224,
+   "up": 64,
+   "down": 9
+  },
+  {
+   "name": "Clean The Bugs 🐜",
+   "uid": 10773059991,
+   "pid": 126810262789538,
+   "ccu": 2387,
+   "up": 14291,
+   "down": 1843
+  },
+  {
+   "name": "[🕷️] Bug Survival: Evolve",
+   "uid": 10780649458,
+   "pid": 91147353168220,
+   "ccu": 27,
+   "up": 9,
+   "down": 5
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "[🕷️] Spider Evolution",
+   "uid": 10775006022,
+   "pid": 124666159204259,
+   "ccu": 2326,
+   "up": 222,
+   "down": 25
+  },
+  {
+   "name": "Scorpion Evolution",
+   "uid": 10777316160,
+   "pid": 116635833129014,
+   "ccu": 13,
+   "up": 33,
+   "down": 12
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "Illegal Bugs",
+   "uid": 10780040818,
+   "pid": 118153915484731,
+   "ccu": 1212,
+   "up": 420,
+   "down": 73
+  },
+  {
+   "name": "+1 Bug Evolution",
+   "uid": 10788440422,
+   "pid": 95223258881128,
+   "ccu": 8,
+   "up": 3,
+   "down": 4
+  },
+  {
+   "name": "[❄️WINTER] Undergrowth Bug Survival🌿",
+   "uid": 10773576103,
+   "pid": 83661382686484,
+   "ccu": 12,
+   "up": 428,
+   "down": 225
+  },
+  {
+   "name": "🪱 Worm Evolution",
+   "uid": 10776694041,
+   "pid": 129678356558776,
+   "ccu": 1443,
+   "up": 2114,
+   "down": 235
+  },
+  {
+   "name": "[🦖DINO] Reptile Evolution!",
+   "uid": 10778106109,
+   "pid": 80037559264935,
+   "ccu": 415,
+   "up": 1638,
+   "down": 481
+  },
+  {
+   "name": "[REBIRTHS!] Evolve and Survive",
+   "uid": 10773593821,
+   "pid": 93535339229896,
+   "ccu": 32,
+   "up": 517,
+   "down": 131
+  },
+  {
+   "name": "[🦗] Mantis Evolution",
+   "uid": 10777945570,
+   "pid": 80157966427045,
+   "ccu": 32,
+   "up": 11,
+   "down": 6
+  },
+  {
+   "name": "[🏜️] Centipede Evolution",
+   "uid": 10774635069,
+   "pid": 85723695244849,
+   "ccu": 36,
+   "up": 23,
+   "down": 10
+  },
+  {
+   "name": "+1 Baddie Evolution 💅",
+   "uid": 10771797050,
+   "pid": 121311242023938,
+   "ccu": 339,
+   "up": 24628,
+   "down": 853
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4766,
+   "up": 13417,
+   "down": 2421
+  },
+  {
+   "name": "Beetle Evolution",
+   "uid": 10776883480,
+   "pid": 138754555573208,
+   "ccu": 0,
+   "up": 10,
+   "down": 3
+  },
+  {
+   "name": "+1 Insect Evolution",
+   "uid": 10780971577,
+   "pid": 114654986607891,
+   "ccu": 5,
+   "up": 14,
+   "down": 3
+  },
+  {
+   "name": "Become Hungry Worm",
+   "uid": 9539483725,
+   "pid": 127415661078736,
+   "ccu": 374,
+   "up": 11156,
+   "down": 3183
+  },
+  {
+   "name": "Bug Evolution: APEX [🦂] ",
+   "uid": 10770086363,
+   "pid": 84551846000833,
+   "ccu": 2,
+   "up": 80,
+   "down": 34
+  },
+  {
+   "name": "[CUSTOMIZATION] Cambria - Creature Survival",
+   "uid": 10774066980,
+   "pid": 116361821294893,
+   "ccu": 1276,
+   "up": 13317,
+   "down": 3675
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "Evolve A Bug",
+   "uid": 10776632842,
+   "pid": 90954621412359,
+   "ccu": 0,
+   "up": 26,
+   "down": 9
+  },
+  {
+   "name": "🐛+1 Worm Evolution",
+   "uid": 10769460022,
+   "pid": 124917616810851,
+   "ccu": 1379,
+   "up": 4377,
+   "down": 620
+  },
+  {
+   "name": "[🦖] Dino Evolution",
+   "uid": 10774695951,
+   "pid": 85419934539949,
+   "ccu": 404,
+   "up": 1860,
+   "down": 667
+  },
+  {
+   "name": "[🕷️]Spider Evolution",
+   "uid": 10776401605,
+   "pid": 84392992890644,
+   "ccu": 0,
+   "up": 18,
+   "down": 11
+  },
+  {
+   "name": "Centipede",
+   "uid": 1888174103,
+   "pid": 5391778736,
+   "ccu": 400,
+   "up": 57039,
+   "down": 20407
+  },
+  {
+   "name": "+1 Octopus Evolution",
+   "uid": 10774068626,
+   "pid": 138706234463889,
+   "ccu": 15,
+   "up": 303,
+   "down": 93
+  },
+  {
+   "name": "[🧱 PLASTER] Fatal Baboons",
+   "uid": 10733617110,
+   "pid": 93660722909304,
+   "ccu": 12618,
+   "up": 54344,
+   "down": 8805
+  },
+  {
+   "name": "Squid Evolution",
+   "uid": 7779759515,
+   "pid": 126256521685154,
+   "ccu": 91,
+   "up": 239702,
+   "down": 4686
+  },
+  {
+   "name": "🐛 Centipede Evolution [NEW ZONE]",
+   "uid": 10776146445,
+   "pid": 118994309813581,
+   "ccu": 92,
+   "up": 238,
+   "down": 74
+  },
+  {
+   "name": "[UPD] Mob Evolution",
+   "uid": 10778023138,
+   "pid": 79070535189448,
+   "ccu": 605,
+   "up": 394,
+   "down": 162
+  },
+  {
+   "name": "+1 SCP Evolution",
+   "uid": 10767607543,
+   "pid": 79637098109212,
+   "ccu": 74,
+   "up": 17253,
+   "down": 495
+  },
+  {
+   "name": "Evolve 3D [ALPHA]",
+   "uid": 5306874868,
+   "pid": 15383745583,
+   "ccu": 33,
+   "up": 16076,
+   "down": 4265
+  },
+  {
+   "name": "[❄️UPD] Zombie Evolution",
+   "uid": 10769673250,
+   "pid": 81399256699374,
+   "ccu": 22,
+   "up": 208,
+   "down": 47
+  }
+ ],
+ "insect evolution": [
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "[UPD 2 🐜] Insect Evolution",
+   "uid": 10779205529,
+   "pid": 92735784247058,
+   "ccu": 225,
+   "up": 64,
+   "down": 9
+  },
+  {
+   "name": "Little World 🌎",
+   "uid": 1946019424,
+   "pid": 5569431582,
+   "ccu": 7,
+   "up": 525461,
+   "down": 30642
+  },
+  {
+   "name": "[🎄CHRISTMAS UPDATE🎄] Make Your Bug",
+   "uid": 10774449616,
+   "pid": 127533309082038,
+   "ccu": 339,
+   "up": 1061,
+   "down": 363
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "[🦗] Mantis Evolution",
+   "uid": 10777945570,
+   "pid": 80157966427045,
+   "ccu": 32,
+   "up": 11,
+   "down": 6
+  },
+  {
+   "name": "[🕷️] Spider Evolution",
+   "uid": 10775006022,
+   "pid": 124666159204259,
+   "ccu": 2365,
+   "up": 222,
+   "down": 25
+  },
+  {
+   "name": "Beetle Evolution",
+   "uid": 10776883480,
+   "pid": 138754555573208,
+   "ccu": 0,
+   "up": 10,
+   "down": 3
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4794,
+   "up": 13417,
+   "down": 2421
+  },
+  {
+   "name": "[🐝] Bee Evolution",
+   "uid": 10776861930,
+   "pid": 97074628170983,
+   "ccu": 8,
+   "up": 42,
+   "down": 13
+  },
+  {
+   "name": "🐛 Centipede Evolution [NEW ZONE]",
+   "uid": 10776146445,
+   "pid": 118994309813581,
+   "ccu": 92,
+   "up": 238,
+   "down": 74
+  },
+  {
+   "name": "+1 Insect Evolution",
+   "uid": 10780971577,
+   "pid": 114654986607891,
+   "ccu": 5,
+   "up": 14,
+   "down": 3
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "Illegal Bugs",
+   "uid": 10780040818,
+   "pid": 118153915484731,
+   "ccu": 1208,
+   "up": 420,
+   "down": 73
+  },
+  {
+   "name": "[❄️WINTER] Undergrowth Bug Survival🌿",
+   "uid": 10773576103,
+   "pid": 83661382686484,
+   "ccu": 16,
+   "up": 428,
+   "down": 225
+  },
+  {
+   "name": "[🏜️] Centipede Evolution",
+   "uid": 10774635069,
+   "pid": 85723695244849,
+   "ccu": 36,
+   "up": 23,
+   "down": 10
+  },
+  {
+   "name": "Bug Evolution: APEX [🦂] ",
+   "uid": 10770086363,
+   "pid": 84551846000833,
+   "ccu": 2,
+   "up": 80,
+   "down": 34
+  },
+  {
+   "name": "[2x WEEKEND] Frost Evolution",
+   "uid": 10776538017,
+   "pid": 112124673821830,
+   "ccu": 5027,
+   "up": 447,
+   "down": 133
+  },
+  {
+   "name": "Evolve A Bug",
+   "uid": 10776632842,
+   "pid": 90954621412359,
+   "ccu": 0,
+   "up": 26,
+   "down": 9
+  },
+  {
+   "name": "Scorpion Evolution",
+   "uid": 10777316160,
+   "pid": 116635833129014,
+   "ccu": 14,
+   "up": 33,
+   "down": 12
+  },
+  {
+   "name": "Arthroworld [RE-OPENED]",
+   "uid": 2120165828,
+   "pid": 5914203250,
+   "ccu": 7,
+   "up": 8327,
+   "down": 2161
+  },
+  {
+   "name": "[🕷️] Bug Survival: Evolve",
+   "uid": 10780649458,
+   "pid": 91147353168220,
+   "ccu": 27,
+   "up": 9,
+   "down": 5
+  },
+  {
+   "name": "Brainrot Evolution",
+   "uid": 7332711118,
+   "pid": 111989938562194,
+   "ccu": 1528,
+   "up": 1980092,
+   "down": 65972
+  },
+  {
+   "name": "[🦋] Butterfly Evolution",
+   "uid": 10779185957,
+   "pid": 90374423175728,
+   "ccu": 181,
+   "up": 259,
+   "down": 80
+  },
+  {
+   "name": "Be a Bug",
+   "uid": 10774229579,
+   "pid": 137984487105356,
+   "ccu": 2,
+   "up": 38,
+   "down": 26
+  },
+  {
+   "name": "+1 Beast Animal Evolution",
+   "uid": 10766739167,
+   "pid": 119633710112903,
+   "ccu": 119,
+   "up": 285,
+   "down": 19
+  },
+  {
+   "name": "[🎄] Sandworm Symbiote Evolution",
+   "uid": 10777065076,
+   "pid": 98470255236513,
+   "ccu": 56,
+   "up": 660,
+   "down": 185
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "[REBIRTHS!] Evolve and Survive",
+   "uid": 10773593821,
+   "pid": 93535339229896,
+   "ccu": 29,
+   "up": 517,
+   "down": 131
+  },
+  {
+   "name": "+1 Bee Evolution 🐝",
+   "uid": 10272178661,
+   "pid": 74179497862418,
+   "ccu": 782,
+   "up": 19935,
+   "down": 707
+  },
+  {
+   "name": "Ant Life V3",
+   "uid": 9539338712,
+   "pid": 74366820697982,
+   "ccu": 20,
+   "up": 489,
+   "down": 171
+  },
+  {
+   "name": "Spider Evolution",
+   "uid": 10775506735,
+   "pid": 73870119843652,
+   "ccu": 20,
+   "up": 32,
+   "down": 32
+  },
+  {
+   "name": "Bug Ragdoll",
+   "uid": 10779584069,
+   "pid": 137536257069012,
+   "ccu": 74,
+   "up": 35,
+   "down": 31
+  },
+  {
+   "name": "Snipe For Animals",
+   "uid": 10776692342,
+   "pid": 134649509355224,
+   "ccu": 163440,
+   "up": 192463,
+   "down": 8659
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "Clean The Bugs 🐜",
+   "uid": 10773059991,
+   "pid": 126810262789538,
+   "ccu": 2348,
+   "up": 14291,
+   "down": 1843
+  },
+  {
+   "name": "Ant Life [MOBILE CONTROLS]",
+   "uid": 943242049,
+   "pid": 2628115891,
+   "ccu": 42,
+   "up": 83349,
+   "down": 32927
+  },
+  {
+   "name": "[UPD] Mob Evolution",
+   "uid": 10778023138,
+   "pid": 79070535189448,
+   "ccu": 605,
+   "up": 394,
+   "down": 162
+  },
+  {
+   "name": "[🕷️] Sort 5,000 Spiders",
+   "uid": 10779659500,
+   "pid": 118177291152048,
+   "ccu": 46,
+   "up": 347,
+   "down": 176
+  },
+  {
+   "name": "Giant Bug Zoo 🐞",
+   "uid": 10013145287,
+   "pid": 79442754394573,
+   "ccu": 10,
+   "up": 56336,
+   "down": 7658
+  }
+ ],
+ "grow": [
+  {
+   "name": "[🎅] Grow a Garden 🌶️",
+   "uid": 7436755782,
+   "pid": 126884695634066,
+   "ccu": 19772,
+   "up": 9459824,
+   "down": 1058262
+  },
+  {
+   "name": "Grow Wings!",
+   "uid": 10775233577,
+   "pid": 135213262003668,
+   "ccu": 16384,
+   "up": 144240,
+   "down": 5418
+  },
+  {
+   "name": "Grow a Fruit to Fight!",
+   "uid": 10771123244,
+   "pid": 88406859108552,
+   "ccu": 4962,
+   "up": 22768,
+   "down": 668
+  },
+  {
+   "name": "[New Codes] Grow Every Bite 2",
+   "uid": 10779226439,
+   "pid": 77074908221176,
+   "ccu": 1803,
+   "up": 4088,
+   "down": 208
+  },
+  {
+   "name": " Chop a Tree and Grow an Egg [🎄]",
+   "uid": 10774649708,
+   "pid": 86473586185495,
+   "ccu": 77648,
+   "up": 204791,
+   "down": 5147
+  },
+  {
+   "name": "Grow Tails!",
+   "uid": 10781136996,
+   "pid": 89405687169236,
+   "ccu": 216,
+   "up": 489,
+   "down": 38
+  },
+  {
+   "name": "Grow Plants 🌻",
+   "uid": 7637748042,
+   "pid": 99864067603811,
+   "ccu": 222,
+   "up": 45853,
+   "down": 4460
+  },
+  {
+   "name": "Growing Up 🦌🎄🎁",
+   "uid": 484789923,
+   "pid": 1182833048,
+   "ccu": 292,
+   "up": 616717,
+   "down": 98600
+  },
+  {
+   "name": "Eat Slimes to Grow HUGE",
+   "uid": 5493012775,
+   "pid": 15885874861,
+   "ccu": 192,
+   "up": 107681,
+   "down": 42835
+  },
+  {
+   "name": "[❄️] Grow Fins!",
+   "uid": 10780742768,
+   "pid": 128335050489367,
+   "ccu": 197,
+   "up": 104,
+   "down": 73
+  },
+  {
+   "name": "Grow A Concert",
+   "uid": 10782095153,
+   "pid": 88980472967773,
+   "ccu": 485,
+   "up": 83,
+   "down": 19
+  },
+  {
+   "name": "[🎄] Grow As Anomaly",
+   "uid": 10766787166,
+   "pid": 120121152269725,
+   "ccu": 155,
+   "up": 3397,
+   "down": 661
+  },
+  {
+   "name": "[🎅] Grow an Aquarium 🐠",
+   "uid": 10550750043,
+   "pid": 116102435125354,
+   "ccu": 1253,
+   "up": 3883,
+   "down": 238
+  },
+  {
+   "name": "Greedy Growers 🌱",
+   "uid": 10440833423,
+   "pid": 74102906764176,
+   "ccu": 161,
+   "up": 740555,
+   "down": 16103
+  },
+  {
+   "name": "[🎃] Eat To Grow!",
+   "uid": 8852740591,
+   "pid": 116659325942984,
+   "ccu": 7,
+   "up": 4008,
+   "down": 315
+  },
+  {
+   "name": "Grow Your Rubik's Cube!",
+   "uid": 7288553860,
+   "pid": 134116960937811,
+   "ccu": 341,
+   "up": 18881,
+   "down": 7351
+  },
+  {
+   "name": "Grow a Ville[🎄]",
+   "uid": 10768736402,
+   "pid": 131663479347350,
+   "ccu": 54,
+   "up": 728,
+   "down": 50
+  },
+  {
+   "name": "Grow or Die🌱",
+   "uid": 10764302574,
+   "pid": 99221606291080,
+   "ccu": 15,
+   "up": 4036,
+   "down": 4180
+  },
+  {
+   "name": "Grow Your Hair!",
+   "uid": 9814980222,
+   "pid": 128293675673586,
+   "ccu": 480,
+   "up": 508,
+   "down": 221
+  },
+  {
+   "name": "[💥] +1 Giant Evolution",
+   "uid": 10771713941,
+   "pid": 119112170195067,
+   "ccu": 26,
+   "up": 60,
+   "down": 39
+  },
+  {
+   "name": "Grow A Forest 🌲",
+   "uid": 7553550762,
+   "pid": 98842088254794,
+   "ccu": 35,
+   "up": 41646,
+   "down": 1363
+  },
+  {
+   "name": "[UPD 3 🔥] Grow A Dragon",
+   "uid": 10737101552,
+   "pid": 129894652722990,
+   "ccu": 21,
+   "up": 6092,
+   "down": 548
+  },
+  {
+   "name": "[UPD] Grow a Snowman ❄️",
+   "uid": 10771298299,
+   "pid": 119677249947365,
+   "ccu": 63,
+   "up": 1961,
+   "down": 238
+  },
+  {
+   "name": "[🎄] Growing Problem",
+   "uid": 10768604630,
+   "pid": 82439767007540,
+   "ccu": 238,
+   "up": 99,
+   "down": 54
+  },
+  {
+   "name": "+1 Grow Your Arm",
+   "uid": 10776918902,
+   "pid": 98903458133609,
+   "ccu": 15,
+   "up": 28,
+   "down": 8
+  },
+  {
+   "name": "Grow haven!",
+   "uid": 10780206084,
+   "pid": 73856135475139,
+   "ccu": 17,
+   "up": 182,
+   "down": 34
+  },
+  {
+   "name": "Grow Your Legs! 🦕",
+   "uid": 9278337831,
+   "pid": 75795124595940,
+   "ccu": 6,
+   "up": 18012,
+   "down": 1968
+  },
+  {
+   "name": "[❄️] Grow And Build Giants",
+   "uid": 10766219563,
+   "pid": 77404099482468,
+   "ccu": 107,
+   "up": 10669,
+   "down": 700
+  },
+  {
+   "name": "Grow Crystals! 💎",
+   "uid": 6951473456,
+   "pid": 103439779532083,
+   "ccu": 74,
+   "up": 105742,
+   "down": 2914
+  },
+  {
+   "name": "Get Tall and Fall",
+   "uid": 8828612659,
+   "pid": 130565641176498,
+   "ccu": 707,
+   "up": 242627,
+   "down": 4718
+  },
+  {
+   "name": "Grow Every Step",
+   "uid": 8090417646,
+   "pid": 79616092364801,
+   "ccu": 6,
+   "up": 22876,
+   "down": 1714
+  },
+  {
+   "name": "Grow A Valley",
+   "uid": 10769895332,
+   "pid": 115706237665543,
+   "ccu": 7,
+   "up": 450,
+   "down": 55
+  },
+  {
+   "name": "Plant grass on Mars",
+   "uid": 10777472158,
+   "pid": 112715416137665,
+   "ccu": 5020,
+   "up": 5589,
+   "down": 3250
+  },
+  {
+   "name": "[UPDATE] Grow and Pack ",
+   "uid": 10771055462,
+   "pid": 78981023213470,
+   "ccu": 91,
+   "up": 2307,
+   "down": 229
+  },
+  {
+   "name": "1 Tap = 1 Grow 💪",
+   "uid": 10770403876,
+   "pid": 107905084876273,
+   "ccu": 34,
+   "up": 153,
+   "down": 21
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4794,
+   "up": 13417,
+   "down": 2421
+  },
+  {
+   "name": "Growblox",
+   "uid": 10773501077,
+   "pid": 112863874972771,
+   "ccu": 766,
+   "up": 5368,
+   "down": 1351
+  },
+  {
+   "name": "Grow A Colony🐜",
+   "uid": 10601273666,
+   "pid": 103154273080028,
+   "ccu": 13,
+   "up": 12825,
+   "down": 2754
+  },
+  {
+   "name": "Grow A Candy Garden 🍭",
+   "uid": 7520720788,
+   "pid": 101302080977584,
+   "ccu": 17,
+   "up": 111263,
+   "down": 2647
+  },
+  {
+   "name": "Grow Beanstalk For Brainrots!",
+   "uid": 9704343971,
+   "pid": 71827913900569,
+   "ccu": 134,
+   "up": 267221,
+   "down": 10371
+  }
+ ],
+ "become": [
+  {
+   "name": "Become a Billionaire 💸",
+   "uid": 10138977250,
+   "pid": 90704250333473,
+   "ccu": 146,
+   "up": 27488,
+   "down": 4351
+  },
+  {
+   "name": "⚽ Be a Soccer Legend",
+   "uid": 10770566869,
+   "pid": 92316656787977,
+   "ccu": 1874,
+   "up": 83906,
+   "down": 4504
+  },
+  {
+   "name": "Become Famous Every Second",
+   "uid": 10774720389,
+   "pid": 90080968958899,
+   "ccu": 34,
+   "up": 23,
+   "down": 41
+  },
+  {
+   "name": "[WINTER EVENT] Become A Striker",
+   "uid": 10769393753,
+   "pid": 95595934595844,
+   "ccu": 142,
+   "up": 12665,
+   "down": 4185
+  },
+  {
+   "name": "[FNAF UPDATE] Be The Biggest Streamer",
+   "uid": 10772284025,
+   "pid": 87324870231331,
+   "ccu": 2026,
+   "up": 18267,
+   "down": 4097
+  },
+  {
+   "name": "[UPDATE] Become Tiky and Everything Else Again",
+   "uid": 7249197897,
+   "pid": 132451615664022,
+   "ccu": 65,
+   "up": 10966,
+   "down": 3191
+  },
+  {
+   "name": "Become Every Funky Characters 2",
+   "uid": 6817718202,
+   "pid": 130051490899281,
+   "ccu": 128,
+   "up": 747,
+   "down": 92
+  },
+  {
+   "name": "[❄️] Become Dr Doom ",
+   "uid": 10774074563,
+   "pid": 78290556195786,
+   "ccu": 840,
+   "up": 2041,
+   "down": 117
+  },
+  {
+   "name": "Become A Sherubhai",
+   "uid": 10777320370,
+   "pid": 93193266903296,
+   "ccu": 40,
+   "up": 837,
+   "down": 246
+  },
+  {
+   "name": "Become Hungry Worm",
+   "uid": 9539483725,
+   "pid": 127415661078736,
+   "ccu": 361,
+   "up": 11156,
+   "down": 3183
+  },
+  {
+   "name": "Eat fruits and become fat simulator",
+   "uid": 1805003421,
+   "pid": 5176030093,
+   "ccu": 20,
+   "up": 5150,
+   "down": 2528
+  },
+  {
+   "name": "Become the Squishy Dumpling!",
+   "uid": 10775177898,
+   "pid": 129936903015275,
+   "ccu": 155,
+   "up": 501,
+   "down": 729
+  },
+  {
+   "name": "[WORLD 6] Become a Brainrot",
+   "uid": 9963622286,
+   "pid": 99255447043899,
+   "ccu": 305,
+   "up": 55690,
+   "down": 7520
+  },
+  {
+   "name": "Become The President 💸",
+   "uid": 10632403679,
+   "pid": 125535187832289,
+   "ccu": 24,
+   "up": 3682,
+   "down": 173
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "Be a Teacher! [MULTIPLAYER]",
+   "uid": 10773667387,
+   "pid": 77029236360021,
+   "ccu": 179,
+   "up": 1410,
+   "down": 1008
+  },
+  {
+   "name": "Become a Game Developer",
+   "uid": 10774381786,
+   "pid": 98432121850794,
+   "ccu": 11,
+   "up": 88,
+   "down": 32
+  },
+  {
+   "name": "[🩺 CAREER] Become a Surgeon!",
+   "uid": 10774620040,
+   "pid": 72924428878867,
+   "ccu": 93,
+   "up": 474,
+   "down": 219
+  },
+  {
+   "name": "Become a Baby!",
+   "uid": 10775344387,
+   "pid": 103503944565546,
+   "ccu": 144,
+   "up": 1505,
+   "down": 281
+  },
+  {
+   "name": "[UPD🎄] Become a DRAGON!",
+   "uid": 10772934650,
+   "pid": 121174668936194,
+   "ccu": 327,
+   "up": 9754,
+   "down": 448
+  },
+  {
+   "name": "[🪐WORLD 4] Become the Hulk!",
+   "uid": 10772010475,
+   "pid": 111478325650978,
+   "ccu": 35,
+   "up": 2009,
+   "down": 69
+  },
+  {
+   "name": "Become What You Type [BETA]",
+   "uid": 10777031126,
+   "pid": 122291078177514,
+   "ccu": 36,
+   "up": 88,
+   "down": 170
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "Become SCP-096",
+   "uid": 3214915144,
+   "pid": 8401705986,
+   "ccu": 100,
+   "up": 4995,
+   "down": 2274
+  },
+  {
+   "name": "[UPD] Become the President!",
+   "uid": 10772573480,
+   "pid": 137056520706264,
+   "ccu": 239,
+   "up": 249,
+   "down": 102
+  },
+  {
+   "name": "Be a Streamer",
+   "uid": 10776197702,
+   "pid": 97653598579650,
+   "ccu": 302,
+   "up": 2282,
+   "down": 122
+  },
+  {
+   "name": "Become the Potato! [NEW LOCATION]",
+   "uid": 10772735708,
+   "pid": 116722973795182,
+   "ccu": 136,
+   "up": 3522,
+   "down": 1107
+  },
+  {
+   "name": "Become The Boss!",
+   "uid": 10782324981,
+   "pid": 115997190865666,
+   "ccu": 2023,
+   "up": 178,
+   "down": 37
+  },
+  {
+   "name": "[✈️ UPD] Become a Plane and Fly",
+   "uid": 6172721363,
+   "pid": 18207529184,
+   "ccu": 19,
+   "up": 173619,
+   "down": 12692
+  },
+  {
+   "name": "[⚔️RAID] +1 Iron Man Evolution",
+   "uid": 10773147339,
+   "pid": 74542969598556,
+   "ccu": 341,
+   "up": 2132,
+   "down": 69
+  },
+  {
+   "name": "Become a Pencil Fighter",
+   "uid": 10773339148,
+   "pid": 105183292854823,
+   "ccu": 72,
+   "up": 1019,
+   "down": 120
+  },
+  {
+   "name": "🎯 BECOME A PRO!",
+   "uid": 10778291933,
+   "pid": 76007060264591,
+   "ccu": 23,
+   "up": 49,
+   "down": 49
+  },
+  {
+   "name": "Become Fast",
+   "uid": 9661317127,
+   "pid": 95464759497572,
+   "ccu": 28,
+   "up": 5131,
+   "down": 1182
+  },
+  {
+   "name": "[🎄UPDATE] Trainee 🎤 Become a KPOP Idol!",
+   "uid": 10774150089,
+   "pid": 103142655666136,
+   "ccu": 331,
+   "up": 1986,
+   "down": 591
+  },
+  {
+   "name": "Become A Planet",
+   "uid": 4990825014,
+   "pid": 14448027601,
+   "ccu": 19,
+   "up": 16867,
+   "down": 8401
+  },
+  {
+   "name": "Become An Egg",
+   "uid": 10774976330,
+   "pid": 104904447329061,
+   "ccu": 5,
+   "up": 45,
+   "down": 26
+  },
+  {
+   "name": "Be a Youtuber",
+   "uid": 10773905845,
+   "pid": 97644597956727,
+   "ccu": 229,
+   "up": 1577,
+   "down": 314
+  },
+  {
+   "name": "🥊Train to Be The Strongest👑",
+   "uid": 10774537379,
+   "pid": 101736195149406,
+   "ccu": 518,
+   "up": 140,
+   "down": 79
+  },
+  {
+   "name": "Become An Animal",
+   "uid": 10774496619,
+   "pid": 94393391177748,
+   "ccu": 1,
+   "up": 67,
+   "down": 7
+  },
+  {
+   "name": "Become Cosmic Garou",
+   "uid": 10209946456,
+   "pid": 107432686083376,
+   "ccu": 8,
+   "up": 565,
+   "down": 222
+  }
+ ],
+ "eat to grow": [
+  {
+   "name": "Get Tall and Fall",
+   "uid": 8828612659,
+   "pid": 130565641176498,
+   "ccu": 707,
+   "up": 242627,
+   "down": 4718
+  },
+  {
+   "name": "[New Codes] Grow Every Bite 2",
+   "uid": 10779226439,
+   "pid": 77074908221176,
+   "ccu": 1773,
+   "up": 4091,
+   "down": 208
+  },
+  {
+   "name": "[🎄] Eat the World",
+   "uid": 5677613211,
+   "pid": 16480898254,
+   "ccu": 1946,
+   "up": 1118115,
+   "down": 62412
+  },
+  {
+   "name": "[🎃] Eat To Grow!",
+   "uid": 8852740591,
+   "pid": 116659325942984,
+   "ccu": 7,
+   "up": 4008,
+   "down": 315
+  },
+  {
+   "name": "Eat to Evolve 🦖",
+   "uid": 10774861888,
+   "pid": 112312722531412,
+   "ccu": 914,
+   "up": 1957,
+   "down": 703
+  },
+  {
+   "name": "Eat Pizza to Grow GIGACHAD",
+   "uid": 6678539460,
+   "pid": 86688009497733,
+   "ccu": 590,
+   "up": 28400,
+   "down": 5127
+  },
+  {
+   "name": "Eat Blobs Simulator",
+   "uid": 3149100453,
+   "pid": 8200787440,
+   "ccu": 486,
+   "up": 185666,
+   "down": 55048
+  },
+  {
+   "name": "Eat The City! 🕳️ ",
+   "uid": 9351498585,
+   "pid": 132656935310517,
+   "ccu": 247,
+   "up": 1729,
+   "down": 739
+  },
+  {
+   "name": "Eat Slimes to Grow HUGE",
+   "uid": 5493012775,
+   "pid": 15885874861,
+   "ccu": 165,
+   "up": 107681,
+   "down": 42835
+  },
+  {
+   "name": "Ball Eating Simulator",
+   "uid": 5295289103,
+   "pid": 15352354257,
+   "ccu": 182,
+   "up": 154047,
+   "down": 14171
+  },
+  {
+   "name": "[🍔] Eat To Grow",
+   "uid": 10766628664,
+   "pid": 96394288091697,
+   "ccu": 0,
+   "up": 46,
+   "down": 30
+  },
+  {
+   "name": "How Big Will You Grow?",
+   "uid": 7904658126,
+   "pid": 135612848930583,
+   "ccu": 65,
+   "up": 245333,
+   "down": 5212
+  },
+  {
+   "name": "Eat Food To Be Strong",
+   "uid": 10159083602,
+   "pid": 84874661159535,
+   "ccu": 129,
+   "up": 319,
+   "down": 195
+  },
+  {
+   "name": "Block Eaters",
+   "uid": 4924919110,
+   "pid": 14237317686,
+   "ccu": 17,
+   "up": 2818,
+   "down": 1477
+  },
+  {
+   "name": "Eat Blobs to Grow MASSIVE",
+   "uid": 6515096150,
+   "pid": 82647344334312,
+   "ccu": 35,
+   "up": 39765,
+   "down": 16996
+  },
+  {
+   "name": "[UPD] Eat to Evolve",
+   "uid": 10774223733,
+   "pid": 118986708482428,
+   "ccu": 10,
+   "up": 19,
+   "down": 8
+  },
+  {
+   "name": "[🎄] Grow As Anomaly",
+   "uid": 10766787166,
+   "pid": 120121152269725,
+   "ccu": 155,
+   "up": 3397,
+   "down": 661
+  },
+  {
+   "name": "Grow Your Legs! 🦕",
+   "uid": 9278337831,
+   "pid": 75795124595940,
+   "ccu": 4,
+   "up": 18012,
+   "down": 1968
+  },
+  {
+   "name": "+1 Tall to Escape",
+   "uid": 10592860091,
+   "pid": 140334945309841,
+   "ccu": 124,
+   "up": 48621,
+   "down": 897
+  },
+  {
+   "name": "[UPD1] +1 Size to Become Giant",
+   "uid": 10769351646,
+   "pid": 110387481640353,
+   "ccu": 7,
+   "up": 42,
+   "down": 21
+  },
+  {
+   "name": "Eat Blobs To Grow Huge",
+   "uid": 10772325821,
+   "pid": 74479601414472,
+   "ccu": 3,
+   "up": 16,
+   "down": 19
+  },
+  {
+   "name": "+1 Fat Every Second 🍔",
+   "uid": 4290156271,
+   "pid": 12166287786,
+   "ccu": 8,
+   "up": 414612,
+   "down": 22949
+  },
+  {
+   "name": "Become Hungry Worm",
+   "uid": 9539483725,
+   "pid": 127415661078736,
+   "ccu": 374,
+   "up": 11156,
+   "down": 3183
+  },
+  {
+   "name": "+1 Skinny To Buff! 💪",
+   "uid": 10044436370,
+   "pid": 113652013073306,
+   "ccu": 108,
+   "up": 2193,
+   "down": 375
+  },
+  {
+   "name": "[🎅PART 2] Eat 1 Million Cookies 🍪",
+   "uid": 10775760200,
+   "pid": 128798909540153,
+   "ccu": 4418,
+   "up": 51857,
+   "down": 992
+  },
+  {
+   "name": "[🎅] Fish Eat Fish",
+   "uid": 10301035348,
+   "pid": 86237374088598,
+   "ccu": 364,
+   "up": 61999,
+   "down": 3778
+  },
+  {
+   "name": "🏡 Eat BrookHaven To Grow Huge!",
+   "uid": 9090549928,
+   "pid": 70498258639648,
+   "ccu": 8,
+   "up": 95,
+   "down": 165
+  },
+  {
+   "name": "1 Tap = 1 Grow 💪",
+   "uid": 10770403876,
+   "pid": 107905084876273,
+   "ccu": 34,
+   "up": 153,
+   "down": 21
+  },
+  {
+   "name": "Eat fruits and become fat simulator",
+   "uid": 1805003421,
+   "pid": 5176030093,
+   "ccu": 20,
+   "up": 5150,
+   "down": 2528
+  },
+  {
+   "name": "+1 Fat Per Click",
+   "uid": 10329213173,
+   "pid": 128329680321338,
+   "ccu": 211,
+   "up": 40252,
+   "down": 2396
+  },
+  {
+   "name": "Every Click +1 Eat 🍔",
+   "uid": 6683166603,
+   "pid": 104239938688296,
+   "ccu": 235,
+   "up": 26349,
+   "down": 1624
+  },
+  {
+   "name": "Eat Brainrot To Grow HUGE",
+   "uid": 8162737913,
+   "pid": 130709722424357,
+   "ccu": 8,
+   "up": 1104,
+   "down": 353
+  },
+  {
+   "name": "[🔥] EAT OTHERS 🍔",
+   "uid": 9796441304,
+   "pid": 121425305223131,
+   "ccu": 8,
+   "up": 6946,
+   "down": 1792
+  },
+  {
+   "name": "Blob Vs Blobs 🟢Eat and Grow",
+   "uid": 10779088571,
+   "pid": 70478685747828,
+   "ccu": 10,
+   "up": 2,
+   "down": 3
+  },
+  {
+   "name": "Chomp & Grow!",
+   "uid": 10772896318,
+   "pid": 131606411520705,
+   "ccu": 51,
+   "up": 148,
+   "down": 137
+  },
+  {
+   "name": "Wormface!",
+   "uid": 2135430017,
+   "pid": 5942932659,
+   "ccu": 37,
+   "up": 134543,
+   "down": 68405
+  },
+  {
+   "name": "[💥] +1 Giant Evolution",
+   "uid": 10771713941,
+   "pid": 119112170195067,
+   "ccu": 26,
+   "up": 60,
+   "down": 39
+  },
+  {
+   "name": "Eat Blobs to Grow",
+   "uid": 6657302929,
+   "pid": 123169634929542,
+   "ccu": 2,
+   "up": 4386,
+   "down": 638
+  },
+  {
+   "name": "🎄 Christmas Slimes: Eat to Grow! [🎁 UPDATE]",
+   "uid": 10774899208,
+   "pid": 123080099413282,
+   "ccu": 0,
+   "up": 8,
+   "down": 1
+  },
+  {
+   "name": " Eating Simulator 🍔",
+   "uid": 10265680472,
+   "pid": 82098026279840,
+   "ccu": 3,
+   "up": 34,
+   "down": 24
+  }
+ ],
+ "size": [
+  {
+   "name": "obby but you shrink every stage",
+   "uid": 4227209361,
+   "pid": 11942767512,
+   "ccu": 32546,
+   "up": 4509,
+   "down": 2927
+  },
+  {
+   "name": "+1 Size Per Step",
+   "uid": 10755740733,
+   "pid": 105628884072988,
+   "ccu": 1135,
+   "up": 3571,
+   "down": 321
+  },
+  {
+   "name": "[UPD1] +1 Size to Become Giant",
+   "uid": 10769351646,
+   "pid": 110387481640353,
+   "ccu": 7,
+   "up": 42,
+   "down": 21
+  },
+  {
+   "name": "Size Comparison Creator (VERSION 2.1)",
+   "uid": 6956529781,
+   "pid": 72260242247571,
+   "ccu": 23,
+   "up": 495,
+   "down": 340
+  },
+  {
+   "name": "1 Tap = 1 Grow 💪",
+   "uid": 10770403876,
+   "pid": 107905084876273,
+   "ccu": 37,
+   "up": 153,
+   "down": 21
+  },
+  {
+   "name": "[RETURN] Pop Culture Size Comparison",
+   "uid": 8717106398,
+   "pid": 101234472682501,
+   "ccu": 10,
+   "up": 532,
+   "down": 87
+  },
+  {
+   "name": "[❄️] Giant Size RP",
+   "uid": 5885972633,
+   "pid": 17188330696,
+   "ccu": 116,
+   "up": 4837,
+   "down": 1734
+  },
+  {
+   "name": "🌍Accurate Size Comparison🌍",
+   "uid": 7544970474,
+   "pid": 80958600893359,
+   "ccu": 18,
+   "up": 2594,
+   "down": 289
+  },
+  {
+   "name": "Would You Rather: Size Tower 🐜 🐘",
+   "uid": 10774112718,
+   "pid": 119684164007877,
+   "ccu": 9,
+   "up": 23,
+   "down": 11
+  },
+  {
+   "name": "Ragdoll Giants [UPD 3]",
+   "uid": 10777972329,
+   "pid": 130289784792428,
+   "ccu": 3022,
+   "up": 1354,
+   "down": 592
+  },
+  {
+   "name": "Realistic Size Comparison!",
+   "uid": 10220688368,
+   "pid": 138895217977592,
+   "ccu": 16,
+   "up": 6222,
+   "down": 620
+  },
+  {
+   "name": "💪Size Legends Simulator",
+   "uid": 3608732146,
+   "pid": 9731911476,
+   "ccu": 55,
+   "up": 1217312,
+   "down": 23275
+  },
+  {
+   "name": "Easy Size Obby",
+   "uid": 4956911744,
+   "pid": 14337656835,
+   "ccu": 610,
+   "up": 11681,
+   "down": 5672
+  },
+  {
+   "name": "Super Size Simulator!",
+   "uid": 3948971834,
+   "pid": 10952577763,
+   "ccu": 0,
+   "up": 698,
+   "down": 1210
+  },
+  {
+   "name": "Eat fruits and become fat simulator",
+   "uid": 1805003421,
+   "pid": 5176030093,
+   "ccu": 24,
+   "up": 5150,
+   "down": 2528
+  },
+  {
+   "name": "Eat Slimes to Grow HUGE",
+   "uid": 5493012775,
+   "pid": 15885874861,
+   "ccu": 192,
+   "up": 107681,
+   "down": 42835
+  },
+  {
+   "name": "Grow Your Rubik's Cube!",
+   "uid": 7288553860,
+   "pid": 134116960937811,
+   "ccu": 341,
+   "up": 18881,
+   "down": 7351
+  },
+  {
+   "name": "[💥] +1 Giant Evolution",
+   "uid": 10771713941,
+   "pid": 119112170195067,
+   "ccu": 26,
+   "up": 60,
+   "down": 39
+  },
+  {
+   "name": "Guess The Real Size",
+   "uid": 10766390665,
+   "pid": 103168011197605,
+   "ccu": 250,
+   "up": 26042,
+   "down": 3613
+  },
+  {
+   "name": "[🎃] Eat To Grow!",
+   "uid": 8852740591,
+   "pid": 116659325942984,
+   "ccu": 7,
+   "up": 4008,
+   "down": 315
+  },
+  {
+   "name": "+1 Size Every Second",
+   "uid": 6752440425,
+   "pid": 117131591222760,
+   "ccu": 49,
+   "up": 4451,
+   "down": 1341
+  },
+  {
+   "name": "obby but you get smaller every stage",
+   "uid": 7729422550,
+   "pid": 133466274094328,
+   "ccu": 309,
+   "up": 22198,
+   "down": 42910
+  },
+  {
+   "name": "+1 Fat Every Second 🍔",
+   "uid": 4290156271,
+   "pid": 12166287786,
+   "ccu": 11,
+   "up": 414612,
+   "down": 22949
+  },
+  {
+   "name": "Size Trolling Tower",
+   "uid": 8555435464,
+   "pid": 100525395125411,
+   "ccu": 17,
+   "up": 9706,
+   "down": 1213
+  },
+  {
+   "name": "Size Incremental [V0.2]",
+   "uid": 8546913132,
+   "pid": 132568893182288,
+   "ccu": 5,
+   "up": 2763,
+   "down": 1165
+  },
+  {
+   "name": "[🪀 REVAMP + TOY WORLD 🧸] +1 Shrink per Step",
+   "uid": 10011808151,
+   "pid": 91695551099066,
+   "ccu": 44,
+   "up": 219203,
+   "down": 10017
+  },
+  {
+   "name": "Big and Bigger! [GROW OBBY]",
+   "uid": 10774673523,
+   "pid": 108605207363567,
+   "ccu": 54,
+   "up": 525,
+   "down": 513
+  },
+  {
+   "name": "[UPD] obby but you get tinier every stage",
+   "uid": 10774795801,
+   "pid": 80263474558659,
+   "ccu": 1922,
+   "up": 8712,
+   "down": 5258
+  },
+  {
+   "name": "[🎄XMAS] obby but you get BIGGER every stage",
+   "uid": 10774725886,
+   "pid": 131591297167339,
+   "ccu": 28,
+   "up": 306,
+   "down": 409
+  },
+  {
+   "name": "Tallest Things Comparison",
+   "uid": 4763821055,
+   "pid": 13728135146,
+   "ccu": 1,
+   "up": 722,
+   "down": 90
+  },
+  {
+   "name": "[WINTER 🎄] +1 Roll Size",
+   "uid": 10772876590,
+   "pid": 135668150276582,
+   "ccu": 0,
+   "up": 21,
+   "down": 5
+  },
+  {
+   "name": "[❄️XMAS] +1 Size escape (BRAINROT)",
+   "uid": 10770562579,
+   "pid": 76888090854541,
+   "ccu": 1,
+   "up": 14,
+   "down": 3
+  },
+  {
+   "name": "[❄️] Universe Size Comparison",
+   "uid": 6288010657,
+   "pid": 18558796347,
+   "ccu": 18,
+   "up": 1548,
+   "down": 517
+  },
+  {
+   "name": "Eat The Entire Universe",
+   "uid": 6911962756,
+   "pid": 97093219051236,
+   "ccu": 5,
+   "up": 1011,
+   "down": 2766
+  },
+  {
+   "name": "How Big Will You Grow?",
+   "uid": 7904658126,
+   "pid": 135612848930583,
+   "ccu": 65,
+   "up": 245333,
+   "down": 5212
+  },
+  {
+   "name": "REVAMP Destroy Full Size City",
+   "uid": 1084723619,
+   "pid": 3009035476,
+   "ccu": 16,
+   "up": 3925,
+   "down": 2632
+  },
+  {
+   "name": "[New Codes] Grow Every Bite 2",
+   "uid": 10779226439,
+   "pid": 77074908221176,
+   "ccu": 1773,
+   "up": 4091,
+   "down": 208
+  },
+  {
+   "name": "Become A Giant!",
+   "uid": 10533400893,
+   "pid": 129843281073069,
+   "ccu": 0,
+   "up": 19,
+   "down": 11
+  },
+  {
+   "name": "[🎄] Eat the World",
+   "uid": 5677613211,
+   "pid": 16480898254,
+   "ccu": 1963,
+   "up": 1118115,
+   "down": 62412
+  },
+  {
+   "name": "Bigger Every Step! 🎯",
+   "uid": 8185839087,
+   "pid": 108284916145176,
+   "ccu": 104,
+   "up": 13335,
+   "down": 2787
+  }
+ ],
+ "+1 size": [
+  {
+   "name": "+1 Size Per Step",
+   "uid": 10755740733,
+   "pid": 105628884072988,
+   "ccu": 1135,
+   "up": 3571,
+   "down": 321
+  },
+  {
+   "name": "+1 Size Every Second",
+   "uid": 6752440425,
+   "pid": 117131591222760,
+   "ccu": 54,
+   "up": 4451,
+   "down": 1341
+  },
+  {
+   "name": "obby but you shrink every stage",
+   "uid": 4227209361,
+   "pid": 11942767512,
+   "ccu": 31747,
+   "up": 4509,
+   "down": 2927
+  },
+  {
+   "name": "[UPD1] +1 Size to Become Giant",
+   "uid": 10769351646,
+   "pid": 110387481640353,
+   "ccu": 7,
+   "up": 42,
+   "down": 21
+  },
+  {
+   "name": "[New Codes] Grow Every Bite 2",
+   "uid": 10779226439,
+   "pid": 77074908221176,
+   "ccu": 1773,
+   "up": 4091,
+   "down": 208
+  },
+  {
+   "name": "1 Tap = 1 Grow 💪",
+   "uid": 10770403876,
+   "pid": 107905084876273,
+   "ccu": 34,
+   "up": 153,
+   "down": 21
+  },
+  {
+   "name": "How Big Will You Grow?",
+   "uid": 7904658126,
+   "pid": 135612848930583,
+   "ccu": 65,
+   "up": 245333,
+   "down": 5212
+  },
+  {
+   "name": "[💥] +1 Giant Evolution",
+   "uid": 10771713941,
+   "pid": 119112170195067,
+   "ccu": 26,
+   "up": 60,
+   "down": 39
+  },
+  {
+   "name": "[🎄XMAS] obby but you get BIGGER every stage",
+   "uid": 10774725886,
+   "pid": 131591297167339,
+   "ccu": 28,
+   "up": 306,
+   "down": 409
+  },
+  {
+   "name": "[W7]🍔+1 Size Per Click",
+   "uid": 10755279115,
+   "pid": 84520985780496,
+   "ccu": 24,
+   "up": 1248,
+   "down": 51
+  },
+  {
+   "name": "💪Size Legends Simulator",
+   "uid": 3608732146,
+   "pid": 9731911476,
+   "ccu": 64,
+   "up": 1217312,
+   "down": 23275
+  },
+  {
+   "name": "+1 Size Every Click",
+   "uid": 7305218517,
+   "pid": 130947277173550,
+   "ccu": 15,
+   "up": 1027,
+   "down": 525
+  },
+  {
+   "name": "Grow Every Step",
+   "uid": 8090417646,
+   "pid": 79616092364801,
+   "ccu": 6,
+   "up": 22876,
+   "down": 1714
+  },
+  {
+   "name": "[🪀 REVAMP + TOY WORLD 🧸] +1 Shrink per Step",
+   "uid": 10011808151,
+   "pid": 91695551099066,
+   "ccu": 44,
+   "up": 219203,
+   "down": 10017
+  },
+  {
+   "name": "Grow Your Rubik's Cube!",
+   "uid": 7288553860,
+   "pid": 134116960937811,
+   "ccu": 365,
+   "up": 18881,
+   "down": 7351
+  },
+  {
+   "name": "Eat Slimes to Grow HUGE",
+   "uid": 5493012775,
+   "pid": 15885874861,
+   "ccu": 165,
+   "up": 107681,
+   "down": 42835
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "Gain Size Every Second",
+   "uid": 9802485460,
+   "pid": 140001255138459,
+   "ccu": 2,
+   "up": 4573,
+   "down": 504
+  },
+  {
+   "name": "[🎄] +1 Arm Length 💪",
+   "uid": 10767110259,
+   "pid": 129286807537154,
+   "ccu": 1902,
+   "up": 37873,
+   "down": 837
+  },
+  {
+   "name": "+1 Size Every Step 👣",
+   "uid": 10771370442,
+   "pid": 113329992252126,
+   "ccu": 1,
+   "up": 48,
+   "down": 21
+  },
+  {
+   "name": "+1 Size Destruction",
+   "uid": 10768202106,
+   "pid": 134892793221462,
+   "ccu": 0,
+   "up": 29,
+   "down": 3
+  },
+  {
+   "name": "Every Second You Get Taller",
+   "uid": 4027164793,
+   "pid": 11302866821,
+   "ccu": 39,
+   "up": 12549,
+   "down": 4851
+  },
+  {
+   "name": "+1 Tall to Escape",
+   "uid": 10592860091,
+   "pid": 140334945309841,
+   "ccu": 124,
+   "up": 48619,
+   "down": 897
+  },
+  {
+   "name": "Bigger Every Step! 🎯",
+   "uid": 8185839087,
+   "pid": 108284916145176,
+   "ccu": 104,
+   "up": 13335,
+   "down": 2787
+  },
+  {
+   "name": "+1 Sword Size Every Second",
+   "uid": 10777305372,
+   "pid": 137297830901218,
+   "ccu": 84,
+   "up": 7368,
+   "down": 750
+  },
+  {
+   "name": "+1 Centipede Legs",
+   "uid": 10774438220,
+   "pid": 76925380866393,
+   "ccu": 1572,
+   "up": 2137,
+   "down": 341
+  },
+  {
+   "name": "+1 Strength to Grow Your Arm!",
+   "uid": 10310999762,
+   "pid": 86259628805375,
+   "ccu": 671,
+   "up": 48958,
+   "down": 1888
+  },
+  {
+   "name": "Get +1 Size Every Second",
+   "uid": 5449152204,
+   "pid": 15763040994,
+   "ccu": 0,
+   "up": 992,
+   "down": 122
+  },
+  {
+   "name": "+1 Fat Every Second 🍔",
+   "uid": 4290156271,
+   "pid": 12166287786,
+   "ccu": 11,
+   "up": 414612,
+   "down": 22949
+  },
+  {
+   "name": "[💪] Steal Size from others!",
+   "uid": 9778862115,
+   "pid": 107703642762425,
+   "ccu": 66,
+   "up": 4387,
+   "down": 1762
+  },
+  {
+   "name": "[🎃] Eat To Grow!",
+   "uid": 8852740591,
+   "pid": 116659325942984,
+   "ccu": 7,
+   "up": 4008,
+   "down": 315
+  },
+  {
+   "name": "Be Giant",
+   "uid": 7924808019,
+   "pid": 108941758270310,
+   "ccu": 0,
+   "up": 546,
+   "down": 442
+  },
+  {
+   "name": "+1 Blocks Every Second",
+   "uid": 4341358490,
+   "pid": 12331842898,
+   "ccu": 50,
+   "up": 124833,
+   "down": 7901
+  },
+  {
+   "name": "Become Famous Every Second",
+   "uid": 10774720389,
+   "pid": 90080968958899,
+   "ccu": 34,
+   "up": 23,
+   "down": 41
+  },
+  {
+   "name": "Every Second Your Neck Grows",
+   "uid": 4126062678,
+   "pid": 11636534838,
+   "ccu": 51,
+   "up": 94899,
+   "down": 14689
+  },
+  {
+   "name": "+1 Size Every +1 Step ",
+   "uid": 7813949376,
+   "pid": 129248882032127,
+   "ccu": 0,
+   "up": 1792,
+   "down": 1618
+  },
+  {
+   "name": "[W11] +1 Old Per Step ",
+   "uid": 10765293581,
+   "pid": 89064620323613,
+   "ccu": 10,
+   "up": 3385,
+   "down": 141
+  },
+  {
+   "name": "[❄️] Giant Size RP",
+   "uid": 5885972633,
+   "pid": 17188330696,
+   "ccu": 122,
+   "up": 4837,
+   "down": 1734
+  },
+  {
+   "name": "+1 Size Per Step",
+   "uid": 9490955987,
+   "pid": 70627181932766,
+   "ccu": 0,
+   "up": 7673,
+   "down": 199
+  },
+  {
+   "name": "Get Tall and Fall",
+   "uid": 8828612659,
+   "pid": 130565641176498,
+   "ccu": 693,
+   "up": 242627,
+   "down": 4718
+  }
+ ],
+ "animal evolution": [
+  {
+   "name": "Animal Evolution ",
+   "uid": 10769621197,
+   "pid": 95558786904444,
+   "ccu": 26,
+   "up": 1696,
+   "down": 115
+  },
+  {
+   "name": "+1 Speed Evolve 🦊 [Event]",
+   "uid": 10057343903,
+   "pid": 83569851223739,
+   "ccu": 777,
+   "up": 233107,
+   "down": 13235
+  },
+  {
+   "name": "[GINGERBREAD] MorphUp!",
+   "uid": 9815834699,
+   "pid": 133203197541113,
+   "ccu": 1149,
+   "up": 130957,
+   "down": 18478
+  },
+  {
+   "name": "Animal Evolution",
+   "uid": 10778018543,
+   "pid": 126923649584744,
+   "ccu": 31,
+   "up": 31,
+   "down": 10
+  },
+  {
+   "name": "Animal Evolution Simulator",
+   "uid": 3358419523,
+   "pid": 8880590553,
+   "ccu": 11,
+   "up": 105368,
+   "down": 10561
+  },
+  {
+   "name": "[HARPY🦅] FERAL 🐺 Animal Survival",
+   "uid": 10771881861,
+   "pid": 108901361810209,
+   "ccu": 13297,
+   "up": 51772,
+   "down": 9390
+  },
+  {
+   "name": "Evolve A Pet",
+   "uid": 10772162465,
+   "pid": 87702110422798,
+   "ccu": 7735,
+   "up": 23756,
+   "down": 1645
+  },
+  {
+   "name": "+1 Animal Mog Evolution",
+   "uid": 10766896060,
+   "pid": 134820818906933,
+   "ccu": 285,
+   "up": 13234,
+   "down": 1473
+  },
+  {
+   "name": "[2x WEEKEND] Animal Evolution",
+   "uid": 10778480759,
+   "pid": 125914794826142,
+   "ccu": 382,
+   "up": 339,
+   "down": 54
+  },
+  {
+   "name": "[🎄] Fish Evolve",
+   "uid": 10775510971,
+   "pid": 139928235401175,
+   "ccu": 6744,
+   "up": 13474,
+   "down": 2871
+  },
+  {
+   "name": "+1 Beast Animal Evolution",
+   "uid": 10766739167,
+   "pid": 119633710112903,
+   "ccu": 125,
+   "up": 285,
+   "down": 19
+  },
+  {
+   "name": "+1 Animal Evolution",
+   "uid": 10786891918,
+   "pid": 101043244761974,
+   "ccu": 54,
+   "up": 8,
+   "down": 4
+  },
+  {
+   "name": "[Winter❄️] My Animal Life!🐾",
+   "uid": 10769693153,
+   "pid": 136154607988315,
+   "ccu": 190,
+   "up": 1547,
+   "down": 655
+  },
+  {
+   "name": "[🧬] Animal Evolution",
+   "uid": 9948786536,
+   "pid": 102141929209481,
+   "ccu": 1,
+   "up": 9442,
+   "down": 1070
+  },
+  {
+   "name": "[4x WEEKEND] Farm Animals Evolution",
+   "uid": 10780690138,
+   "pid": 85624648291815,
+   "ccu": 538,
+   "up": 56,
+   "down": 13
+  },
+  {
+   "name": "Snipe Animal Evolution",
+   "uid": 10783166373,
+   "pid": 138870629403930,
+   "ccu": 273,
+   "up": 106,
+   "down": 30
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88394,
+   "down": 15835
+  },
+  {
+   "name": "[🦖DINO] Reptile Evolution!",
+   "uid": 10778106109,
+   "pid": 80037559264935,
+   "ccu": 415,
+   "up": 1637,
+   "down": 481
+  },
+  {
+   "name": "Capybara Evolution",
+   "uid": 6925369391,
+   "pid": 134257874794717,
+   "ccu": 186,
+   "up": 856210,
+   "down": 16679
+  },
+  {
+   "name": "+1 Cat to Lion Evolution",
+   "uid": 10782455045,
+   "pid": 137882866571596,
+   "ccu": 207,
+   "up": 44,
+   "down": 10
+  },
+  {
+   "name": "Animal Evolution 🎄",
+   "uid": 10772608311,
+   "pid": 139595158241680,
+   "ccu": 1,
+   "up": 55,
+   "down": 28
+  },
+  {
+   "name": "Savannah Life",
+   "uid": 6174994284,
+   "pid": 18214855317,
+   "ccu": 3005,
+   "up": 311228,
+   "down": 21032
+  },
+  {
+   "name": "+1 Animal Evolution",
+   "uid": 10776908662,
+   "pid": 99003806833493,
+   "ccu": 8,
+   "up": 26,
+   "down": 4
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "[HUNT] My Dino Life! 🦖",
+   "uid": 10455741150,
+   "pid": 129692563688057,
+   "ccu": 452,
+   "up": 17157,
+   "down": 5969
+  },
+  {
+   "name": "Animal Evolution",
+   "uid": 10732370877,
+   "pid": 104740035706521,
+   "ccu": 0,
+   "up": 21,
+   "down": 22
+  },
+  {
+   "name": "[BOSSES!] Animal Evolution!",
+   "uid": 10775343506,
+   "pid": 131992858870324,
+   "ccu": 2,
+   "up": 50,
+   "down": 37
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "[V8] +1 Jump Evolve Tower",
+   "uid": 9499439936,
+   "pid": 71706515477118,
+   "ccu": 545,
+   "up": 14620,
+   "down": 4648
+  },
+  {
+   "name": "Animal Evolution Survival",
+   "uid": 10773713100,
+   "pid": 116293120603161,
+   "ccu": 3,
+   "up": 68,
+   "down": 49
+  },
+  {
+   "name": "+1 Horror Animals Evolution",
+   "uid": 10777499090,
+   "pid": 78459568761382,
+   "ccu": 14,
+   "up": 42,
+   "down": 13
+  },
+  {
+   "name": "+1 Animal Evolution ",
+   "uid": 10775709991,
+   "pid": 133072634810818,
+   "ccu": 13,
+   "up": 17,
+   "down": 30
+  },
+  {
+   "name": "[🦖] Dino Evolution",
+   "uid": 10774695951,
+   "pid": 85419934539949,
+   "ccu": 404,
+   "up": 1860,
+   "down": 667
+  },
+  {
+   "name": "[W4🌍] +1 Cat Evolution",
+   "uid": 10772419911,
+   "pid": 83855269216949,
+   "ccu": 9851,
+   "up": 15626,
+   "down": 756
+  },
+  {
+   "name": "+1 Dino Evolution",
+   "uid": 10664667515,
+   "pid": 103138601755519,
+   "ccu": 294,
+   "up": 17038,
+   "down": 1838
+  },
+  {
+   "name": "[🐲] Evolve Animals To Dragons",
+   "uid": 10779980455,
+   "pid": 103771988806276,
+   "ccu": 12,
+   "up": 25,
+   "down": 8
+  },
+  {
+   "name": "[UPDATE 😈] running monkeys",
+   "uid": 10778951107,
+   "pid": 126402251376886,
+   "ccu": 10054,
+   "up": 9770,
+   "down": 1907
+  },
+  {
+   "name": "Brainrot Evolution",
+   "uid": 7332711118,
+   "pid": 111989938562194,
+   "ccu": 1528,
+   "up": 1980092,
+   "down": 65972
+  },
+  {
+   "name": "Ape Evolution",
+   "uid": 10778738385,
+   "pid": 139818547052177,
+   "ccu": 232,
+   "up": 205,
+   "down": 39
+  },
+  {
+   "name": "Animal Evolution [🦁]",
+   "uid": 9452909136,
+   "pid": 136294590711908,
+   "ccu": 0,
+   "up": 16,
+   "down": 11
+  }
+ ],
+ "bug": [
+  {
+   "name": "Clean The Bugs 🐜",
+   "uid": 10773059991,
+   "pid": 126810262789538,
+   "ccu": 2348,
+   "up": 14291,
+   "down": 1843
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "[🎄CHRISTMAS UPDATE🎄] Make Your Bug",
+   "uid": 10774449616,
+   "pid": 127533309082038,
+   "ccu": 322,
+   "up": 1061,
+   "down": 363
+  },
+  {
+   "name": "Bug Ragdoll",
+   "uid": 10779584069,
+   "pid": 137536257069012,
+   "ccu": 65,
+   "up": 35,
+   "down": 31
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4794,
+   "up": 13417,
+   "down": 2421
+  },
+  {
+   "name": "Illegal Bugs",
+   "uid": 10780040818,
+   "pid": 118153915484731,
+   "ccu": 1212,
+   "up": 418,
+   "down": 73
+  },
+  {
+   "name": "Little World 🌎",
+   "uid": 1946019424,
+   "pid": 5569431582,
+   "ccu": 7,
+   "up": 525461,
+   "down": 30642
+  },
+  {
+   "name": "Little Warzone [INDEV] - Ants, Bugs and More!",
+   "uid": 4916226397,
+   "pid": 14209010447,
+   "ccu": 35,
+   "up": 7505,
+   "down": 2152
+  },
+  {
+   "name": "Catch Bugs!🐞",
+   "uid": 9663757076,
+   "pid": 80943018226476,
+   "ccu": 16,
+   "up": 162151,
+   "down": 5173
+  },
+  {
+   "name": "Be a Bug",
+   "uid": 10774229579,
+   "pid": 137984487105356,
+   "ccu": 2,
+   "up": 38,
+   "down": 26
+  },
+  {
+   "name": "[❄️WINTER] Undergrowth Bug Survival🌿",
+   "uid": 10773576103,
+   "pid": 83661382686484,
+   "ccu": 16,
+   "up": 428,
+   "down": 225
+  },
+  {
+   "name": "Arthroworld [RE-OPENED]",
+   "uid": 2120165828,
+   "pid": 5914203250,
+   "ccu": 7,
+   "up": 8327,
+   "down": 2161
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "Bug Playground",
+   "uid": 10774570819,
+   "pid": 75081874882234,
+   "ccu": 61,
+   "up": 1793,
+   "down": 416
+  },
+  {
+   "name": "[🐝87🐞]Find the Bug",
+   "uid": 8248724558,
+   "pid": 90934502932255,
+   "ccu": 44,
+   "up": 9038,
+   "down": 452
+  },
+  {
+   "name": "POV: You are a cockroach in my house",
+   "uid": 2133174191,
+   "pid": 5938672061,
+   "ccu": 40,
+   "up": 65895,
+   "down": 20184
+  },
+  {
+   "name": "[🐞] Draw a Bug ",
+   "uid": 10776421743,
+   "pid": 98233904809358,
+   "ccu": 82,
+   "up": 69,
+   "down": 31
+  },
+  {
+   "name": "[🕷️] Bug Survival: Evolve",
+   "uid": 10780649458,
+   "pid": 91147353168220,
+   "ccu": 27,
+   "up": 9,
+   "down": 5
+  },
+  {
+   "name": "Chimera Bugs（キメラバグズ）",
+   "uid": 10775854151,
+   "pid": 74180577021927,
+   "ccu": 19,
+   "up": 20,
+   "down": 7
+  },
+  {
+   "name": "[UPD 2 🐜] Insect Evolution",
+   "uid": 10779205529,
+   "pid": 92735784247058,
+   "ccu": 224,
+   "up": 64,
+   "down": 9
+  },
+  {
+   "name": "Centipede",
+   "uid": 1888174103,
+   "pid": 5391778736,
+   "ccu": 400,
+   "up": 57039,
+   "down": 20407
+  },
+  {
+   "name": "Giant Bug Zoo 🐞",
+   "uid": 10013145287,
+   "pid": 79442754394573,
+   "ccu": 10,
+   "up": 56336,
+   "down": 7658
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1579,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "Steal a Bug",
+   "uid": 10769596597,
+   "pid": 119419457714677,
+   "ccu": 11,
+   "up": 681,
+   "down": 99
+  },
+  {
+   "name": "Command a Bug Army",
+   "uid": 10779665448,
+   "pid": 91245053960716,
+   "ccu": 18,
+   "up": 8,
+   "down": 1
+  },
+  {
+   "name": "[🦗] Mantis Evolution",
+   "uid": 10777945570,
+   "pid": 80157966427045,
+   "ccu": 32,
+   "up": 11,
+   "down": 6
+  },
+  {
+   "name": "[BETA] BEETLE BRAVE",
+   "uid": 10767401661,
+   "pid": 113165363578945,
+   "ccu": 3,
+   "up": 243,
+   "down": 48
+  },
+  {
+   "name": "🕷️Creature Sandbox",
+   "uid": 10071070271,
+   "pid": 85138359869414,
+   "ccu": 215,
+   "up": 3952,
+   "down": 1248
+  },
+  {
+   "name": "Grow A Colony🐜",
+   "uid": 10601273666,
+   "pid": 103154273080028,
+   "ccu": 11,
+   "up": 12825,
+   "down": 2754
+  },
+  {
+   "name": " [UPD] Sandworm Playground",
+   "uid": 10774386745,
+   "pid": 88246556972100,
+   "ccu": 1621,
+   "up": 15897,
+   "down": 2676
+  },
+  {
+   "name": "Throw Food For Bugs!",
+   "uid": 10775639607,
+   "pid": 109565809061093,
+   "ccu": 0,
+   "up": 12,
+   "down": 1
+  },
+  {
+   "name": "Insect Sandbox",
+   "uid": 3392830146,
+   "pid": 9004056779,
+   "ccu": 2,
+   "up": 2158,
+   "down": 847
+  },
+  {
+   "name": "Catch and Ride a Bug 🐞",
+   "uid": 10775486059,
+   "pid": 110295395839661,
+   "ccu": 1,
+   "up": 27,
+   "down": 6
+  },
+  {
+   "name": "Spider",
+   "uid": 1776914212,
+   "pid": 5118969548,
+   "ccu": 2362,
+   "up": 650264,
+   "down": 219986
+  },
+  {
+   "name": "Be Bug ",
+   "uid": 10773880378,
+   "pid": 127384007553281,
+   "ccu": 1,
+   "up": 19,
+   "down": 14
+  },
+  {
+   "name": "[RAIN!] Kingdom of The Termites",
+   "uid": 6377934184,
+   "pid": 18827535618,
+   "ccu": 26,
+   "up": 4745,
+   "down": 1613
+  },
+  {
+   "name": "Beeface!",
+   "uid": 2383988292,
+   "pid": 6410967163,
+   "ccu": 143,
+   "up": 227693,
+   "down": 19831
+  },
+  {
+   "name": "[REBIRTHS!] Evolve and Survive",
+   "uid": 10773593821,
+   "pid": 93535339229896,
+   "ccu": 32,
+   "up": 517,
+   "down": 131
+  },
+  {
+   "name": "Tame Giant Bugs🐞 ",
+   "uid": 10772396877,
+   "pid": 99245469502871,
+   "ccu": 7,
+   "up": 910,
+   "down": 101
+  }
+ ],
+ "insect": [
+  {
+   "name": "Clean The Bugs 🐜",
+   "uid": 10773059991,
+   "pid": 126810262789538,
+   "ccu": 2387,
+   "up": 14291,
+   "down": 1843
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 357,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "[UPD 2 🐜] Insect Evolution",
+   "uid": 10779205529,
+   "pid": 92735784247058,
+   "ccu": 225,
+   "up": 64,
+   "down": 9
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4766,
+   "up": 13417,
+   "down": 2421
+  },
+  {
+   "name": "Bug Ragdoll",
+   "uid": 10779584069,
+   "pid": 137536257069012,
+   "ccu": 65,
+   "up": 35,
+   "down": 31
+  },
+  {
+   "name": "[🎄CHRISTMAS UPDATE🎄] Make Your Bug",
+   "uid": 10774449616,
+   "pid": 127533309082038,
+   "ccu": 322,
+   "up": 1061,
+   "down": 363
+  },
+  {
+   "name": "Arthroworld [RE-OPENED]",
+   "uid": 2120165828,
+   "pid": 5914203250,
+   "ccu": 7,
+   "up": 8327,
+   "down": 2161
+  },
+  {
+   "name": "Insect Sandbox",
+   "uid": 3392830146,
+   "pid": 9004056779,
+   "ccu": 2,
+   "up": 2158,
+   "down": 847
+  },
+  {
+   "name": "[🕷️] Bug Survival: Evolve",
+   "uid": 10780649458,
+   "pid": 91147353168220,
+   "ccu": 27,
+   "up": 9,
+   "down": 5
+  },
+  {
+   "name": "Little World 🌎",
+   "uid": 1946019424,
+   "pid": 5569431582,
+   "ccu": 7,
+   "up": 525461,
+   "down": 30642
+  },
+  {
+   "name": "Illegal Bugs",
+   "uid": 10780040818,
+   "pid": 118153915484731,
+   "ccu": 1208,
+   "up": 420,
+   "down": 73
+  },
+  {
+   "name": "Catch Bugs!🐞",
+   "uid": 9663757076,
+   "pid": 80943018226476,
+   "ccu": 16,
+   "up": 162151,
+   "down": 5173
+  },
+  {
+   "name": "[❄️WINTER] Undergrowth Bug Survival🌿",
+   "uid": 10773576103,
+   "pid": 83661382686484,
+   "ccu": 16,
+   "up": 428,
+   "down": 225
+  },
+  {
+   "name": "Chimera Bugs（キメラバグズ）",
+   "uid": 10775854151,
+   "pid": 74180577021927,
+   "ccu": 17,
+   "up": 20,
+   "down": 7
+  },
+  {
+   "name": "Centipede",
+   "uid": 1888174103,
+   "pid": 5391778736,
+   "ccu": 400,
+   "up": 57039,
+   "down": 20407
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "[🦗] Mantis Evolution",
+   "uid": 10777945570,
+   "pid": 80157966427045,
+   "ccu": 32,
+   "up": 11,
+   "down": 6
+  },
+  {
+   "name": " [UPD] Sandworm Playground",
+   "uid": 10774386745,
+   "pid": 88246556972100,
+   "ccu": 1621,
+   "up": 15897,
+   "down": 2676
+  },
+  {
+   "name": "[🐝87🐞]Find the Bug",
+   "uid": 8248724558,
+   "pid": 90934502932255,
+   "ccu": 44,
+   "up": 9038,
+   "down": 452
+  },
+  {
+   "name": "Be a Bug",
+   "uid": 10774229579,
+   "pid": 137984487105356,
+   "ccu": 2,
+   "up": 38,
+   "down": 26
+  },
+  {
+   "name": "Beeface!",
+   "uid": 2383988292,
+   "pid": 6410967163,
+   "ccu": 143,
+   "up": 227693,
+   "down": 19831
+  },
+  {
+   "name": "[BETA] BEETLE BRAVE",
+   "uid": 10767401661,
+   "pid": 113165363578945,
+   "ccu": 3,
+   "up": 243,
+   "down": 48
+  },
+  {
+   "name": "[🏜️] Centipede Evolution",
+   "uid": 10774635069,
+   "pid": 85723695244849,
+   "ccu": 36,
+   "up": 23,
+   "down": 10
+  },
+  {
+   "name": "Ant War 🐜",
+   "uid": 3989869156,
+   "pid": 11157166793,
+   "ccu": 251,
+   "up": 71473,
+   "down": 8455
+  },
+  {
+   "name": "🕷️Creature Sandbox",
+   "uid": 10071070271,
+   "pid": 85138359869414,
+   "ccu": 215,
+   "up": 3952,
+   "down": 1248
+  },
+  {
+   "name": "Beetle Evolution",
+   "uid": 10776883480,
+   "pid": 138754555573208,
+   "ccu": 0,
+   "up": 10,
+   "down": 3
+  },
+  {
+   "name": "[🐞] Draw a Bug ",
+   "uid": 10776421743,
+   "pid": 98233904809358,
+   "ccu": 82,
+   "up": 69,
+   "down": 31
+  },
+  {
+   "name": "POV: You are a cockroach in my house",
+   "uid": 2133174191,
+   "pid": 5938672061,
+   "ccu": 51,
+   "up": 65895,
+   "down": 20184
+  },
+  {
+   "name": "Catch and Ride a Bug 🐞",
+   "uid": 10775486059,
+   "pid": 110295395839661,
+   "ccu": 1,
+   "up": 27,
+   "down": 6
+  },
+  {
+   "name": "Giant Bug Zoo 🐞",
+   "uid": 10013145287,
+   "pid": 79442754394573,
+   "ccu": 10,
+   "up": 56336,
+   "down": 7658
+  },
+  {
+   "name": "Catch a Bug Army",
+   "uid": 10770690458,
+   "pid": 115061894718110,
+   "ccu": 14,
+   "up": 19,
+   "down": 6
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "+1 Insect Evolution",
+   "uid": 10780971577,
+   "pid": 114654986607891,
+   "ccu": 5,
+   "up": 14,
+   "down": 3
+  },
+  {
+   "name": "[UPD] Ant Colony Sim 🐜",
+   "uid": 9968770437,
+   "pid": 110603682197735,
+   "ccu": 14,
+   "up": 1997,
+   "down": 784
+  },
+  {
+   "name": "Bug Splat 🐞🐛",
+   "uid": 8888778825,
+   "pid": 97313702190637,
+   "ccu": 1,
+   "up": 5,
+   "down": 2
+  },
+  {
+   "name": "(2 WEEKS) Simple Ants",
+   "uid": 3388012996,
+   "pid": 8987209191,
+   "ccu": 85,
+   "up": 4778,
+   "down": 2508
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "Catch a Bug🐞",
+   "uid": 10777977320,
+   "pid": 81283442595751,
+   "ccu": 23,
+   "up": 29,
+   "down": 17
+  },
+  {
+   "name": "🦠Parasite Simulator [UPD]",
+   "uid": 10773896446,
+   "pid": 87935648944176,
+   "ccu": 69,
+   "up": 5754,
+   "down": 2538
+  },
+  {
+   "name": "Little Warzone [INDEV] - Ants, Bugs and More!",
+   "uid": 4916226397,
+   "pid": 14209010447,
+   "ccu": 35,
+   "up": 7505,
+   "down": 2152
+  }
+ ],
+ "eat": [
+  {
+   "name": "Mukbang Game [Testing]🍜🍧!",
+   "uid": 9978329815,
+   "pid": 74188431054457,
+   "ccu": 13998,
+   "up": 335781,
+   "down": 27450
+  },
+  {
+   "name": "[🎄] Eat the World",
+   "uid": 5677613211,
+   "pid": 16480898254,
+   "ccu": 1963,
+   "up": 1118115,
+   "down": 62412
+  },
+  {
+   "name": "[🎅PART 2] Eat 1 Million Cookies 🍪",
+   "uid": 10775760200,
+   "pid": 128798909540153,
+   "ccu": 4418,
+   "up": 51890,
+   "down": 992
+  },
+  {
+   "name": "Eat An Egg",
+   "uid": 10782555916,
+   "pid": 121208663904291,
+   "ccu": 2064,
+   "up": 2352,
+   "down": 418
+  },
+  {
+   "name": "[❄️] Eat THE Ice Cream ",
+   "uid": 10769850160,
+   "pid": 122457853396363,
+   "ccu": 1508,
+   "up": 14142,
+   "down": 1334
+  },
+  {
+   "name": "Eat Blobs Simulator",
+   "uid": 3149100453,
+   "pid": 8200787440,
+   "ccu": 473,
+   "up": 185666,
+   "down": 55048
+  },
+  {
+   "name": "eat stuf get fat",
+   "uid": 4592676978,
+   "pid": 13159565330,
+   "ccu": 1519,
+   "up": 26172,
+   "down": 22048
+  },
+  {
+   "name": "Convenience Store in Korea ASMR",
+   "uid": 10020287053,
+   "pid": 71647048889071,
+   "ccu": 444,
+   "up": 38426,
+   "down": 3945
+  },
+  {
+   "name": "Eat Slimes to Grow HUGE",
+   "uid": 5493012775,
+   "pid": 15885874861,
+   "ccu": 192,
+   "up": 107681,
+   "down": 42835
+  },
+  {
+   "name": "Eat The City! 🕳️ ",
+   "uid": 9351498585,
+   "pid": 132656935310517,
+   "ccu": 247,
+   "up": 1729,
+   "down": 739
+  },
+  {
+   "name": "Every Click +1 Eat 🍔",
+   "uid": 6683166603,
+   "pid": 104239938688296,
+   "ccu": 235,
+   "up": 26349,
+   "down": 1624
+  },
+  {
+   "name": "Eat Pizza to Grow GIGACHAD",
+   "uid": 6678539460,
+   "pid": 86688009497733,
+   "ccu": 575,
+   "up": 28400,
+   "down": 5127
+  },
+  {
+   "name": "Eat Everything In A Grocery Store",
+   "uid": 10769188452,
+   "pid": 128201586883489,
+   "ccu": 195,
+   "up": 18141,
+   "down": 2127
+  },
+  {
+   "name": "[NEW MAPS🍝] Eat The Spaghetti!",
+   "uid": 10778953393,
+   "pid": 129198052292061,
+   "ccu": 39,
+   "up": 57,
+   "down": 46
+  },
+  {
+   "name": "🧑‍💼🍣 Conveyor Sushi Restaurant",
+   "uid": 4193032947,
+   "pid": 11848247239,
+   "ccu": 505,
+   "up": 527314,
+   "down": 21517
+  },
+  {
+   "name": "Eat The Supermarket",
+   "uid": 10769290949,
+   "pid": 84095570078816,
+   "ccu": 74,
+   "up": 2286,
+   "down": 519
+  },
+  {
+   "name": "Eat Me! (2 Player Teamwork Obby)",
+   "uid": 4994021198,
+   "pid": 14458441964,
+   "ccu": 12,
+   "up": 15832,
+   "down": 4300
+  },
+  {
+   "name": "Breakfast House 🎄RP",
+   "uid": 9312746495,
+   "pid": 120299070926116,
+   "ccu": 118,
+   "up": 18301,
+   "down": 2043
+  },
+  {
+   "name": "🍔 Eat or Run!",
+   "uid": 10774817921,
+   "pid": 74381530245029,
+   "ccu": 71,
+   "up": 1773,
+   "down": 220
+  },
+  {
+   "name": "Mukbang!",
+   "uid": 10575619152,
+   "pid": 124729731716967,
+   "ccu": 1220,
+   "up": 58373,
+   "down": 2631
+  },
+  {
+   "name": "Eat fruits and become fat simulator",
+   "uid": 1805003421,
+   "pid": 5176030093,
+   "ccu": 20,
+   "up": 5150,
+   "down": 2528
+  },
+  {
+   "name": "Eat And Throw",
+   "uid": 10770455101,
+   "pid": 83920182847267,
+   "ccu": 22,
+   "up": 519,
+   "down": 442
+  },
+  {
+   "name": "+1 Fat Per Click",
+   "uid": 10329213173,
+   "pid": 128329680321338,
+   "ccu": 222,
+   "up": 40252,
+   "down": 2396
+  },
+  {
+   "name": "[QOL 🎉] Mukbang or Run!",
+   "uid": 10779888247,
+   "pid": 97422786696229,
+   "ccu": 635,
+   "up": 513,
+   "down": 62
+  },
+  {
+   "name": "[CREPE] Eat GIANT Food",
+   "uid": 10775099475,
+   "pid": 140225684083340,
+   "ccu": 5,
+   "up": 150,
+   "down": 44
+  },
+  {
+   "name": "[🔥] EAT OTHERS 🍔",
+   "uid": 9796441304,
+   "pid": 121425305223131,
+   "ccu": 8,
+   "up": 6946,
+   "down": 1792
+  },
+  {
+   "name": "Eat to Evolve 🦖",
+   "uid": 10774861888,
+   "pid": 112312722531412,
+   "ccu": 901,
+   "up": 1957,
+   "down": 703
+  },
+  {
+   "name": "Eat Blobs",
+   "uid": 10781620822,
+   "pid": 139165800763587,
+   "ccu": 35,
+   "up": 90,
+   "down": 81
+  },
+  {
+   "name": "[🌕 MARS] Eat the Universe!",
+   "uid": 10774534750,
+   "pid": 129359999522180,
+   "ccu": 0,
+   "up": 18,
+   "down": 5
+  },
+  {
+   "name": " 🍽️ Mukbang Buffet! [🎄🎅 Christmas] ",
+   "uid": 10601743632,
+   "pid": 79225823610451,
+   "ccu": 35,
+   "up": 2209,
+   "down": 299
+  },
+  {
+   "name": "Eat a Huge Waffle",
+   "uid": 4346424098,
+   "pid": 12347771683,
+   "ccu": 150,
+   "up": 43765,
+   "down": 9683
+  },
+  {
+   "name": "EAT EVERYTHING 🍔",
+   "uid": 10742399927,
+   "pid": 108787853788654,
+   "ccu": 0,
+   "up": 2492,
+   "down": 454
+  },
+  {
+   "name": " Eating Simulator 🍔",
+   "uid": 10265680472,
+   "pid": 82098026279840,
+   "ccu": 3,
+   "up": 34,
+   "down": 24
+  },
+  {
+   "name": "🍗🍟 Eating in Jollibee [MUKBANG]",
+   "uid": 6527109215,
+   "pid": 139024203670885,
+   "ccu": 82,
+   "up": 43735,
+   "down": 2599
+  },
+  {
+   "name": "Get Eaten!",
+   "uid": 32095083,
+   "pid": 28586816,
+   "ccu": 109,
+   "up": 360417,
+   "down": 73245
+  },
+  {
+   "name": "Eat Everything In A Grocery Store!!",
+   "uid": 10769506399,
+   "pid": 100794739450286,
+   "ccu": 7,
+   "up": 451,
+   "down": 99
+  },
+  {
+   "name": "Hungry Pig",
+   "uid": 6164853651,
+   "pid": 18183902003,
+   "ccu": 1092,
+   "up": 46964,
+   "down": 11906
+  },
+  {
+   "name": "🍕Eat the Biggest Pizza in the World!",
+   "uid": 10773656192,
+   "pid": 119535322506760,
+   "ccu": 124,
+   "up": 985,
+   "down": 296
+  },
+  {
+   "name": "Color Food Eat",
+   "uid": 4429850742,
+   "pid": 12623584442,
+   "ccu": 108,
+   "up": 17650,
+   "down": 4329
+  },
+  {
+   "name": "CRAZY CHEFS! 👨‍🍳",
+   "uid": 6136243726,
+   "pid": 18102078939,
+   "ccu": 411,
+   "up": 27591,
+   "down": 13883
+  }
+ ],
+ "spider evolution": [
+  {
+   "name": "[🕷️] Spider Evolution",
+   "uid": 10775006022,
+   "pid": 124666159204259,
+   "ccu": 2365,
+   "up": 222,
+   "down": 25
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "+1 Spider Arm🕷️",
+   "uid": 10771997908,
+   "pid": 117734411290994,
+   "ccu": 623,
+   "up": 426990,
+   "down": 10576
+  },
+  {
+   "name": "[W4] +1 Spider Arm Evolution",
+   "uid": 10773985070,
+   "pid": 106518749672839,
+   "ccu": 1502,
+   "up": 4985,
+   "down": 449
+  },
+  {
+   "name": "Spider Evolution",
+   "uid": 10775506735,
+   "pid": 73870119843652,
+   "ccu": 20,
+   "up": 32,
+   "down": 32
+  },
+  {
+   "name": "[🕷️]Spider Evolution",
+   "uid": 10776401605,
+   "pid": 84392992890644,
+   "ccu": 0,
+   "up": 18,
+   "down": 11
+  },
+  {
+   "name": "[🕷️] Spider Evolution",
+   "uid": 10778019349,
+   "pid": 90265626428731,
+   "ccu": 11,
+   "up": 35,
+   "down": 18
+  },
+  {
+   "name": "[VENOM] +1 Spider Evolution",
+   "uid": 10774743430,
+   "pid": 129135814237722,
+   "ccu": 17,
+   "up": 232,
+   "down": 62
+  },
+  {
+   "name": "+1 Spider Evolution",
+   "uid": 10787543191,
+   "pid": 102138614178964,
+   "ccu": 44,
+   "up": 12,
+   "down": 2
+  },
+  {
+   "name": "[UPD] Spider Playground",
+   "uid": 10776987025,
+   "pid": 103295915073353,
+   "ccu": 2526,
+   "up": 1804,
+   "down": 377
+  },
+  {
+   "name": "Jump Into Spider-Man Spiderman",
+   "uid": 10775749656,
+   "pid": 132086620269172,
+   "ccu": 156,
+   "up": 336,
+   "down": 158
+  },
+  {
+   "name": "+1 Spidey Evolution",
+   "uid": 10776667107,
+   "pid": 124138574763440,
+   "ccu": 86,
+   "up": 137,
+   "down": 32
+  },
+  {
+   "name": "Spider Evolution",
+   "uid": 10779929857,
+   "pid": 94019576556537,
+   "ccu": 5,
+   "up": 3,
+   "down": 1
+  },
+  {
+   "name": "+1 Spider Evolution 🕷️",
+   "uid": 10773754604,
+   "pid": 78866724292817,
+   "ccu": 3,
+   "up": 139,
+   "down": 60
+  },
+  {
+   "name": " +1 Spider Evolution ",
+   "uid": 10675029591,
+   "pid": 135830878717711,
+   "ccu": 27,
+   "up": 130471,
+   "down": 1891
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "[🎄] +1 Venom Evolution",
+   "uid": 10769464063,
+   "pid": 116448925875915,
+   "ccu": 2598,
+   "up": 283758,
+   "down": 10140
+  },
+  {
+   "name": "+1 Centipede Legs",
+   "uid": 10774438220,
+   "pid": 76925380866393,
+   "ccu": 1500,
+   "up": 2137,
+   "down": 341
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "[REBIRTHS!] Evolve and Survive",
+   "uid": 10773593821,
+   "pid": 93535339229896,
+   "ccu": 32,
+   "up": 517,
+   "down": 131
+  },
+  {
+   "name": "+1 spidey evolution",
+   "uid": 10033312761,
+   "pid": 129400580755631,
+   "ccu": 1,
+   "up": 78,
+   "down": 36
+  },
+  {
+   "name": "[W10] +1 Spider Evolution",
+   "uid": 10778372724,
+   "pid": 117770888565470,
+   "ccu": 9,
+   "up": 14,
+   "down": 8
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "+1 Spider Evolution",
+   "uid": 10777084676,
+   "pid": 84319448826897,
+   "ccu": 1,
+   "up": 23,
+   "down": 5
+  },
+  {
+   "name": "[COMBAT] Project Web ",
+   "uid": 10771853697,
+   "pid": 107676118189831,
+   "ccu": 1803,
+   "up": 22673,
+   "down": 2346
+  },
+  {
+   "name": "Spider Clan 🕷️",
+   "uid": 7757136699,
+   "pid": 88188584644258,
+   "ccu": 12,
+   "up": 2071,
+   "down": 381
+  },
+  {
+   "name": "[🩸NEW] Spider Wars",
+   "uid": 10774514878,
+   "pid": 133651803746115,
+   "ccu": 10,
+   "up": 270,
+   "down": 155
+  },
+  {
+   "name": "+1 Spinner Evolution",
+   "uid": 10766216552,
+   "pid": 113497135455798,
+   "ccu": 73,
+   "up": 9426,
+   "down": 287
+  },
+  {
+   "name": "Be a Spider! 🕷️",
+   "uid": 6682004118,
+   "pid": 99018658113191,
+   "ccu": 5,
+   "up": 7050,
+   "down": 2324
+  },
+  {
+   "name": "Be a Tarantula!🕷️",
+   "uid": 6812753470,
+   "pid": 112786873255585,
+   "ccu": 2,
+   "up": 3178,
+   "down": 340
+  },
+  {
+   "name": "[⚔️RAID] +1 Iron Man Evolution",
+   "uid": 10773147339,
+   "pid": 74542969598556,
+   "ccu": 341,
+   "up": 2132,
+   "down": 69
+  },
+  {
+   "name": "+1 Speed Spider Escape 🕷️",
+   "uid": 10118370663,
+   "pid": 108315873408307,
+   "ccu": 3,
+   "up": 7223,
+   "down": 1647
+  },
+  {
+   "name": "1+ Spider Leg🕷️",
+   "uid": 10777681670,
+   "pid": 104669050270679,
+   "ccu": 24,
+   "up": 29,
+   "down": 16
+  },
+  {
+   "name": "🐛 Centipede Evolution [NEW ZONE]",
+   "uid": 10776146445,
+   "pid": 118994309813581,
+   "ccu": 92,
+   "up": 238,
+   "down": 74
+  },
+  {
+   "name": "[🎃]+1 Web Escape 🕸️",
+   "uid": 10766109756,
+   "pid": 134436671430963,
+   "ccu": 407,
+   "up": 44603,
+   "down": 1455
+  },
+  {
+   "name": "Spider Web",
+   "uid": 10780859483,
+   "pid": 73174043889257,
+   "ccu": 44,
+   "up": 30,
+   "down": 20
+  },
+  {
+   "name": "+1 Web Per Click",
+   "uid": 10764723639,
+   "pid": 98210214599675,
+   "ccu": 0,
+   "up": 49,
+   "down": 15
+  },
+  {
+   "name": "Scorpion Evolution",
+   "uid": 10777316160,
+   "pid": 116635833129014,
+   "ccu": 13,
+   "up": 33,
+   "down": 12
+  },
+  {
+   "name": "+1 Baddie Evolution 💅",
+   "uid": 10771797050,
+   "pid": 121311242023938,
+   "ccu": 341,
+   "up": 24628,
+   "down": 853
+  },
+  {
+   "name": "+1 Spider Noir Evolution",
+   "uid": 10775664799,
+   "pid": 136251575244430,
+   "ccu": 10,
+   "up": 99,
+   "down": 13
+  }
+ ],
+ "roly poly": [
+  {
+   "name": "SAE Roleplay Morphs",
+   "uid": 10769623634,
+   "pid": 119455647785252,
+   "ccu": 258,
+   "up": 1419,
+   "down": 536
+  },
+  {
+   "name": "[UPDATE!] Toilet World Roleplay 2",
+   "uid": 7274244096,
+   "pid": 135717153770519,
+   "ccu": 7716,
+   "up": 103394,
+   "down": 9618
+  },
+  {
+   "name": "Brookhaven 🏡RP",
+   "uid": 1686885941,
+   "pid": 4924922222,
+   "ccu": 353891,
+   "up": 8881107,
+   "down": 1454818
+  },
+  {
+   "name": "[NewPrototype]Poppy Playtime 6 Roleplay City ",
+   "uid": 9971662255,
+   "pid": 120534900525198,
+   "ccu": 200,
+   "up": 1686,
+   "down": 631
+  },
+  {
+   "name": "Ultra Toilet Roleplay 2",
+   "uid": 5265950669,
+   "pid": 15270182488,
+   "ccu": 1220,
+   "up": 115492,
+   "down": 15309
+  },
+  {
+   "name": "[🎨 NEW] 🌈 Accurate Rainbow Friends Roleplay",
+   "uid": 4268443739,
+   "pid": 12094105681,
+   "ccu": 1713,
+   "up": 34848,
+   "down": 9691
+  },
+  {
+   "name": "[🎤] Mimic Battle 🤣",
+   "uid": 10765309568,
+   "pid": 107361936242892,
+   "ccu": 3289,
+   "up": 43049,
+   "down": 3816
+  },
+  {
+   "name": "Hyper Realistic Ragdoll",
+   "uid": 10773618503,
+   "pid": 101277003916102,
+   "ccu": 77198,
+   "up": 200888,
+   "down": 18540
+  },
+  {
+   "name": "ROLLY-BALL | OBBY RACE [ALPHA]",
+   "uid": 10463573200,
+   "pid": 117541919892042,
+   "ccu": 0,
+   "up": 18,
+   "down": 4
+  },
+  {
+   "name": "[MULTIPLAYER] Poly Dash",
+   "uid": 5270259419,
+   "pid": 15282120493,
+   "ccu": 427,
+   "up": 58097,
+   "down": 36247
+  },
+  {
+   "name": "[🎅CHRISTMAS] Poly Loot⚔️",
+   "uid": 10541331578,
+   "pid": 124032631078772,
+   "ccu": 453,
+   "up": 23388,
+   "down": 2579
+  },
+  {
+   "name": "[UPD] Ragdoll Streets",
+   "uid": 10776189082,
+   "pid": 138682348616613,
+   "ccu": 7989,
+   "up": 9496,
+   "down": 5649
+  },
+  {
+   "name": "Among Us Roleplay+",
+   "uid": 10778801057,
+   "pid": 101907443218879,
+   "ccu": 927,
+   "up": 1092,
+   "down": 94
+  },
+  {
+   "name": "🎁 Dandy's World [Christmas]",
+   "uid": 5569032992,
+   "pid": 16116270224,
+   "ccu": 135640,
+   "up": 1913186,
+   "down": 226066
+  },
+  {
+   "name": "PolySonic RP PLUS 2.0",
+   "uid": 8773286475,
+   "pid": 131528542238883,
+   "ccu": 344,
+   "up": 11171,
+   "down": 676
+  },
+  {
+   "name": " Inflatable Bouncy House RP 😊🤩 Roleplay",
+   "uid": 3271642152,
+   "pid": 8587236763,
+   "ccu": 150,
+   "up": 6155,
+   "down": 2830
+  },
+  {
+   "name": "💥Poly Wars",
+   "uid": 10771156643,
+   "pid": 105376230255670,
+   "ccu": 82,
+   "up": 11165,
+   "down": 1578
+  },
+  {
+   "name": "Sprunki Roleplay",
+   "uid": 7104927007,
+   "pid": 90945967466286,
+   "ccu": 190,
+   "up": 3765,
+   "down": 668
+  },
+  {
+   "name": "BABY POLLY HOUSE ESCAPE (Obby)",
+   "uid": 5045071892,
+   "pid": 14626736334,
+   "ccu": 57,
+   "up": 2088,
+   "down": 2156
+  },
+  {
+   "name": "[WINTER: PART 1.5]❄️Stylized Sprunki Roleplay",
+   "uid": 6754503914,
+   "pid": 103922541398164,
+   "ccu": 239,
+   "up": 5876,
+   "down": 1334
+  },
+  {
+   "name": "Beat Bounce",
+   "uid": 5385674359,
+   "pid": 15598056478,
+   "ccu": 1446,
+   "up": 282546,
+   "down": 107839
+  },
+  {
+   "name": "Gacha Online ❄️ RP",
+   "uid": 1852226622,
+   "pid": 5289509545,
+   "ccu": 11707,
+   "up": 742798,
+   "down": 200071
+  },
+  {
+   "name": "🎀 Catalog Avatar Runway",
+   "uid": 10222476236,
+   "pid": 97577741629233,
+   "ccu": 9426,
+   "up": 124002,
+   "down": 11193
+  },
+  {
+   "name": "Dash World (Geometry Dash)",
+   "uid": 7877723741,
+   "pid": 80607040330429,
+   "ccu": 1613,
+   "up": 90519,
+   "down": 51720
+  },
+  {
+   "name": "Interactive Ragdoll Physics🩹",
+   "uid": 10778401722,
+   "pid": 105213798616147,
+   "ccu": 5175,
+   "up": 2743,
+   "down": 1288
+  },
+  {
+   "name": "[UPD!] SPRUNKI MORPH",
+   "uid": 10773637945,
+   "pid": 84365274773971,
+   "ccu": 727,
+   "up": 1847,
+   "down": 375
+  },
+  {
+   "name": "(UPDATE) Apocalyptic Titans Roleplay",
+   "uid": 8546873728,
+   "pid": 102917792916356,
+   "ccu": 1557,
+   "up": 22853,
+   "down": 2729
+  },
+  {
+   "name": "Poly Warfare",
+   "uid": 10785559716,
+   "pid": 84424448652139,
+   "ccu": 13,
+   "up": 17,
+   "down": 6
+  },
+  {
+   "name": "Dreamville 🏡 RP [Winter! ❄️]",
+   "uid": 6521100398,
+   "pid": 74395953411817,
+   "ccu": 11654,
+   "up": 322625,
+   "down": 17866
+  },
+  {
+   "name": "Mega Ragdoll Sandbox (MULTIPLAYER)",
+   "uid": 10773335282,
+   "pid": 95983752452289,
+   "ccu": 968,
+   "up": 3239,
+   "down": 1741
+  },
+  {
+   "name": "Guide the Poppy Playtime",
+   "uid": 9906936121,
+   "pid": 83759327241503,
+   "ccu": 45,
+   "up": 981,
+   "down": 763
+  },
+  {
+   "name": "❄️ BlockyTubbies",
+   "uid": 7211699445,
+   "pid": 132087064828787,
+   "ccu": 641,
+   "up": 10171,
+   "down": 1747
+  },
+  {
+   "name": "Ragdoll City",
+   "uid": 10773785000,
+   "pid": 87240085704881,
+   "ccu": 6788,
+   "up": 7093,
+   "down": 3032
+  },
+  {
+   "name": "Steal a Brainrot",
+   "uid": 7709344486,
+   "pid": 109983668079237,
+   "ccu": 83707,
+   "up": 15588479,
+   "down": 2732104
+  },
+  {
+   "name": "EPIC SCHOOL ESCAPE! (OBBY)",
+   "uid": 6082237965,
+   "pid": 17756465378,
+   "ccu": 863,
+   "up": 7688,
+   "down": 6266
+  },
+  {
+   "name": "Roll Together! [1-4 Players]",
+   "uid": 10774344905,
+   "pid": 116622591794835,
+   "ccu": 145,
+   "up": 360,
+   "down": 129
+  },
+  {
+   "name": "[TOMORROW] Toilet Universe Roleplay",
+   "uid": 5926918873,
+   "pid": 17322799547,
+   "ccu": 338,
+   "up": 16480,
+   "down": 3044
+  },
+  {
+   "name": "Miraculous™ RP: Ladybug & Cat Noir",
+   "uid": 2366560560,
+   "pid": 6377740507,
+   "ccu": 2250,
+   "up": 263878,
+   "down": 45530
+  },
+  {
+   "name": "🎶 [V2.5] RH Dance Studio",
+   "uid": 3232838484,
+   "pid": 8457392226,
+   "ccu": 373,
+   "up": 48215,
+   "down": 4045
+  },
+  {
+   "name": "Demon Slayer Morph Roleplay",
+   "uid": 7475154859,
+   "pid": 72672999130252,
+   "ccu": 315,
+   "up": 14074,
+   "down": 879
+  }
+ ],
+ "pill bug": [
+  {
+   "name": "Insect Sandbox",
+   "uid": 3392830146,
+   "pid": 9004056779,
+   "ccu": 2,
+   "up": 2158,
+   "down": 847
+  },
+  {
+   "name": "Illegal Bugs",
+   "uid": 10780040818,
+   "pid": 118153915484731,
+   "ccu": 1208,
+   "up": 420,
+   "down": 73
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "Ragdoll Sandbox",
+   "uid": 10771155665,
+   "pid": 113398609378596,
+   "ccu": 6414,
+   "up": 18737,
+   "down": 3982
+  },
+  {
+   "name": "Extreme Ragdoll Sandbox",
+   "uid": 10776343311,
+   "pid": 74272935732248,
+   "ccu": 610,
+   "up": 1351,
+   "down": 786
+  },
+  {
+   "name": "Bug Ragdoll",
+   "uid": 10779584069,
+   "pid": 137536257069012,
+   "ccu": 74,
+   "up": 35,
+   "down": 31
+  },
+  {
+   "name": "Ragdoll Experiment",
+   "uid": 10774727554,
+   "pid": 81650324921955,
+   "ccu": 1848,
+   "up": 4014,
+   "down": 1603
+  },
+  {
+   "name": "Hyper Realistic Ragdoll",
+   "uid": 10773618503,
+   "pid": 101277003916102,
+   "ccu": 76904,
+   "up": 200888,
+   "down": 18540
+  },
+  {
+   "name": "Ragdoll Frenzy",
+   "uid": 10774452423,
+   "pid": 88698076089192,
+   "ccu": 1481,
+   "up": 9840,
+   "down": 2279
+  },
+  {
+   "name": "Ragdoll Samurai",
+   "uid": 10776453630,
+   "pid": 104428502615407,
+   "ccu": 1721,
+   "up": 1949,
+   "down": 791
+  },
+  {
+   "name": "[❄️WINTER] Undergrowth Bug Survival🌿",
+   "uid": 10773576103,
+   "pid": 83661382686484,
+   "ccu": 16,
+   "up": 428,
+   "down": 225
+  },
+  {
+   "name": "[UPD] Superpower Ragdoll Physics 🩸",
+   "uid": 10776778943,
+   "pid": 93605461718772,
+   "ccu": 5261,
+   "up": 5636,
+   "down": 1304
+  },
+  {
+   "name": "[UPDATE] Ultra Realistic Ragdoll",
+   "uid": 10774924743,
+   "pid": 127623178527329,
+   "ccu": 184,
+   "up": 1156,
+   "down": 735
+  },
+  {
+   "name": "Arthroworld [RE-OPENED]",
+   "uid": 2120165828,
+   "pid": 5914203250,
+   "ccu": 7,
+   "up": 8327,
+   "down": 2161
+  },
+  {
+   "name": "Bug Invasion [NEW]",
+   "uid": 9949519126,
+   "pid": 95214904533000,
+   "ccu": 0,
+   "up": 2663,
+   "down": 1238
+  },
+  {
+   "name": "Ragdoll Infection Sandbox ☣️",
+   "uid": 10776801509,
+   "pid": 88896510997319,
+   "ccu": 156,
+   "up": 252,
+   "down": 152
+  },
+  {
+   "name": "Ragdoll Madness 💥",
+   "uid": 10776158557,
+   "pid": 133654922786696,
+   "ccu": 1616,
+   "up": 787,
+   "down": 284
+  },
+  {
+   "name": "Ragdoll School Fight",
+   "uid": 10771926412,
+   "pid": 127410391226698,
+   "ccu": 684,
+   "up": 2523,
+   "down": 325
+  },
+  {
+   "name": "Ragdoll Surgery",
+   "uid": 10774310984,
+   "pid": 115322743916822,
+   "ccu": 454,
+   "up": 371,
+   "down": 423
+  },
+  {
+   "name": "[UPD 2 🐜] Insect Evolution",
+   "uid": 10779205529,
+   "pid": 92735784247058,
+   "ccu": 224,
+   "up": 64,
+   "down": 9
+  },
+  {
+   "name": "[UPD] Ragdoll Streets",
+   "uid": 10776189082,
+   "pid": 138682348616613,
+   "ccu": 7933,
+   "up": 9492,
+   "down": 5643
+  },
+  {
+   "name": "Superhero Ragdoll Engine",
+   "uid": 10777876402,
+   "pid": 139533720386660,
+   "ccu": 415,
+   "up": 3627,
+   "down": 1186
+  },
+  {
+   "name": "Be Bug ",
+   "uid": 10773880378,
+   "pid": 127384007553281,
+   "ccu": 1,
+   "up": 19,
+   "down": 14
+  },
+  {
+   "name": "Ragdoll Locust Sandbox",
+   "uid": 10770296303,
+   "pid": 81578159710758,
+   "ccu": 92,
+   "up": 482,
+   "down": 248
+  },
+  {
+   "name": "Bug Playground",
+   "uid": 10774570819,
+   "pid": 75081874882234,
+   "ccu": 61,
+   "up": 1793,
+   "down": 416
+  },
+  {
+   "name": "[2x🍀] Defeat Ragdolls for Powers!",
+   "uid": 10775483673,
+   "pid": 136950293103590,
+   "ccu": 1229,
+   "up": 19002,
+   "down": 2105
+  },
+  {
+   "name": "[🎄CHRISTMAS UPDATE🎄] Make Your Bug",
+   "uid": 10774449616,
+   "pid": 127533309082038,
+   "ccu": 339,
+   "up": 1061,
+   "down": 363
+  },
+  {
+   "name": "Tame Giant Bugs🐞 ",
+   "uid": 10772396877,
+   "pid": 99245469502871,
+   "ccu": 9,
+   "up": 910,
+   "down": 101
+  },
+  {
+   "name": "Ragdoll Animal Playground",
+   "uid": 10774857751,
+   "pid": 84961970612194,
+   "ccu": 241,
+   "up": 1193,
+   "down": 721
+  },
+  {
+   "name": "Realistic Ragdoll Engine 🩸",
+   "uid": 10770593871,
+   "pid": 81230874545623,
+   "ccu": 2010,
+   "up": 47628,
+   "down": 8833
+  },
+  {
+   "name": "[MULTIPLAYER] Horror Ragdoll",
+   "uid": 10778015325,
+   "pid": 82775483670276,
+   "ccu": 503,
+   "up": 2962,
+   "down": 683
+  },
+  {
+   "name": "Ragdoll Spawner",
+   "uid": 10776138104,
+   "pid": 102699475020470,
+   "ccu": 2692,
+   "up": 1381,
+   "down": 396
+  },
+  {
+   "name": "Ragdoll Wars!",
+   "uid": 10771544071,
+   "pid": 123701727018513,
+   "ccu": 8082,
+   "up": 53670,
+   "down": 4287
+  },
+  {
+   "name": "Bug Test 2",
+   "uid": 10764691611,
+   "pid": 131011124904703,
+   "ccu": 119,
+   "up": 1324,
+   "down": 222
+  },
+  {
+   "name": "Supervillain Ragdolls  🩸",
+   "uid": 10774015676,
+   "pid": 137341858765120,
+   "ccu": 51,
+   "up": 551,
+   "down": 457
+  },
+  {
+   "name": "  Ability Ragdoll Testground [🎄]",
+   "uid": 10775250107,
+   "pid": 89185229284747,
+   "ccu": 2528,
+   "up": 9124,
+   "down": 1701
+  },
+  {
+   "name": "Mega Ragdoll Sandbox (MULTIPLAYER)",
+   "uid": 10773335282,
+   "pid": 95983752452289,
+   "ccu": 968,
+   "up": 3239,
+   "down": 1741
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "Pixel Smash [BUGFIXES]",
+   "uid": 10778309940,
+   "pid": 136156773542124,
+   "ccu": 2021,
+   "up": 2307,
+   "down": 450
+  },
+  {
+   "name": "Ragdoll Buddy",
+   "uid": 10776813757,
+   "pid": 130640947085812,
+   "ccu": 1063,
+   "up": 1312,
+   "down": 608
+  }
+ ],
+ "beetle": [
+  {
+   "name": "[BETA] BEETLE BRAVE",
+   "uid": 10767401661,
+   "pid": 113165363578945,
+   "ccu": 3,
+   "up": 243,
+   "down": 48
+  },
+  {
+   "name": "Beetle Evolution",
+   "uid": 10776883480,
+   "pid": 138754555573208,
+   "ccu": 0,
+   "up": 10,
+   "down": 3
+  },
+  {
+   "name": "Kwang Lanna: Beetle Fight",
+   "uid": 10769953625,
+   "pid": 101688800613106,
+   "ccu": 25,
+   "up": 106,
+   "down": 13
+  },
+  {
+   "name": "[🐝87🐞]Find the Bug",
+   "uid": 8248724558,
+   "pid": 90934502932255,
+   "ccu": 36,
+   "up": 9038,
+   "down": 452
+  },
+  {
+   "name": "[UPD 2 🐜] Insect Evolution",
+   "uid": 10779205529,
+   "pid": 92735784247058,
+   "ccu": 225,
+   "up": 64,
+   "down": 9
+  },
+  {
+   "name": "Tame Giant Bugs🐞 ",
+   "uid": 10772396877,
+   "pid": 99245469502871,
+   "ccu": 9,
+   "up": 910,
+   "down": 101
+  },
+  {
+   "name": "Catch Bugs!🐞",
+   "uid": 9663757076,
+   "pid": 80943018226476,
+   "ccu": 16,
+   "up": 162151,
+   "down": 5173
+  },
+  {
+   "name": "Clean The Bugs 🐜",
+   "uid": 10773059991,
+   "pid": 126810262789538,
+   "ccu": 2387,
+   "up": 14291,
+   "down": 1843
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "[UPD 10🐝] Be The Biggest Insect",
+   "uid": 9571884553,
+   "pid": 88365496215244,
+   "ccu": 0,
+   "up": 50252,
+   "down": 1387
+  },
+  {
+   "name": "Bug Ragdoll",
+   "uid": 10779584069,
+   "pid": 137536257069012,
+   "ccu": 65,
+   "up": 35,
+   "down": 31
+  },
+  {
+   "name": "[🦗] Mantis Evolution",
+   "uid": 10777945570,
+   "pid": 80157966427045,
+   "ccu": 32,
+   "up": 11,
+   "down": 6
+  },
+  {
+   "name": "[⭐UPD] Fight a Beetle",
+   "uid": 10769773220,
+   "pid": 122208345948838,
+   "ccu": 0,
+   "up": 21,
+   "down": 3
+  },
+  {
+   "name": "Little Warzone [INDEV] - Ants, Bugs and More!",
+   "uid": 4916226397,
+   "pid": 14209010447,
+   "ccu": 36,
+   "up": 7505,
+   "down": 2152
+  },
+  {
+   "name": "Be a Bug",
+   "uid": 10774229579,
+   "pid": 137984487105356,
+   "ccu": 2,
+   "up": 38,
+   "down": 26
+  },
+  {
+   "name": "+1 Insect Evolution",
+   "uid": 10780971577,
+   "pid": 114654986607891,
+   "ccu": 5,
+   "up": 14,
+   "down": 3
+  },
+  {
+   "name": "[❄️WINTER] Undergrowth Bug Survival🌿",
+   "uid": 10773576103,
+   "pid": 83661382686484,
+   "ccu": 16,
+   "up": 428,
+   "down": 225
+  },
+  {
+   "name": "【UPD】Be an Insect",
+   "uid": 8452661168,
+   "pid": 107196976326865,
+   "ccu": 7,
+   "up": 10545,
+   "down": 1297
+  },
+  {
+   "name": "Arthroworld [RE-OPENED]",
+   "uid": 2120165828,
+   "pid": 5914203250,
+   "ccu": 7,
+   "up": 8327,
+   "down": 2161
+  },
+  {
+   "name": "Be Bug ",
+   "uid": 10773880378,
+   "pid": 127384007553281,
+   "ccu": 1,
+   "up": 19,
+   "down": 14
+  },
+  {
+   "name": " [UPD] Sandworm Playground",
+   "uid": 10774386745,
+   "pid": 88246556972100,
+   "ccu": 1621,
+   "up": 15897,
+   "down": 2676
+  },
+  {
+   "name": "🐛My Giant Bug Collection",
+   "uid": 10767824728,
+   "pid": 131392327033396,
+   "ccu": 3,
+   "up": 70,
+   "down": 25
+  },
+  {
+   "name": "[🐞] Draw a Bug ",
+   "uid": 10776421743,
+   "pid": 98233904809358,
+   "ccu": 82,
+   "up": 69,
+   "down": 31
+  },
+  {
+   "name": "[RAIN!] Kingdom of The Termites",
+   "uid": 6377934184,
+   "pid": 18827535618,
+   "ccu": 26,
+   "up": 4745,
+   "down": 1613
+  },
+  {
+   "name": "Giant Bug Zoo 🐞",
+   "uid": 10013145287,
+   "pid": 79442754394573,
+   "ccu": 10,
+   "up": 56336,
+   "down": 7658
+  },
+  {
+   "name": "🎃 Be Bug",
+   "uid": 10771157282,
+   "pid": 85802631509863,
+   "ccu": 0,
+   "up": 72,
+   "down": 36
+  },
+  {
+   "name": "Ant Wars!",
+   "uid": 10170098121,
+   "pid": 115536041585679,
+   "ccu": 4,
+   "up": 38,
+   "down": 17
+  },
+  {
+   "name": "Little World 🌎",
+   "uid": 1946019424,
+   "pid": 5569431582,
+   "ccu": 7,
+   "up": 525461,
+   "down": 30642
+  },
+  {
+   "name": "Insect Sandbox",
+   "uid": 3392830146,
+   "pid": 9004056779,
+   "ccu": 2,
+   "up": 2158,
+   "down": 847
+  },
+  {
+   "name": "[🐞] Throw Jars for Bugs",
+   "uid": 10780074297,
+   "pid": 87325398941296,
+   "ccu": 1,
+   "up": 11,
+   "down": 3
+  },
+  {
+   "name": "Chimera Bugs（キメラバグズ）",
+   "uid": 10775854151,
+   "pid": 74180577021927,
+   "ccu": 17,
+   "up": 20,
+   "down": 7
+  },
+  {
+   "name": "Survive as a Bug! 🐜",
+   "uid": 10772120695,
+   "pid": 127864597966584,
+   "ccu": 3,
+   "up": 45,
+   "down": 29
+  },
+  {
+   "name": "Critter Family: Bug RP",
+   "uid": 10770984471,
+   "pid": 96280356415814,
+   "ccu": 1,
+   "up": 23,
+   "down": 11
+  },
+  {
+   "name": "Catch a Bug and Steal",
+   "uid": 10762544414,
+   "pid": 111776854188615,
+   "ccu": 0,
+   "up": 2684,
+   "down": 66
+  },
+  {
+   "name": "Spider Clan 🕷️",
+   "uid": 7757136699,
+   "pid": 88188584644258,
+   "ccu": 14,
+   "up": 2071,
+   "down": 381
+  },
+  {
+   "name": "Catch and Ride a Bug 🐞",
+   "uid": 10775486059,
+   "pid": 110295395839661,
+   "ccu": 1,
+   "up": 27,
+   "down": 6
+  },
+  {
+   "name": "ANTICS!",
+   "uid": 10769030921,
+   "pid": 113874992171594,
+   "ccu": 1,
+   "up": 76,
+   "down": 23
+  },
+  {
+   "name": "Evolve A Bug",
+   "uid": 10776632842,
+   "pid": 90954621412359,
+   "ccu": 0,
+   "up": 26,
+   "down": 9
+  },
+  {
+   "name": "Bug Invasion [NEW]",
+   "uid": 9949519126,
+   "pid": 95214904533000,
+   "ccu": 0,
+   "up": 2663,
+   "down": 1238
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4794,
+   "up": 13414,
+   "down": 2421
+  }
+ ],
+ "evolve": [
+  {
+   "name": "[🎄] Fish Evolve",
+   "uid": 10775510971,
+   "pid": 139928235401175,
+   "ccu": 6744,
+   "up": 13487,
+   "down": 2873
+  },
+  {
+   "name": "Evolve A Pet",
+   "uid": 10772162465,
+   "pid": 87702110422798,
+   "ccu": 7634,
+   "up": 23773,
+   "down": 1647
+  },
+  {
+   "name": "Eat to Evolve 🦖",
+   "uid": 10774861888,
+   "pid": 112312722531412,
+   "ccu": 901,
+   "up": 1957,
+   "down": 703
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "[GINGERBREAD] MorphUp!",
+   "uid": 9815834699,
+   "pid": 133203197541113,
+   "ccu": 1149,
+   "up": 130960,
+   "down": 18478
+  },
+  {
+   "name": "Evolve a Cell",
+   "uid": 10768084263,
+   "pid": 75545101555306,
+   "ccu": 34,
+   "up": 11524,
+   "down": 3621
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "[🦖DINO] Reptile Evolution!",
+   "uid": 10778106109,
+   "pid": 80037559264935,
+   "ccu": 425,
+   "up": 1638,
+   "down": 481
+  },
+  {
+   "name": "+1 Speed Evolve 🦊 [Event]",
+   "uid": 10057343903,
+   "pid": 83569851223739,
+   "ccu": 777,
+   "up": 233107,
+   "down": 13235
+  },
+  {
+   "name": "[🌍W6] +1 Jutsu Evolution",
+   "uid": 10772942575,
+   "pid": 74346700213676,
+   "ccu": 3634,
+   "up": 11058,
+   "down": 502
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "[UPD] Eat to Evolve",
+   "uid": 10774223733,
+   "pid": 118986708482428,
+   "ccu": 10,
+   "up": 19,
+   "down": 8
+  },
+  {
+   "name": "Evolve [Sniffer!]",
+   "uid": 5152857750,
+   "pid": 14958096162,
+   "ccu": 6,
+   "up": 30786,
+   "down": 11770
+  },
+  {
+   "name": "Evolve 3D [ALPHA]",
+   "uid": 5306874868,
+   "pid": 15383745583,
+   "ccu": 33,
+   "up": 16076,
+   "down": 4265
+  },
+  {
+   "name": "Dragon Evolution",
+   "uid": 10775516134,
+   "pid": 96273757378181,
+   "ccu": 72,
+   "up": 656,
+   "down": 248
+  },
+  {
+   "name": "Evolve Your TNT!",
+   "uid": 10664592957,
+   "pid": 121650514386840,
+   "ccu": 4,
+   "up": 57,
+   "down": 43
+  },
+  {
+   "name": "+1 Kaiju Evolution",
+   "uid": 10468581783,
+   "pid": 122191623866866,
+   "ccu": 49,
+   "up": 12180,
+   "down": 1087
+  },
+  {
+   "name": "[👑MONARCH👑] +1 Leviathan Evolution",
+   "uid": 10774223573,
+   "pid": 73435402573922,
+   "ccu": 751,
+   "up": 16927,
+   "down": 1964
+  },
+  {
+   "name": "Grow Wings!",
+   "uid": 10775233577,
+   "pid": 135213262003668,
+   "ccu": 16384,
+   "up": 144240,
+   "down": 5418
+  },
+  {
+   "name": "Bug Evolution [❄️]",
+   "uid": 10769957062,
+   "pid": 70650894743738,
+   "ccu": 343,
+   "up": 88395,
+   "down": 15835
+  },
+  {
+   "name": "+1 Iron Man Evolution",
+   "uid": 10775104746,
+   "pid": 82530812164008,
+   "ccu": 1382,
+   "up": 29524,
+   "down": 948
+  },
+  {
+   "name": "[UPD] Mob Evolution",
+   "uid": 10778023138,
+   "pid": 79070535189448,
+   "ccu": 605,
+   "up": 394,
+   "down": 162
+  },
+  {
+   "name": "+1 Dragon Evolution",
+   "uid": 10767822219,
+   "pid": 118016102431707,
+   "ccu": 78,
+   "up": 1363,
+   "down": 109
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "[🦖] Dino Evolution",
+   "uid": 10774695951,
+   "pid": 85419934539949,
+   "ccu": 404,
+   "up": 1860,
+   "down": 667
+  },
+  {
+   "name": "Creature Evolution!",
+   "uid": 10773874363,
+   "pid": 116208157986828,
+   "ccu": 6,
+   "up": 51,
+   "down": 31
+  },
+  {
+   "name": "🐧 Evolve & Survive!",
+   "uid": 10507340410,
+   "pid": 125977609033603,
+   "ccu": 4,
+   "up": 8336,
+   "down": 6376
+  },
+  {
+   "name": "[🔬] Evolve: Rehydrated",
+   "uid": 9607447619,
+   "pid": 127519083944501,
+   "ccu": 2,
+   "up": 1223,
+   "down": 442
+  },
+  {
+   "name": "+1 Titan Evolve ⚡",
+   "uid": 10777573993,
+   "pid": 131142031999967,
+   "ccu": 145,
+   "up": 1826,
+   "down": 34
+  },
+  {
+   "name": "[W4🌍] +1 Cat Evolution",
+   "uid": 10772419911,
+   "pid": 83855269216949,
+   "ccu": 9915,
+   "up": 15626,
+   "down": 756
+  },
+  {
+   "name": "Build a Beast 🦖 [EVOLVE]",
+   "uid": 10778962118,
+   "pid": 84699472119750,
+   "ccu": 125,
+   "up": 26,
+   "down": 19
+  },
+  {
+   "name": "[🎄] +1 Venom Evolution",
+   "uid": 10769464063,
+   "pid": 116448925875915,
+   "ccu": 2598,
+   "up": 283758,
+   "down": 10140
+  },
+  {
+   "name": "[UPD] +1 God Evolution",
+   "uid": 10778598557,
+   "pid": 140541278975053,
+   "ccu": 1299,
+   "up": 2260,
+   "down": 162
+  },
+  {
+   "name": "[🦈] Fish Evolution",
+   "uid": 10773950761,
+   "pid": 99793814609866,
+   "ccu": 3,
+   "up": 20,
+   "down": 21
+  },
+  {
+   "name": "[HUNT] My Dino Life! 🦖",
+   "uid": 10455741150,
+   "pid": 129692563688057,
+   "ccu": 456,
+   "up": 17157,
+   "down": 5969
+  },
+  {
+   "name": "Evolve 3D [Unstable]",
+   "uid": 5354140193,
+   "pid": 15514848643,
+   "ccu": 42,
+   "up": 3610,
+   "down": 1081
+  },
+  {
+   "name": "+1 Animal Mog Evolution",
+   "uid": 10766896060,
+   "pid": 134820818906933,
+   "ccu": 285,
+   "up": 13234,
+   "down": 1473
+  },
+  {
+   "name": "+1 EVOLVE",
+   "uid": 10774955030,
+   "pid": 79397592864735,
+   "ccu": 0,
+   "up": 6,
+   "down": 6
+  },
+  {
+   "name": "PRIMAL: Evolved (BETA 1.01)",
+   "uid": 10775092853,
+   "pid": 125688046049749,
+   "ccu": 3965,
+   "up": 10299,
+   "down": 829
+  },
+  {
+   "name": "[UPD👹] +1 Ghoul Evolution",
+   "uid": 10773097147,
+   "pid": 129383120986892,
+   "ccu": 382,
+   "up": 8915,
+   "down": 948
+  }
+ ],
+ "grow bigger": [
+  {
+   "name": "[New Codes] Grow Every Bite 2",
+   "uid": 10779226439,
+   "pid": 77074908221176,
+   "ccu": 1803,
+   "up": 4088,
+   "down": 208
+  },
+  {
+   "name": "Eat Blobs Simulator",
+   "uid": 3149100453,
+   "pid": 8200787440,
+   "ccu": 486,
+   "up": 185666,
+   "down": 55048
+  },
+  {
+   "name": "+1 Size Per Step",
+   "uid": 10755740733,
+   "pid": 105628884072988,
+   "ccu": 1135,
+   "up": 3571,
+   "down": 321
+  },
+  {
+   "name": "Big and Bigger! [GROW OBBY]",
+   "uid": 10774673523,
+   "pid": 108605207363567,
+   "ccu": 56,
+   "up": 525,
+   "down": 513
+  },
+  {
+   "name": "[💥] +1 Giant Evolution",
+   "uid": 10771713941,
+   "pid": 119112170195067,
+   "ccu": 26,
+   "up": 60,
+   "down": 39
+  },
+  {
+   "name": "[UPD1] +1 Size to Become Giant",
+   "uid": 10769351646,
+   "pid": 110387481640353,
+   "ccu": 7,
+   "up": 42,
+   "down": 21
+  },
+  {
+   "name": "1 Tap = 1 Grow 💪",
+   "uid": 10770403876,
+   "pid": 107905084876273,
+   "ccu": 34,
+   "up": 153,
+   "down": 21
+  },
+  {
+   "name": "How Big Will You Grow?",
+   "uid": 7904658126,
+   "pid": 135612848930583,
+   "ccu": 65,
+   "up": 245333,
+   "down": 5212
+  },
+  {
+   "name": "Eat The City! 🕳️ ",
+   "uid": 9351498585,
+   "pid": 132656935310517,
+   "ccu": 247,
+   "up": 1729,
+   "down": 739
+  },
+  {
+   "name": "Eat Slimes to Grow HUGE",
+   "uid": 5493012775,
+   "pid": 15885874861,
+   "ccu": 192,
+   "up": 107681,
+   "down": 42835
+  },
+  {
+   "name": "Growing Up 🦌🎄🎁",
+   "uid": 484789923,
+   "pid": 1182833048,
+   "ccu": 292,
+   "up": 616717,
+   "down": 98600
+  },
+  {
+   "name": "[🎄] Eat the World",
+   "uid": 5677613211,
+   "pid": 16480898254,
+   "ccu": 1963,
+   "up": 1118115,
+   "down": 62412
+  },
+  {
+   "name": "Grow Tails!",
+   "uid": 10781136996,
+   "pid": 89405687169236,
+   "ccu": 216,
+   "up": 489,
+   "down": 38
+  },
+  {
+   "name": "Grow Every Step",
+   "uid": 8090417646,
+   "pid": 79616092364801,
+   "ccu": 6,
+   "up": 22876,
+   "down": 1714
+  },
+  {
+   "name": "[❄️] Giant Size RP",
+   "uid": 5885972633,
+   "pid": 17188330696,
+   "ccu": 122,
+   "up": 4837,
+   "down": 1734
+  },
+  {
+   "name": "Become A Planet",
+   "uid": 4990825014,
+   "pid": 14448027601,
+   "ccu": 19,
+   "up": 16867,
+   "down": 8401
+  },
+  {
+   "name": "[🎄] Grow As Anomaly",
+   "uid": 10766787166,
+   "pid": 120121152269725,
+   "ccu": 155,
+   "up": 3397,
+   "down": 661
+  },
+  {
+   "name": "Grow Your Rubik's Cube!",
+   "uid": 7288553860,
+   "pid": 134116960937811,
+   "ccu": 341,
+   "up": 18881,
+   "down": 7351
+  },
+  {
+   "name": "[🎃] Eat To Grow!",
+   "uid": 8852740591,
+   "pid": 116659325942984,
+   "ccu": 7,
+   "up": 4008,
+   "down": 315
+  },
+  {
+   "name": "Get Tall and Fall",
+   "uid": 8828612659,
+   "pid": 130565641176498,
+   "ccu": 693,
+   "up": 242627,
+   "down": 4718
+  },
+  {
+   "name": "[🎄XMAS] obby but you get BIGGER every stage",
+   "uid": 10774725886,
+   "pid": 131591297167339,
+   "ccu": 32,
+   "up": 306,
+   "down": 409
+  },
+  {
+   "name": "Become Hungry Worm",
+   "uid": 9539483725,
+   "pid": 127415661078736,
+   "ccu": 361,
+   "up": 11156,
+   "down": 3183
+  },
+  {
+   "name": "+1 Size Every Second",
+   "uid": 6752440425,
+   "pid": 117131591222760,
+   "ccu": 54,
+   "up": 4451,
+   "down": 1341
+  },
+  {
+   "name": "[UPD] Grow a Snowman ❄️",
+   "uid": 10771298299,
+   "pid": 119677249947365,
+   "ccu": 63,
+   "up": 1961,
+   "down": 238
+  },
+  {
+   "name": "[💪] Steal Size from others!",
+   "uid": 9778862115,
+   "pid": 107703642762425,
+   "ccu": 66,
+   "up": 4387,
+   "down": 1762
+  },
+  {
+   "name": "Get BIG! 💪",
+   "uid": 10767431568,
+   "pid": 130680282957528,
+   "ccu": 33,
+   "up": 265,
+   "down": 104
+  },
+  {
+   "name": "Gain Size Every Second",
+   "uid": 9802485460,
+   "pid": 140001255138459,
+   "ccu": 2,
+   "up": 4573,
+   "down": 504
+  },
+  {
+   "name": "Eat The Entire Universe",
+   "uid": 6911962756,
+   "pid": 97093219051236,
+   "ccu": 5,
+   "up": 1011,
+   "down": 2766
+  },
+  {
+   "name": "Eat A Verity To Grow Bigger",
+   "uid": 10768597387,
+   "pid": 79324323782417,
+   "ccu": 0,
+   "up": 6,
+   "down": 2
+  },
+  {
+   "name": "Be Giant",
+   "uid": 7924808019,
+   "pid": 108941758270310,
+   "ccu": 0,
+   "up": 546,
+   "down": 442
+  },
+  {
+   "name": "+1 Tall to Escape",
+   "uid": 10592860091,
+   "pid": 140334945309841,
+   "ccu": 124,
+   "up": 48621,
+   "down": 897
+  },
+  {
+   "name": "Become A Giant!",
+   "uid": 10533400893,
+   "pid": 129843281073069,
+   "ccu": 0,
+   "up": 19,
+   "down": 11
+  },
+  {
+   "name": "Bigger Every Step! 🎯",
+   "uid": 8185839087,
+   "pid": 108284916145176,
+   "ccu": 104,
+   "up": 13335,
+   "down": 2787
+  },
+  {
+   "name": "Grow Your Legs! 🦕",
+   "uid": 9278337831,
+   "pid": 75795124595940,
+   "ccu": 4,
+   "up": 18012,
+   "down": 1968
+  },
+  {
+   "name": "Easy Size Obby",
+   "uid": 4956911744,
+   "pid": 14337656835,
+   "ccu": 610,
+   "up": 11681,
+   "down": 5672
+  },
+  {
+   "name": "+1 Fat Every Second 🍔",
+   "uid": 4290156271,
+   "pid": 12166287786,
+   "ccu": 11,
+   "up": 414612,
+   "down": 22949
+  },
+  {
+   "name": "Eat Pizza to Grow GIGACHAD",
+   "uid": 6678539460,
+   "pid": 86688009497733,
+   "ccu": 575,
+   "up": 28400,
+   "down": 5127
+  },
+  {
+   "name": "Every Second Your Neck Grows",
+   "uid": 4126062678,
+   "pid": 11636534838,
+   "ccu": 51,
+   "up": 94899,
+   "down": 14689
+  },
+  {
+   "name": "[🥦] +1 Fat to Fit",
+   "uid": 9867760183,
+   "pid": 90158090737937,
+   "ccu": 23,
+   "up": 82869,
+   "down": 10530
+  },
+  {
+   "name": "💪Size Legends Simulator",
+   "uid": 3608732146,
+   "pid": 9731911476,
+   "ccu": 64,
+   "up": 1217312,
+   "down": 23275
+  }
+ ],
+ "eat the world": [
+  {
+   "name": "[🎄] Eat the World",
+   "uid": 5677613211,
+   "pid": 16480898254,
+   "ccu": 1963,
+   "up": 1118115,
+   "down": 62412
+  },
+  {
+   "name": "Eat The City! 🕳️ ",
+   "uid": 9351498585,
+   "pid": 132656935310517,
+   "ccu": 247,
+   "up": 1729,
+   "down": 739
+  },
+  {
+   "name": "Eat Blobs Simulator",
+   "uid": 3149100453,
+   "pid": 8200787440,
+   "ccu": 486,
+   "up": 185666,
+   "down": 55048
+  },
+  {
+   "name": "Eat Pizza to Grow GIGACHAD",
+   "uid": 6678539460,
+   "pid": 86688009497733,
+   "ccu": 575,
+   "up": 28400,
+   "down": 5127
+  },
+  {
+   "name": "[🎅PART 2] Eat 1 Million Cookies 🍪",
+   "uid": 10775760200,
+   "pid": 128798909540153,
+   "ccu": 4418,
+   "up": 51857,
+   "down": 992
+  },
+  {
+   "name": "Mukbang Game [Testing]🍜🍧!",
+   "uid": 9978329815,
+   "pid": 74188431054457,
+   "ccu": 13946,
+   "up": 335781,
+   "down": 27450
+  },
+  {
+   "name": "Eat Slimes to Grow HUGE",
+   "uid": 5493012775,
+   "pid": 15885874861,
+   "ccu": 165,
+   "up": 107681,
+   "down": 42835
+  },
+  {
+   "name": "Eat The Supermarket",
+   "uid": 10769290949,
+   "pid": 84095570078816,
+   "ccu": 74,
+   "up": 2286,
+   "down": 519
+  },
+  {
+   "name": "eat stuf get fat",
+   "uid": 4592676978,
+   "pid": 13159565330,
+   "ccu": 1519,
+   "up": 26172,
+   "down": 22048
+  },
+  {
+   "name": "[❄️] Eat THE Ice Cream ",
+   "uid": 10769850160,
+   "pid": 122457853396363,
+   "ccu": 1508,
+   "up": 14143,
+   "down": 1334
+  },
+  {
+   "name": "Become Hungry Worm",
+   "uid": 9539483725,
+   "pid": 127415661078736,
+   "ccu": 361,
+   "up": 11156,
+   "down": 3183
+  },
+  {
+   "name": "[🌕 MARS] Eat the Universe!",
+   "uid": 10774534750,
+   "pid": 129359999522180,
+   "ccu": 2,
+   "up": 18,
+   "down": 5
+  },
+  {
+   "name": "GULP! - Eat The World!",
+   "uid": 10751109719,
+   "pid": 89576039375307,
+   "ccu": 0,
+   "up": 3,
+   "down": 4
+  },
+  {
+   "name": "Eat The Entire Universe",
+   "uid": 6911962756,
+   "pid": 97093219051236,
+   "ccu": 5,
+   "up": 1011,
+   "down": 2766
+  },
+  {
+   "name": "Flood the World!",
+   "uid": 10781812120,
+   "pid": 79553344789986,
+   "ccu": 308,
+   "up": 67,
+   "down": 34
+  },
+  {
+   "name": "Eat Everything In A Grocery Store",
+   "uid": 10769188452,
+   "pid": 128201586883489,
+   "ccu": 195,
+   "up": 18141,
+   "down": 2127
+  },
+  {
+   "name": "Every Click +1 Eat 🍔",
+   "uid": 6683166603,
+   "pid": 104239938688296,
+   "ccu": 235,
+   "up": 26349,
+   "down": 1624
+  },
+  {
+   "name": "[PETS!] 🍔 Eat The City!",
+   "uid": 10767821408,
+   "pid": 71163382146800,
+   "ccu": 3,
+   "up": 84,
+   "down": 80
+  },
+  {
+   "name": "[🎃] Eat To Grow!",
+   "uid": 8852740591,
+   "pid": 116659325942984,
+   "ccu": 7,
+   "up": 4008,
+   "down": 315
+  },
+  {
+   "name": "🕳️ Be a Hole",
+   "uid": 6163740913,
+   "pid": 18180213499,
+   "ccu": 335,
+   "up": 270733,
+   "down": 49043
+  },
+  {
+   "name": "[❄️EVENT] Eat the Giant Cake! 🎂",
+   "uid": 10775395710,
+   "pid": 113521177874757,
+   "ccu": 10,
+   "up": 34,
+   "down": 11
+  },
+  {
+   "name": "🍕Eat the Biggest Pizza in the World!",
+   "uid": 10773656192,
+   "pid": 119535322506760,
+   "ccu": 124,
+   "up": 985,
+   "down": 296
+  },
+  {
+   "name": "Eat to Evolve 🦖",
+   "uid": 10774861888,
+   "pid": 112312722531412,
+   "ccu": 901,
+   "up": 1957,
+   "down": 703
+  },
+  {
+   "name": "Spider Eat The World",
+   "uid": 10765644206,
+   "pid": 81391809121511,
+   "ccu": 1,
+   "up": 113,
+   "down": 8
+  },
+  {
+   "name": "Eat An Egg",
+   "uid": 10782555916,
+   "pid": 121208663904291,
+   "ccu": 2064,
+   "up": 2342,
+   "down": 417
+  },
+  {
+   "name": "+1 Fat Per Click",
+   "uid": 10329213173,
+   "pid": 128329680321338,
+   "ccu": 222,
+   "up": 40252,
+   "down": 2396
+  },
+  {
+   "name": "[NEW MAPS🍝] Eat The Spaghetti!",
+   "uid": 10778953393,
+   "pid": 129198052292061,
+   "ccu": 39,
+   "up": 57,
+   "down": 46
+  },
+  {
+   "name": "[🍔] Eat To Grow",
+   "uid": 10766628664,
+   "pid": 96394288091697,
+   "ccu": 0,
+   "up": 46,
+   "down": 30
+  },
+  {
+   "name": "[🗺️UPDATE] Vacuum the World",
+   "uid": 10774905345,
+   "pid": 94602839883988,
+   "ccu": 86,
+   "up": 291,
+   "down": 166
+  },
+  {
+   "name": "[CREPE] Eat GIANT Food",
+   "uid": 10775099475,
+   "pid": 140225684083340,
+   "ccu": 5,
+   "up": 150,
+   "down": 44
+  },
+  {
+   "name": "🍔 Eat or Run!",
+   "uid": 10774817921,
+   "pid": 74381530245029,
+   "ccu": 71,
+   "up": 1773,
+   "down": 220
+  },
+  {
+   "name": "Eat and Poop EVERYWHERE",
+   "uid": 9935727765,
+   "pid": 131681811524653,
+   "ccu": 79,
+   "up": 741,
+   "down": 735
+  },
+  {
+   "name": "[🌀] EAT THE UNIVERSE!",
+   "uid": 10734194534,
+   "pid": 111594238895360,
+   "ccu": 5,
+   "up": 180,
+   "down": 102
+  },
+  {
+   "name": "Get Tall and Fall",
+   "uid": 8828612659,
+   "pid": 130565641176498,
+   "ccu": 707,
+   "up": 242627,
+   "down": 4718
+  },
+  {
+   "name": "Eat Food To Be Strong",
+   "uid": 10159083602,
+   "pid": 84874661159535,
+   "ccu": 137,
+   "up": 319,
+   "down": 195
+  },
+  {
+   "name": "Eat fruits and become fat simulator",
+   "uid": 1805003421,
+   "pid": 5176030093,
+   "ccu": 20,
+   "up": 5150,
+   "down": 2528
+  },
+  {
+   "name": "Feed a Black hole",
+   "uid": 10774797593,
+   "pid": 106989765434880,
+   "ccu": 1518,
+   "up": 2303,
+   "down": 1033
+  },
+  {
+   "name": "+1 Fat Every Second 🍔",
+   "uid": 4290156271,
+   "pid": 12166287786,
+   "ccu": 11,
+   "up": 414612,
+   "down": 22949
+  },
+  {
+   "name": "[🎄] Grow As Anomaly",
+   "uid": 10766787166,
+   "pid": 120121152269725,
+   "ccu": 155,
+   "up": 3397,
+   "down": 661
+  },
+  {
+   "name": "Eat the Giant Food",
+   "uid": 10769435965,
+   "pid": 118403214833878,
+   "ccu": 1,
+   "up": 533,
+   "down": 126
+  }
+ ],
+ "shark evolution": [
+  {
+   "name": "🔥 Shark Evolution 🔥",
+   "uid": 1958133380,
+   "pid": 5600963870,
+   "ccu": 22,
+   "up": 58632,
+   "down": 9211
+  },
+  {
+   "name": "[❄️UPD] Shark Evolution",
+   "uid": 10778801240,
+   "pid": 134888656102710,
+   "ccu": 47,
+   "up": 80,
+   "down": 32
+  },
+  {
+   "name": "+1 Shark Evolution",
+   "uid": 10787953982,
+   "pid": 84521845068315,
+   "ccu": 36,
+   "up": 4,
+   "down": 3
+  },
+  {
+   "name": "Be a Shark🦈",
+   "uid": 5289155961,
+   "pid": 15334675936,
+   "ccu": 141,
+   "up": 130018,
+   "down": 17621
+  },
+  {
+   "name": "Shark Evolution🦈",
+   "uid": 10774453350,
+   "pid": 103852540764023,
+   "ccu": 0,
+   "up": 3,
+   "down": 6
+  },
+  {
+   "name": "Angry Shark Evolution 🦈",
+   "uid": 8518732110,
+   "pid": 98484888274842,
+   "ccu": 3,
+   "up": 6190,
+   "down": 392
+  },
+  {
+   "name": "[❄️] Mega Shark Evolution",
+   "uid": 10777709751,
+   "pid": 90893915278604,
+   "ccu": 32,
+   "up": 190,
+   "down": 33
+  },
+  {
+   "name": "[👑MONARCH👑] +1 Leviathan Evolution",
+   "uid": 10774223573,
+   "pid": 73435402573922,
+   "ccu": 751,
+   "up": 16925,
+   "down": 1964
+  },
+  {
+   "name": "Shark Evolution",
+   "uid": 10774396356,
+   "pid": 118850795776244,
+   "ccu": 0,
+   "up": 2,
+   "down": 1
+  },
+  {
+   "name": "[🎄] Fish Evolve",
+   "uid": 10775510971,
+   "pid": 139928235401175,
+   "ccu": 6744,
+   "up": 13474,
+   "down": 2871
+  },
+  {
+   "name": "SHARK EVOLUTION",
+   "uid": 10775341401,
+   "pid": 137570978477643,
+   "ccu": 0,
+   "up": 5,
+   "down": 7
+  },
+  {
+   "name": "+1 Shark Evolution",
+   "uid": 10772439476,
+   "pid": 98979212426993,
+   "ccu": 0,
+   "up": 53,
+   "down": 16
+  },
+  {
+   "name": "Hungry Shark Evolution",
+   "uid": 10774461889,
+   "pid": 73730282155774,
+   "ccu": 0,
+   "up": 25,
+   "down": 20
+  },
+  {
+   "name": "[🦈] Fish Evolution",
+   "uid": 10773950761,
+   "pid": 99793814609866,
+   "ccu": 3,
+   "up": 20,
+   "down": 21
+  },
+  {
+   "name": "+1 Shark Evolution",
+   "uid": 10549358862,
+   "pid": 74240769279922,
+   "ccu": 0,
+   "up": 911,
+   "down": 102
+  },
+  {
+   "name": "[❄️UPD] Evolution Ocean",
+   "uid": 10775252593,
+   "pid": 80258102383533,
+   "ccu": 769,
+   "up": 1679,
+   "down": 1039
+  },
+  {
+   "name": "Mutant Shark Evolution",
+   "uid": 10777407210,
+   "pid": 86276500803390,
+   "ccu": 2,
+   "up": 14,
+   "down": 11
+  },
+  {
+   "name": "🐟 Fish Evolution 🦈",
+   "uid": 10775462666,
+   "pid": 80988602027914,
+   "ccu": 0,
+   "up": 30,
+   "down": 14
+  },
+  {
+   "name": "[PVP] Realistic Fish Playground",
+   "uid": 10770755355,
+   "pid": 85624562663610,
+   "ccu": 115,
+   "up": 203,
+   "down": 50
+  },
+  {
+   "name": "Shark Playground",
+   "uid": 10776654713,
+   "pid": 113138914432052,
+   "ccu": 135,
+   "up": 516,
+   "down": 118
+  },
+  {
+   "name": "[🦈] Megalodon Evolution",
+   "uid": 10777498358,
+   "pid": 129627944396920,
+   "ccu": 2,
+   "up": 9,
+   "down": 12
+  },
+  {
+   "name": "Shark Evolution [🦈]",
+   "uid": 10775335844,
+   "pid": 132437984115128,
+   "ccu": 0,
+   "up": 11,
+   "down": 17
+  },
+  {
+   "name": "Megalodon Playground",
+   "uid": 10777248611,
+   "pid": 76722868650542,
+   "ccu": 29,
+   "up": 88,
+   "down": 22
+  },
+  {
+   "name": "Sea Monster Evolution 🦑",
+   "uid": 10774398701,
+   "pid": 129620951148685,
+   "ccu": 4,
+   "up": 86,
+   "down": 69
+  },
+  {
+   "name": "+1 Shark Evolution",
+   "uid": 10761699329,
+   "pid": 104238230054588,
+   "ccu": 1,
+   "up": 29,
+   "down": 35
+  },
+  {
+   "name": "🦈Sea Monster Evolution [Ocean Survival]",
+   "uid": 10774952882,
+   "pid": 106053507000332,
+   "ccu": 2,
+   "up": 45,
+   "down": 28
+  },
+  {
+   "name": "[🌊] +1 Shark Escape",
+   "uid": 10777876177,
+   "pid": 116078287735716,
+   "ccu": 2,
+   "up": 40,
+   "down": 11
+  },
+  {
+   "name": "Fish Deep For Eggs",
+   "uid": 10777141453,
+   "pid": 105834351311469,
+   "ccu": 325,
+   "up": 382,
+   "down": 52
+  },
+  {
+   "name": "Sharks in the Pool",
+   "uid": 10773465906,
+   "pid": 83481528264453,
+   "ccu": 294,
+   "up": 716,
+   "down": 271
+  },
+  {
+   "name": "Shark playground",
+   "uid": 10779309593,
+   "pid": 87417209064516,
+   "ccu": 12,
+   "up": 41,
+   "down": 36
+  },
+  {
+   "name": "+1 Shark Ride Evolution",
+   "uid": 10776931856,
+   "pid": 130080562396714,
+   "ccu": 0,
+   "up": 7,
+   "down": 3
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "Evolve Sharks!",
+   "uid": 10540401091,
+   "pid": 86795995017975,
+   "ccu": 0,
+   "up": 119,
+   "down": 97
+  },
+  {
+   "name": "Fish Evolution",
+   "uid": 10774023292,
+   "pid": 135191975194521,
+   "ccu": 0,
+   "up": 12,
+   "down": 8
+  },
+  {
+   "name": "🦈Grow A Shark [NEW]",
+   "uid": 10770179727,
+   "pid": 109571500293196,
+   "ccu": 4,
+   "up": 91,
+   "down": 28
+  },
+  {
+   "name": "+1 Flash Evolution",
+   "uid": 10778655754,
+   "pid": 76773113288882,
+   "ccu": 507,
+   "up": 1072,
+   "down": 84
+  },
+  {
+   "name": "[SHARK BAIT🦈] JAWS BELOW",
+   "uid": 10775270346,
+   "pid": 140595521895959,
+   "ccu": 442,
+   "up": 2553,
+   "down": 4211
+  },
+  {
+   "name": "[UPD] Fish Evolution",
+   "uid": 10773779630,
+   "pid": 109261042796913,
+   "ccu": 18,
+   "up": 43,
+   "down": 19
+  },
+  {
+   "name": "Train your Shark!",
+   "uid": 10768468148,
+   "pid": 131675299349027,
+   "ccu": 0,
+   "up": 278,
+   "down": 48
+  },
+  {
+   "name": "+1 Animal Mog Evolution",
+   "uid": 10766896060,
+   "pid": 134820818906933,
+   "ccu": 285,
+   "up": 13234,
+   "down": 1473
+  }
+ ],
+ "dino evolution": [
+  {
+   "name": "[🦖] Dino Evolution",
+   "uid": 10774695951,
+   "pid": 85419934539949,
+   "ccu": 404,
+   "up": 1860,
+   "down": 667
+  },
+  {
+   "name": "+1 Dino Evolution",
+   "uid": 10664667515,
+   "pid": 103138601755519,
+   "ccu": 294,
+   "up": 17038,
+   "down": 1838
+  },
+  {
+   "name": "Be Dino 🦖 - Jurassic Dinosaur Simulation",
+   "uid": 8246907060,
+   "pid": 129907317028750,
+   "ccu": 302,
+   "up": 189812,
+   "down": 19068
+  },
+  {
+   "name": "Eat to Evolve 🦖",
+   "uid": 10774861888,
+   "pid": 112312722531412,
+   "ccu": 901,
+   "up": 1957,
+   "down": 703
+  },
+  {
+   "name": "Evolve As Dino",
+   "uid": 10778085962,
+   "pid": 90191870941132,
+   "ccu": 132,
+   "up": 97,
+   "down": 33
+  },
+  {
+   "name": "Dinosaur Evolution",
+   "uid": 10776943854,
+   "pid": 117472825254995,
+   "ccu": 188,
+   "up": 93,
+   "down": 59
+  },
+  {
+   "name": "[HUNT] My Dino Life! 🦖",
+   "uid": 10455741150,
+   "pid": 129692563688057,
+   "ccu": 456,
+   "up": 17157,
+   "down": 5969
+  },
+  {
+   "name": "Dino Evolution [🦖]",
+   "uid": 9786854399,
+   "pid": 96496011548682,
+   "ccu": 0,
+   "up": 31,
+   "down": 20
+  },
+  {
+   "name": "[🦖DINO] Reptile Evolution!",
+   "uid": 10778106109,
+   "pid": 80037559264935,
+   "ccu": 425,
+   "up": 1638,
+   "down": 481
+  },
+  {
+   "name": "Dino! [NEW]",
+   "uid": 9927062329,
+   "pid": 88801021577546,
+   "ccu": 112,
+   "up": 4242,
+   "down": 527
+  },
+  {
+   "name": "[🦖] Dino-Evolution ",
+   "uid": 10778529585,
+   "pid": 97034915913530,
+   "ccu": 1,
+   "up": 8,
+   "down": 5
+  },
+  {
+   "name": "[🦖]  Dinosaur Evolution",
+   "uid": 10776757839,
+   "pid": 132473069185950,
+   "ccu": 21,
+   "up": 36,
+   "down": 14
+  },
+  {
+   "name": "[UPD] Dinosaur Evolution",
+   "uid": 10774583597,
+   "pid": 97491299013964,
+   "ccu": 3,
+   "up": 482,
+   "down": 19
+  },
+  {
+   "name": "Dinosaur Evolution [🦖]",
+   "uid": 10774298166,
+   "pid": 119104809147906,
+   "ccu": 0,
+   "up": 18,
+   "down": 16
+  },
+  {
+   "name": "[🎅CHRISTMAS] Primal Pursuit 🦖",
+   "uid": 4263371487,
+   "pid": 12076775711,
+   "ccu": 1445,
+   "up": 85248,
+   "down": 13740
+  },
+  {
+   "name": "+1 Dino Riding",
+   "uid": 10777907476,
+   "pid": 88357692681271,
+   "ccu": 195,
+   "up": 37,
+   "down": 16
+  },
+  {
+   "name": "[W4] +1 Scary Evolution",
+   "uid": 10773964844,
+   "pid": 99932265350241,
+   "ccu": 1538,
+   "up": 5264,
+   "down": 1125
+  },
+  {
+   "name": "Dino Evolution ",
+   "uid": 10774439747,
+   "pid": 140020806184684,
+   "ccu": 8,
+   "up": 36,
+   "down": 33
+  },
+  {
+   "name": "Dino Evolution [🦖]",
+   "uid": 10773764586,
+   "pid": 74025983444486,
+   "ccu": 1,
+   "up": 14,
+   "down": 3
+  },
+  {
+   "name": "Dinosaur evolution",
+   "uid": 7326366569,
+   "pid": 79105434141915,
+   "ccu": 8,
+   "up": 22216,
+   "down": 1154
+  },
+  {
+   "name": "Prior Extinction - Dinosaur Survival!",
+   "uid": 2527789729,
+   "pid": 6698800091,
+   "ccu": 1889,
+   "up": 107177,
+   "down": 28964
+  },
+  {
+   "name": "[🥚]Dino Evolution",
+   "uid": 10774058136,
+   "pid": 96162795457241,
+   "ccu": 0,
+   "up": 12,
+   "down": 4
+  },
+  {
+   "name": "Evolve A Dino! (❄️)",
+   "uid": 10774450407,
+   "pid": 88319182669875,
+   "ccu": 4,
+   "up": 11,
+   "down": 4
+  },
+  {
+   "name": "[DILO] Dinosaur Life",
+   "uid": 8198412649,
+   "pid": 75541741887441,
+   "ccu": 1361,
+   "up": 76329,
+   "down": 9383
+  },
+  {
+   "name": "Dino Hunters[UPD]",
+   "uid": 10272975313,
+   "pid": 119031147890918,
+   "ccu": 157,
+   "up": 46118,
+   "down": 3772
+  },
+  {
+   "name": "Jurassic Dinosaur Evolution",
+   "uid": 10773603069,
+   "pid": 84622716830815,
+   "ccu": 2,
+   "up": 44,
+   "down": 29
+  },
+  {
+   "name": "[🦖] Dinosaur Survival",
+   "uid": 10778248004,
+   "pid": 101507323896435,
+   "ccu": 195,
+   "up": 462,
+   "down": 319
+  },
+  {
+   "name": "Escape Tsunami for Jurassic Dinosaur!",
+   "uid": 9678492360,
+   "pid": 92922259803552,
+   "ccu": 14,
+   "up": 11965,
+   "down": 798
+  },
+  {
+   "name": "Animal Simulator [🦖 DUNGEONS & DINOS]",
+   "uid": 2023680558,
+   "pid": 5712833750,
+   "ccu": 3379,
+   "up": 407176,
+   "down": 83902
+  },
+  {
+   "name": "Realistic Dinosaur Playground",
+   "uid": 10778193214,
+   "pid": 86654259678980,
+   "ccu": 4873,
+   "up": 2823,
+   "down": 582
+  },
+  {
+   "name": "+1 Speed Dinosaur Evolution",
+   "uid": 10654839395,
+   "pid": 79675155343791,
+   "ccu": 0,
+   "up": 76,
+   "down": 43
+  },
+  {
+   "name": "Dinosaur Evolve! 🦖",
+   "uid": 10775701391,
+   "pid": 90260755096130,
+   "ccu": 1,
+   "up": 22,
+   "down": 5
+  },
+  {
+   "name": "Evolve a Dino 🦖",
+   "uid": 10771990472,
+   "pid": 134886907000748,
+   "ccu": 3,
+   "up": 263,
+   "down": 141
+  },
+  {
+   "name": "+1 Dragon Evolution",
+   "uid": 10767822219,
+   "pid": 118016102431707,
+   "ccu": 82,
+   "up": 1363,
+   "down": 109
+  },
+  {
+   "name": "Steal An Egg",
+   "uid": 10563114921,
+   "pid": 107778070777162,
+   "ccu": 452395,
+   "up": 4554089,
+   "down": 442719
+  },
+  {
+   "name": "[W4] +1 Melt Ice for Dinos!",
+   "uid": 10766176458,
+   "pid": 135771443416012,
+   "ccu": 1978,
+   "up": 191280,
+   "down": 1771
+  },
+  {
+   "name": "Dinosaur Survival",
+   "uid": 10780136728,
+   "pid": 116757630469965,
+   "ccu": 74,
+   "up": 8,
+   "down": 0
+  },
+  {
+   "name": "Dinosaur World Mobile",
+   "uid": 866362715,
+   "pid": 2454499969,
+   "ccu": 129,
+   "up": 107581,
+   "down": 19446
+  },
+  {
+   "name": "SCPs And Dinosaurs",
+   "uid": 7364200922,
+   "pid": 97574718579516,
+   "ccu": 237,
+   "up": 50925,
+   "down": 5027
+  },
+  {
+   "name": "Dinosaur 🎁 Rex Paddock hybrid 🦖",
+   "uid": 7212420664,
+   "pid": 112047311660290,
+   "ccu": 25,
+   "up": 2225,
+   "down": 1167
+  }
+ ],
+ "fish evolution": [
+  {
+   "name": "[🎄] Fish Evolve",
+   "uid": 10775510971,
+   "pid": 139928235401175,
+   "ccu": 6744,
+   "up": 13474,
+   "down": 2871
+  },
+  {
+   "name": "+1 Fish Evolution",
+   "uid": 10787956196,
+   "pid": 76675810476296,
+   "ccu": 5,
+   "up": 2,
+   "down": 1
+  },
+  {
+   "name": "[❄️UPD] Evolution Ocean",
+   "uid": 10775252593,
+   "pid": 80258102383533,
+   "ccu": 769,
+   "up": 1679,
+   "down": 1039
+  },
+  {
+   "name": "[🦈] Fish Evolution",
+   "uid": 10773950761,
+   "pid": 99793814609866,
+   "ccu": 3,
+   "up": 20,
+   "down": 21
+  },
+  {
+   "name": "🐟 Fish Evolution 🦈",
+   "uid": 10775462666,
+   "pid": 80988602027914,
+   "ccu": 0,
+   "up": 30,
+   "down": 14
+  },
+  {
+   "name": "[UPDATE] Evolve a Fish!",
+   "uid": 10774086433,
+   "pid": 89014301318845,
+   "ccu": 122,
+   "up": 126,
+   "down": 31
+  },
+  {
+   "name": "[UPD] Fish Evolution",
+   "uid": 10773779630,
+   "pid": 109261042796913,
+   "ccu": 18,
+   "up": 43,
+   "down": 19
+  },
+  {
+   "name": "Fish Evolution",
+   "uid": 7999885745,
+   "pid": 71619988682604,
+   "ccu": 10,
+   "up": 8216,
+   "down": 495
+  },
+  {
+   "name": "[👑MONARCH👑] +1 Leviathan Evolution",
+   "uid": 10774223573,
+   "pid": 73435402573922,
+   "ccu": 751,
+   "up": 16925,
+   "down": 1964
+  },
+  {
+   "name": "Hungry Fish Evolution🦈",
+   "uid": 10763435220,
+   "pid": 114418210337069,
+   "ccu": 0,
+   "up": 12,
+   "down": 12
+  },
+  {
+   "name": "[❄️UPD] Shark Evolution",
+   "uid": 10778801240,
+   "pid": 134888656102710,
+   "ccu": 47,
+   "up": 80,
+   "down": 32
+  },
+  {
+   "name": "Fish Evolution [🐟]",
+   "uid": 10773885425,
+   "pid": 71081850100160,
+   "ccu": 1,
+   "up": 50,
+   "down": 42
+  },
+  {
+   "name": "[🎅] Fish Eat Fish",
+   "uid": 10301035348,
+   "pid": 86237374088598,
+   "ccu": 364,
+   "up": 61999,
+   "down": 3778
+  },
+  {
+   "name": "[🐟] Fish Evolution",
+   "uid": 10778595872,
+   "pid": 86256418602308,
+   "ccu": 0,
+   "up": 12,
+   "down": 8
+  },
+  {
+   "name": "Fish Evolution",
+   "uid": 10774023292,
+   "pid": 135191975194521,
+   "ccu": 0,
+   "up": 12,
+   "down": 8
+  },
+  {
+   "name": "[🐟] +1 Fish Evolution",
+   "uid": 10778105292,
+   "pid": 107356715070801,
+   "ccu": 0,
+   "up": 3,
+   "down": 4
+  },
+  {
+   "name": "Fish Evolution",
+   "uid": 10774769703,
+   "pid": 92909793916588,
+   "ccu": 1,
+   "up": 42,
+   "down": 24
+  },
+  {
+   "name": "Mega Fish Evolution",
+   "uid": 10135775863,
+   "pid": 136468141550778,
+   "ccu": 0,
+   "up": 440,
+   "down": 108
+  },
+  {
+   "name": "🔥 Shark Evolution 🔥",
+   "uid": 1958133380,
+   "pid": 5600963870,
+   "ccu": 22,
+   "up": 58632,
+   "down": 9211
+  },
+  {
+   "name": "[UPD] Eat to Evolve",
+   "uid": 10774223733,
+   "pid": 118986708482428,
+   "ccu": 10,
+   "up": 19,
+   "down": 8
+  },
+  {
+   "name": "[HARPY🦅] FERAL 🐺 Animal Survival",
+   "uid": 10771881861,
+   "pid": 108901361810209,
+   "ccu": 13297,
+   "up": 51772,
+   "down": 9390
+  },
+  {
+   "name": "Sea Monster Evolution 🦑",
+   "uid": 10774398701,
+   "pid": 129620951148685,
+   "ccu": 4,
+   "up": 86,
+   "down": 69
+  },
+  {
+   "name": "Draw Your Aquarium",
+   "uid": 10774408119,
+   "pid": 108692565734194,
+   "ccu": 12,
+   "up": 27,
+   "down": 32
+  },
+  {
+   "name": "[🐜] Ant Evolution",
+   "uid": 10773487349,
+   "pid": 123969755970816,
+   "ccu": 2245,
+   "up": 99599,
+   "down": 6830
+  },
+  {
+   "name": "[🪱] Worm Evolution",
+   "uid": 10777375774,
+   "pid": 83237331436372,
+   "ccu": 300,
+   "up": 2345,
+   "down": 1037
+  },
+  {
+   "name": "[🦈] Megalodon Evolution",
+   "uid": 10777498358,
+   "pid": 129627944396920,
+   "ccu": 2,
+   "up": 9,
+   "down": 12
+  },
+  {
+   "name": "[PVP] Realistic Fish Playground",
+   "uid": 10770755355,
+   "pid": 85624562663610,
+   "ccu": 115,
+   "up": 203,
+   "down": 50
+  },
+  {
+   "name": "Become Sea Monster🦈",
+   "uid": 10776232357,
+   "pid": 119894899557238,
+   "ccu": 9,
+   "up": 88,
+   "down": 78
+  },
+  {
+   "name": "Angry Shark Evolution 🦈",
+   "uid": 8518732110,
+   "pid": 98484888274842,
+   "ccu": 3,
+   "up": 6190,
+   "down": 392
+  },
+  {
+   "name": "[S3🔥] DEVOUR 🦈 Eat Fish & Ocean Animals",
+   "uid": 10404293465,
+   "pid": 129827535941999,
+   "ccu": 16,
+   "up": 17544,
+   "down": 4177
+  },
+  {
+   "name": "Be Fish",
+   "uid": 6935083490,
+   "pid": 94503612388426,
+   "ccu": 282,
+   "up": 675365,
+   "down": 20898
+  },
+  {
+   "name": "Catch Seafood Sim",
+   "uid": 10776565165,
+   "pid": 95652543123597,
+   "ccu": 1052,
+   "up": 5021,
+   "down": 184
+  },
+  {
+   "name": "+1 Shark Evolution",
+   "uid": 10549358862,
+   "pid": 74240769279922,
+   "ccu": 0,
+   "up": 911,
+   "down": 102
+  },
+  {
+   "name": "Sharks in the Pool",
+   "uid": 10773465906,
+   "pid": 83481528264453,
+   "ccu": 294,
+   "up": 716,
+   "down": 271
+  },
+  {
+   "name": "[🐉 LEVIATHAN] Sea Monster Evolution 🦈",
+   "uid": 10776717878,
+   "pid": 121750218380491,
+   "ccu": 12,
+   "up": 10,
+   "down": 11
+  },
+  {
+   "name": "If I Made a Sea",
+   "uid": 9256137867,
+   "pid": 133175154920862,
+   "ccu": 2,
+   "up": 47431,
+   "down": 4609
+  },
+  {
+   "name": "+1 Shark Evolution",
+   "uid": 10772439476,
+   "pid": 98979212426993,
+   "ccu": 0,
+   "up": 53,
+   "down": 16
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1427,
+   "up": 6898,
+   "down": 2593
+  },
+  {
+   "name": "+1 Fish Speed Escape",
+   "uid": 9690380550,
+   "pid": 87321354484968,
+   "ccu": 0,
+   "up": 70585,
+   "down": 1600
+  },
+  {
+   "name": "[🦖DINO] Reptile Evolution!",
+   "uid": 10778106109,
+   "pid": 80037559264935,
+   "ccu": 415,
+   "up": 1638,
+   "down": 481
+  }
+ ],
+ "survival animal": [
+  {
+   "name": "[HARPY🦅] FERAL 🐺 Animal Survival",
+   "uid": 10771881861,
+   "pid": 108901361810209,
+   "ccu": 13297,
+   "up": 51778,
+   "down": 9391
+  },
+  {
+   "name": "Amazonian Survival EA",
+   "uid": 5721900060,
+   "pid": 16630762868,
+   "ccu": 0,
+   "up": 2597,
+   "down": 303
+  },
+  {
+   "name": "Savannah Life",
+   "uid": 6174994284,
+   "pid": 18214855317,
+   "ccu": 3005,
+   "up": 311229,
+   "down": 21032
+  },
+  {
+   "name": "Ecos: La Brea",
+   "uid": 4408288935,
+   "pid": 12550651382,
+   "ccu": 843,
+   "up": 82665,
+   "down": 7714
+  },
+  {
+   "name": "Jungle Life",
+   "uid": 9237322219,
+   "pid": 85094158141349,
+   "ccu": 319,
+   "up": 33101,
+   "down": 2753
+  },
+  {
+   "name": "UPDATE: Animal Survival Fangborn",
+   "uid": 10772542691,
+   "pid": 91943004676403,
+   "ccu": 106,
+   "up": 218,
+   "down": 119
+  },
+  {
+   "name": "[Moose 🫎]Yellowstone Unleashed",
+   "uid": 4257969255,
+   "pid": 12054551325,
+   "ccu": 316,
+   "up": 209420,
+   "down": 13027
+  },
+  {
+   "name": "[LEOPARD EARLY ACCESS] Eternal Enemies",
+   "uid": 7002376067,
+   "pid": 122266086263997,
+   "ccu": 189,
+   "up": 11267,
+   "down": 3410
+  },
+  {
+   "name": "🎁 Creatures of Sonaria 🎄 Survive Kaiju Animals",
+   "uid": 1831550657,
+   "pid": 5233782396,
+   "ccu": 23076,
+   "up": 1446133,
+   "down": 121733
+  },
+  {
+   "name": "Prior Extinction - Dinosaur Survival!",
+   "uid": 2527789729,
+   "pid": 6698800091,
+   "ccu": 1869,
+   "up": 107177,
+   "down": 28964
+  },
+  {
+   "name": "[UPDATE 😈] running monkeys",
+   "uid": 10778951107,
+   "pid": 126402251376886,
+   "ccu": 10054,
+   "up": 9770,
+   "down": 1907
+  },
+  {
+   "name": "[CUSTOMIZATION] Cambria - Creature Survival",
+   "uid": 10774066980,
+   "pid": 116361821294893,
+   "ccu": 1276,
+   "up": 13317,
+   "down": 3675
+  },
+  {
+   "name": "[Macaw!] Broodwing",
+   "uid": 10772284148,
+   "pid": 116189555550783,
+   "ccu": 341,
+   "up": 17182,
+   "down": 2373
+  },
+  {
+   "name": "A Lion's Pride Beta - Lion RP 🦁",
+   "uid": 3661343497,
+   "pid": 9922455303,
+   "ccu": 1175,
+   "up": 75733,
+   "down": 6550
+  },
+  {
+   "name": "PRIMAL: Evolved (BETA 1.01)",
+   "uid": 10775092853,
+   "pid": 125688046049749,
+   "ccu": 3965,
+   "up": 10299,
+   "down": 829
+  },
+  {
+   "name": "[🦖] Dinosaur Survival",
+   "uid": 10778248004,
+   "pid": 101507323896435,
+   "ccu": 195,
+   "up": 462,
+   "down": 319
+  },
+  {
+   "name": "Lethal Ape (BTM)",
+   "uid": 10422547363,
+   "pid": 123267859217356,
+   "ccu": 4962,
+   "up": 16607,
+   "down": 2097
+  },
+  {
+   "name": "🐠🦈 THE REEF🐬🪸 - Ocean survival",
+   "uid": 5193782045,
+   "pid": 15073773912,
+   "ccu": 84,
+   "up": 28903,
+   "down": 3130
+  },
+  {
+   "name": "Snipe For Animals",
+   "uid": 10776692342,
+   "pid": 134649509355224,
+   "ccu": 163440,
+   "up": 192521,
+   "down": 8663
+  },
+  {
+   "name": "PANGAEA 🦖 Dinosaur Survival",
+   "uid": 10606056122,
+   "pid": 125528002636039,
+   "ccu": 20,
+   "up": 162,
+   "down": 158
+  },
+  {
+   "name": "Dinosaur World Mobile",
+   "uid": 866362715,
+   "pid": 2454499969,
+   "ccu": 125,
+   "up": 107581,
+   "down": 19446
+  },
+  {
+   "name": "[TERROR BIRD 🦤] Tundra: Ice Age Survival [ALPHA]",
+   "uid": 10769574937,
+   "pid": 83887832215068,
+   "ccu": 60,
+   "up": 3469,
+   "down": 1388
+  },
+  {
+   "name": "HOLOCENE Mobile",
+   "uid": 1323070526,
+   "pid": 3879821064,
+   "ccu": 10,
+   "up": 17650,
+   "down": 4210
+  },
+  {
+   "name": "Mosaic Survival",
+   "uid": 4662576163,
+   "pid": 13393146449,
+   "ccu": 24,
+   "up": 1863,
+   "down": 752
+  },
+  {
+   "name": "[🧱 PLASTER] Fatal Baboons",
+   "uid": 10733617110,
+   "pid": 93660722909304,
+   "ccu": 12492,
+   "up": 54344,
+   "down": 8805
+  },
+  {
+   "name": "[Winter] Forgotten Worlds",
+   "uid": 1072353049,
+   "pid": 2968914904,
+   "ccu": 1394,
+   "up": 426866,
+   "down": 37611
+  },
+  {
+   "name": "untitled monkey game",
+   "uid": 10777305926,
+   "pid": 78203199643918,
+   "ccu": 39273,
+   "up": 72039,
+   "down": 12832
+  },
+  {
+   "name": "Be a Snake [NEW]",
+   "uid": 10775572636,
+   "pid": 124587200150627,
+   "ccu": 1383,
+   "up": 6899,
+   "down": 2593
+  },
+  {
+   "name": "[ROOMS] Raise an Ant Colony 🐜",
+   "uid": 10771886114,
+   "pid": 74280534082174,
+   "ccu": 4794,
+   "up": 13417,
+   "down": 2421
+  },
+  {
+   "name": "[DILO] Dinosaur Life",
+   "uid": 8198412649,
+   "pid": 75541741887441,
+   "ccu": 1361,
+   "up": 76329,
+   "down": 9383
+  },
+  {
+   "name": "[Sleipnir] Horse World",
+   "uid": 485929611,
+   "pid": 1185902301,
+   "ccu": 534,
+   "up": 354476,
+   "down": 44058
+  },
+  {
+   "name": "Amazon Ascension",
+   "uid": 2656602014,
+   "pid": 6941098256,
+   "ccu": 20,
+   "up": 17980,
+   "down": 4028
+  },
+  {
+   "name": "Cenozoic Survival",
+   "uid": 1249441121,
+   "pid": 3534217234,
+   "ccu": 12,
+   "up": 32392,
+   "down": 4841
+  },
+  {
+   "name": "[🐧PENGUIN] 7 Days as a Pet",
+   "uid": 10770431439,
+   "pid": 120130810954904,
+   "ccu": 283,
+   "up": 14980,
+   "down": 1956
+  },
+  {
+   "name": "7 Days Cat-Sitting",
+   "uid": 10766506199,
+   "pid": 116802325837172,
+   "ccu": 2443,
+   "up": 44806,
+   "down": 15123
+  },
+  {
+   "name": "Animal Evolution Survival",
+   "uid": 10773713100,
+   "pid": 116293120603161,
+   "ccu": 3,
+   "up": 68,
+   "down": 49
+  },
+  {
+   "name": "🦘 Wild Bushland | Legacy 🐊",
+   "uid": 6641144954,
+   "pid": 85886286967066,
+   "ccu": 7,
+   "up": 2689,
+   "down": 891
+  },
+  {
+   "name": "Scary Baboon Expanded",
+   "uid": 10776546739,
+   "pid": 135605121071148,
+   "ccu": 2763,
+   "up": 4205,
+   "down": 754
+  },
+  {
+   "name": "Animal Expedition [OCEAN]",
+   "uid": 10772468793,
+   "pid": 77309874752570,
+   "ccu": 907,
+   "up": 14246,
+   "down": 544
+  },
+  {
+   "name": "Primeval Earth | Dinosaur Survival",
+   "uid": 3873871110,
+   "pid": 10696301650,
+   "ccu": 777,
+   "up": 42072,
+   "down": 8445
+  }
+ ]
+}

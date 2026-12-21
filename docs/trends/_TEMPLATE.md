@@ -13,6 +13,7 @@ Copy the report skeleton at the bottom to `YYYY-MM-DD_<focus>.md`. Follow the pr
    - Launch directly: `Start-Process "roblox://experiences/start?placeId=<id>"`
    - Mouse-locked camera games: `python -I docs/trends/tools/rel_mouse.py DX DY [STEPS] [click]`
    - Leave: Esc → L → Enter.
+   - Hands-on play drives the Roblox client with the mouse and keyboard, which counts as desktop control: do it only when the user has asked for it in that session. Otherwise use silent video, store pages and the public API, and label the evidence `INSPECTED` or `CHART-ONLY`.
    - **Never click Buy. Never use exploits or automation that interacts with Roblox beyond normal input.**
 6. **Write the report** (skeleton below).
 7. **Update the knowledge graph**:

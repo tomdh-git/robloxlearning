@@ -20,13 +20,16 @@ The **human psychology** behind why these games are fun, sticky and spent on.
 - [[Loss Aversion]]: Losing something hurts about twice as much as gaining the same thing feels good — so "don't lose it" beats "go get it".
 - [[Meaning Layer]]: Wrapping a simple loop in story or emotion gives it a reason to exist — and protects it from clones.
 - [[Order From Chaos]]: Turning a mess into order is deeply satisfying — it signals control, safety and competence.
+- [[Power Fantasy and Role Reversal]]: Power feels best when you were weak first; the hunter you fled becoming your prey is the peak moment.
 - [[Rarity as Status]]: Rare things are social currency — "1 in 667" is a brag, not just a stat.
 - [[Reward Prediction Error]]: The brain releases the most dopamine not for rewards, but for rewards that beat expectations — so the build-up before a reveal is as important as the prize.
 - [[Scarcity and Urgency]]: Limited or expiring things feel more valuable and push decisions now.
 - [[Self-Determination Theory]]: Lasting motivation needs three things: competence (I'm getting better), autonomy (I chose this), relatedness (I'm with others).
 - [[Shared Fear]]: Fear is fun when it's survivable and shared — co-op horror turns anxiety into bonding and laughter.
+- [[Size as Status]]: People read size as rank without thinking, so in a shared server the biggest body is the highest status.
 - [[Social Comparison]]: We judge our progress by looking at others — visible neighbours with bigger numbers motivate (and sell).
 - [[Sunk Cost and Endowment]]: Things feel more valuable once they're ours, and past investment makes us reluctant to walk away.
+- [[Transformation and Identity]]: Watching your own body change into something new is a pleasure in itself; each form is a new "me".
 - [[Variable Ratio Reinforcement]]: Rewards that arrive unpredictably keep people acting far longer than rewards that arrive on a fixed schedule.
 - [[Zeigarnik Effect]]: Unfinished tasks stick in memory and nag at us — a half-cleaned room pulls you back more than a finished one.
 

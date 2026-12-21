@@ -1,7 +1,7 @@
 ---
 type: craft
 tags: [craft, art, pipeline, import, glb]
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 # Importing GLB Models into Roblox
 
@@ -17,7 +17,7 @@ Related: [[Art Direction for Viral Roblox Sims]], [[Under the Hood of Short-Sess
 4. **Build a clean Model** from **clones** of the MeshParts (see the field notes), repair it, and store it in `ReplicatedStorage.Assets`. Then delete the staging copy.
 
 ## Import pipeline field notes (2026-12-14)
-From importing five hero props and the 15 critters for Snowball For Yetis.
+From importing five hero props and 15 characters.
 
 **Colours are dropped.**
 - Every MeshPart arrived default grey (#A3A2A5), even though the GLBs had plain `baseColorFactor` materials and no textures.
@@ -26,13 +26,13 @@ From importing five hero props and the 15 critters for Snowball For Yetis.
 
 **Scale is 1 m = 1 stud,** about 3.57× too small.
 - Measure the world-space extents of the parts, then call `ScaleTo(target / measured)`.
-- Gotcha: `Model:ScaleTo(k)` sets an **absolute** scale. On a clone of an already-scaled asset, use `ScaleTo(model:GetScale() * k)`. Passing a bare 0.8–1.3 factor shrank the presents to 1/4 size.
+- Gotcha: `Model:ScaleTo(k)` sets an **absolute** scale. On a clone of an already-scaled asset, use `ScaleTo(model:GetScale() * k)`. Passing a bare 0.8–1.3 factor shrank small props to 1/4 size.
 
 **Yaw is arbitrary, but it is shared.**
 - All parts came in with the same rotation (yaw ≈ −135° here).
 - The source's front (glTF +Z) ended up along each **part's LookVector**.
 - To fix it, rotate every part about the model centre by the inverse of that shared rotation. After that, the front faces world −Z (Roblox's LookVector), with no mirroring.
-- Verify with two asymmetric features. In our case: the yeti's raised arm appears on the same screen side as in Blender's front view, and the text "SNOWBALLS" reads correctly.
+- Verify with two asymmetric features. In our case: a character's raised arm appeared on the same screen side as in Blender's front view, and a sign's modelled text read correctly.
 
 **Packages are fragile to edit.**
 - Moving MeshParts *out of* the inserted package left the new models empty a little later, and the parts were gone.
@@ -44,12 +44,12 @@ From importing five hero props and the 15 critters for Snowball For Yetis.
 - Lights and BillboardGuis can hang off Attachments on Root. This avoids extra Parts.
 
 **Terrain ground is not Y=0.**
-- The snow terrain surface was at Y≈2, so presents placed at the placeholders' Y=0 were buried.
+- The terrain surface was at Y≈2, so props placed at the placeholders' Y=0 were buried.
 - Always raycast against `workspace.Terrain` for each placed prop.
 
-**Orient critters by a feature, not by assumption.**
+**Orient characters by a feature, not by assumption.**
 - After resetting the shared importer rotation, check where the `*_Eye` parts sit relative to the centre, and snap the yaw to 90°.
-- For all 15 critters the eyes already landed on −Z, so no extra 180° turn was needed. The exporter's note ("glTF +Z front, rotate 180°") described the raw GLB, but the importer's yaw handling had already absorbed it.
+- For all 15 characters the eyes already landed on −Z, so no extra 180° turn was needed. The exporter's note ("glTF +Z front, rotate 180°") described the raw GLB, but the importer's yaw handling had already absorbed it.
 - Always verify with a lineup `screen_capture` taken from the −Z side.
 
 **Batch it.**
@@ -60,10 +60,22 @@ From importing five hero props and the 15 critters for Snowball For Yetis.
 
 **Collision.**
 - Hero deco: CanCollide is false everywhere except the walkable or blocking pieces (the stall floor, walls and counter, and the tree trunk and planter).
-- Critters: unanchored and welded to Root, Massless, CanCollide and CanTouch false, plus an invisible `HitBox` for raycasts.
+- Characters: unanchored and welded to Root, Massless, CanCollide and CanTouch false, plus an invisible `HitBox` for raycasts.
+
+## Painted-texture GLBs (2026-12-14 to 16)
+From painted rebuilds of props, characters and world kits (about 150 uploads, all approved).
+- **The importer keeps the embedded texture as `MeshPart.TextureID`** (no `SurfaceAppearance`). Part `Color` is then ignored wherever the texture is opaque, so any script that tints by `part.Color` stops showing (hit flashes, finish trims). Use a `Highlight` flash, or swap `TextureID` or `Material`.
+- **Axes:** world kits imported with every GLB turned 180 degrees about Y (GLB +X/-Z became Roblox -X/+Z). Check once with one asymmetric piece and write the result in the kit spec.
+- The importer gives each MeshPart its own copy of the albedo. Upload the atlas once as an **Image** and set that id on every piece that shares it.
+- **Extra textures go up as Image assets** (`assetType: Image`): finish albedos, metalness and roughness maps, effect pictures, skies, icons. Add-on GLBs lost their albedo on import; set the uploaded Image id as `TextureID` by hand.
+- **PBR maps through `SurfaceAppearance`** (colour, metalness, roughness) drew in Studio, but Studio logged many `Failed to upload TexturePack ... Referenced Asset ... NOT found` lines and "PBR textures may not be visible in game". Treat PBR finishes as unproven until seen in a published server, and keep a colour-only fallback that still reads.
+- **Textures arrive 5 to 10 s after a fresh build in Edit** (white until then, only the first time). Wait before capturing.
+- Keep the old model in a backup folder until the new one is seen working, and **make the backup in its own call and check it** before the next call: a rerun half-finished script once destroyed a model before its backup existed.
+- Scale a replacement to match the old one's **visible** size or a shared reference (one model was scaled so its back height, measured with rays, matched the main character's), never its extents: invisible hit boxes are included in extents (one layout used extents and ran 2.5x too wide).
+- After renaming anything a player can see, search case-insensitively across all scripts, GUI text, attributes and `StringValue`s. Keep ids and save keys unchanged.
 
 ## Environment kit field notes (2026-12-14)
-From the Snowball For Yetis env kit: GlobeShelf, PineA/B/C, RockA/B, IceCrystal and ZoneGate. Source: `exports/src/env/build_env.py`, which reuses `critterkit` helpers. All 8 uploads were approved in under a minute.
+From a first environment kit (eight pieces: a shelf, trees, rocks, a crystal and a gate), built with the creature kit's helpers. All 8 uploads were approved in under a minute. The full environment method is now `docs/system/WORLD_KIT.md`.
 
 **The importer behaved the same as for the props.**
 - Colours were grey again, and yaw was −135° on every part. The un-rotate fix put the front on −Z again: the shelf's emblem part landed at −Z.
@@ -87,10 +99,10 @@ From the Snowball For Yetis env kit: GlobeShelf, PineA/B/C, RockA/B, IceCrystal 
 - Size it to the board, and push its Attachment about 4 studs in front of the sign face. Don't use AlwaysOnTop, because it shows through mountains.
 
 **Scatter hygiene.**
-- Pines kept their old positions, but any pine inside a new gate's footprint was removed (11 of 193).
-- Rocks and ice use a placed-list distance check against pines and plots, and are raycast onto `workspace.Terrain`.
-- Pine trunks are CanCollide. Canopies, ice and deco trim are not.
+- Trees kept their old positions, but any tree inside a new structure's footprint was removed (11 of 193).
+- Rocks and crystals use a placed-list distance check against trees and plots, and are raycast onto `workspace.Terrain`.
+- Tree trunks are CanCollide. Canopies, crystals and deco trim are not.
 
 **Instanced deco budget.**
-- Pines are about 0.75–1.2k triangles each, flat shaded, with one MeshPart per material (5). 182 pines come to roughly 180k triangles.
+- Trees are about 0.75–1.2k triangles each, flat shaded, with one MeshPart per material (5). 182 trees come to roughly 180k triangles.
 - Faceted rocks made from an icosphere at subdivision 1 (84–140 triangles) read chunkier than subdivision 2, which looked blobby.

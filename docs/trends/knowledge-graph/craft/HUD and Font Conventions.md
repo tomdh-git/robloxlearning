@@ -2,13 +2,13 @@
 type: craft
 evergreen: true
 tags: [craft, ui, hud, fonts, evergreen]
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 # HUD and Font Conventions
 
 > **In one line:** Front-page sims share one visual grammar: a currency pill and an objective along the top, a left-side stack of square icon buttons with red badges, nothing in the phone's thumb corners, and white or tier-coloured rounded text with a thick dark stroke and a drop shadow.
 
-Evidence tags: **[DOC]** Roblox docs · **[LOCAL]** checked in the installed Roblox client · **[OBS]** seen in screenshots or fan-wiki styling · **[KG]** our own play notes · **[CONV]** convention, unverified. A full worked example with exact numbers: `games/snowball-for-yetis/UI_VFX_SPEC.md`.
+Evidence tags: **[DOC]** Roblox docs · **[LOCAL]** checked in the installed Roblox client · **[OBS]** seen in screenshots or fan-wiki styling · **[KG]** our own play notes · **[CONV]** convention, unverified.
 
 ## HUD layout pattern
 - **Top:** currency pill(s) next to the Roblox buttons, a "next area"/progress bar or the **giant objective line** in the centre. (PS99 redesigned HUD [OBS]; Throw an Egg Into Space, Snipe For Animals [KG])
@@ -25,6 +25,27 @@ Evidence tags: **[DOC]** Roblox docs · **[LOCAL]** checked in the installed Rob
 - Put your main action **next to the jump button**, at 80 % of its size, 20 px to its left. [DOC](https://create.roblox.com/docs/ui/cross-platform-design)
 - Minimum ~48 px touch targets, minimum 14 px text on phone [CONV]. Scale the HUD with one `UIScale` from viewport height, boosted on small screens.
 
+## ScreenGui layers
+One `ScreenGui` per layer, all `ResetOnSpawn = false`, `ZIndexBehavior = Sibling`:
+| Layer | `ScreenInsets` | `DisplayOrder` | Holds |
+|---|---|---|---|
+| HUD | `CoreUISafeInsets` | 10 | Buttons, counters, timers |
+| Popups | `CoreUISafeInsets` | 20 | Shop, index, upgrade panels |
+| Reveal | `DeviceSafeInsets` | 30 | Reveal card, stamps |
+| FX | `None` | 40 | Flash, letterbox, vignette, rays; nothing you can press |
+- Design in offset pixels at a 1920 x 1080 reference and scale the whole HUD with one `UIScale`: `s = viewportY / 1080`, times 1.45 when the shorter side is 500 px or less (the same small-screen rule as the jump button), clamped 0.45 to 1.4. That gives about 56 px buttons on a 844 x 390 phone.
+- Strokes on panels: `StrokeSizingMode = ScaledSize` (thickness as a fraction of the shortest side, 0.04 on a 104 px button is about 4 px). On text keep `FixedSize` and multiply by the HUD scale in code. Keep under about 300 strokes on screen for low-end devices.
+- Nothing interactive in the thumbstick zone (bottom-left 40% x lower two thirds) on phones, except a left button stack at vertical centre on the far left edge.
+
+## Newer engine UI features worth using (checked 2026-12)
+| Feature | Use |
+|---|---|
+| `UIShadow` (`Mode` Shape or Text, blur, spread, offset; full release 2026-11-05) | Text drop shadows and panel shadows without duplicate labels or 9-slice images. Offset 0, tier colour, blur about 12 px = a glow behind rare text |
+| `UIGradient.Type` Linear, Radial, Conical, Elliptical with `TileMode` Repeat or Mirror (full release 2026-10-29) | Conical + Repeat = sunburst rays with no image; Radial = card glow and vignette. Watch for banding on dark gradients |
+| Several border `UIStroke`s per object | A die-cut sticker outline: inner light stroke 3 px (`ZIndex` 2) plus outer dark stroke 5 px (`ZIndex` 1, `BorderOffset` 3 px). Only one text stroke |
+| UI Styling (`StyleSheet`, tokens; full release 2026-01-20) | Rarity colours, fonts, stroke sizes and corner radii as tokens, so a re-skin is one sheet swap |
+| Rounded clipping | Not shipped as stencils: clip shine sweeps with `CanvasGroup` + `UICorner` (text inside can blur) |
+
 ## Fonts
 Built-in families present in the client [LOCAL]: FredokaOne, LuckiestGuy, Bangers, DenkOne (one weight each); **BuilderSans** (up to Extra Bold 800); **Montserrat** and **Nunito** (up to Black 900). [DOC: Enum.Font](https://create.roblox.com/docs/reference/engine/enums/Font)
 
@@ -35,10 +56,10 @@ Built-in families present in the client [LOCAL]: FredokaOne, LuckiestGuy, Banger
 | Body, lists, odds | **BuilderSans Extra Bold** | Roblox's platform font; good digits at small sizes. Grow a Garden rows use a plain bold sans with a stroke [OBS]. |
 | Avoid | **Gotham / GothamBlack, Arial** | Deprecated; remapped to Montserrat / Arimo. [forum](https://devforum.roblox.com/t/introducing-builder-font-deprecating-gotham-and-arial/2868222) |
 
-**Update 2026-12-15 [OBS]**, matched against Roblox's own font files (`games/snowball-for-yetis/media/refs/fonts/font_match_sheet.jpg`):
+**Update 2026-12-15 [OBS]**, matched against Roblox's own font files:
 - **Fredoka One:** Snipe For Animals, Chop a Tree and Grow an Egg, Cast For Sea Monsters (HUD).
 - **Montserrat Black:** Throw An Egg Into Space, Be a Sniper, Cast For Sea Monsters (reveal cards).
-- Fredoka One is not an AI tell by itself. Using it for every size, in all caps, is. **Our choice:** Montserrat Heavy for display, Builder Sans for lists.
+- Fredoka One is not an AI tell by itself. Using it for every size, in all caps, is. The font is a per-game style decision; pick a display font that fits the references and avoid the most-used defaults.
 
 PS99 / Adopt Me exact fonts are **not documented publicly**, so treat any claim about them as unverified.
 
@@ -49,6 +70,18 @@ PS99 / Adopt Me exact fonts are **not documented publicly**, so treat any claim 
 - **Vertical `UIGradient`** on headings, currency and rarity words only; base `TextColor3` white so the gradient colours come through. [forum](https://devforum.roblox.com/t/creating-rainbow-text-with-gradient/710923)
 - Money colours: prices in **lime**, rates "$X/s" in **yellow**, with a black outline [OBS Steal a Brainrot wiki CSS].
 - Number format: 2 decimals on the main counter ("$638.53B"), 1 decimal or 3 significant figures on pops and billboards ("$1.7K", "$425M/s") [OBS]. Odds are never abbreviated ("1 in 2,500,000") → [[Rarity as Status]], [[Odds Display]].
+```lua
+local SUFFIX = {"", "K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No", "Dc"}
+local function abbreviate(n: number, decimals: number): string
+	if n < 1000 then return tostring(math.floor(n)) end
+	local i = math.min(math.floor(math.log10(n) / 3), #SUFFIX - 1)
+	local v = n / 10 ^ (i * 3)
+	local s = string.format("%." .. decimals .. "f", v):gsub("%.?0+$", "")
+	return s .. SUFFIX[i + 1]
+end
+-- main counter: abbreviate(cash, 2)   pops and prices: abbreviate(gain, 1)
+```
+Brand the currency with its own icon; a bare "$" with no coin reads as unfinished.
 
 ## Panels and buttons
 `Frame` + `UICorner` (≈ 18 px, or 0.15 scale for small squares) + a Border `UIStroke` (4 px, darker shade) + a vertical gradient + a white top highlight at 82 % transparency + an offset "lip" frame underneath for a pressable 3D key. 9-slice (`ScaleType.Slice`) only when you have drawn panel art. Grey out what you can't afford. [DOC](https://create.roblox.com/docs/en-us/production/game-design/ui-ux-design) Button motion: [[UI Juice and Timing]].
@@ -63,7 +96,7 @@ PS99 / Adopt Me exact fonts are **not documented publicly**, so treat any claim 
 `rbxasset://textures/particles/` contains: `sparkles_main.dds`, `smoke_main.dds`, `fire_main.dds`, `fire_sparks_main.dds`, `explosion01_shockwave_main.dds`, `explosion01_smoke_main.dds`, `explosion01_core_main.dds`, `forcefield_glow_main.dds`, `forcefield_vortex_main.dds`, `SquareParticle.png` (+ `_color`/`_alpha` variants). Stable paths, though the images may change. [forum](https://devforum.roblox.com/t/the-smoke-texture-i-was-using-is-gone/45917)
 
 ## Front-page HUD teardown (2026-12-14)
-Looked at real in-game screenshots, not UI kits. Sources: guide screenshots on allthings.how for Throw an Egg Into Space ([starter guide](https://allthings.how/throw-an-egg-into-space-starter-guide-roblox/)), Snipe For Animals ([luck and range guide](https://allthings.how/snipe-for-animals-guide-how-luck-rolls-and-range-training-work/)) and Grow a Garden ([beginner guide](https://allthings.how/how-to-play-grow-a-garden-beginners/)), our own Throw an Egg capture, and the older PS99 and Steal a Brainrot images. Copies: `games/snowball-for-yetis/media/research/ui/2026-12-14_*`. [OBS] unless marked.
+Looked at real in-game screenshots, not UI kits. Sources: guide screenshots on allthings.how for Throw an Egg Into Space ([starter guide](https://allthings.how/throw-an-egg-into-space-starter-guide-roblox/)), Snipe For Animals ([luck and range guide](https://allthings.how/snipe-for-animals-guide-how-luck-rolls-and-range-training-work/)) and Grow a Garden ([beginner guide](https://allthings.how/how-to-play-grow-a-garden-beginners/)), our own Throw an Egg capture, and the older PS99 and Steal a Brainrot images. Copies were kept in game one's folder (not in git). [OBS] unless marked.
 
 | Game | Elements on screen (normal play) | Icon style | Panels | Font | Where things sit | "What next" |
 |---|---|---|---|---|---|---|
@@ -85,7 +118,7 @@ Looked at real in-game screenshots, not UI kits. Sources: guide screenshots on a
 7. **Next step = one verb** (TOSS!, SHOOT AN ANIMAL!, Talk to Sam!) plus a world pointer. Badges ("!", counts) on the button that needs a tap.
 8. Timed events are a **small chip** (Snipe weather timer, TEIS event chip), not a banner.
 
-Applied in `games/snowball-for-yetis` UI v2 (2026-12-14).
+Icon outline helper: `tools/images/sticker_outline.py`.
 
 ## Related
 [[Craft Index]] · [[UI Juice and Timing]] · [[VFX Recipes]] · [[Art Direction for Viral Roblox Sims]] · [[Audio Sourcing and Mixing]] · [[Juice and Sensory Feedback]] · [[Diegetic UI]] · [[Flow and Low Cognitive Load]] · [[Next Trend in UI and Visuals]]

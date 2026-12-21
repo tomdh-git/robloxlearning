@@ -11,6 +11,7 @@ Game **formats** (evergreen archetypes / categories). Start here when generating
 - [[Clean Everything]]: Clear a huge, absurd mess bit by bit with ever-bigger tools. Chores turned into a satisfying incremental.
 - [[Co-op Story Horror]]: Short chapters with friends: do tasks in a creepy place, survive the threat, uncover the story.
 - [[Erase Everything]]: Destroy, burn, paint or erase every unit of a huge target, a cousin of cleaning that adds weapons and spectacle.
+- [[Grow and Evolve]]: Start as the smallest creature in a shared world, eat smaller, avoid bigger, and molt into bigger bodies until you're the one everyone runs from.
 - [[Incremental Idle]]: Numbers-go-up games with layered currencies, upgrades and prestige. Deep, and played in many short check-ins.
 - [[Job and Role Sim]]: Do a recognisable job (police patrol, gun store owner, criminal) with light progression and roleplay.
 - [[Journey and Survival Run]]: Travel a long road or survive N days with friends, upgrading your vehicle or base on the way.

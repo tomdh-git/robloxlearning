@@ -1,5 +1,7 @@
 # Fourth user review (2026-12-15, v54): clarity, hype, skill
 
+> **Partly replaced (2026-12-16):** no timing meters (sixth review), shown odds must be the real odds, and word budgets apply (seventh review).
+
 **What the user said:** "this is actually starting to look really good." First-time players must know how to play. Exaggerate more, effects included. Some games show huge odds (1 in 1 trillion for a 1 in 100 drop). Tweak the gameplay so it is clearer, more intentional and slightly more skill based, "even though its just holding". Most of the gains come from the strict reviewer, and several more review and fix passes are needed. Document everything.
 
 Everything below is a **starting spec, not yet built or tested**. Reviewer evidence may add to it or remove from it.

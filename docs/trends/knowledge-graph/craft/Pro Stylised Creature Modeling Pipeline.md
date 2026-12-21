@@ -40,16 +40,13 @@ Use these as the "must keep" cues. Exaggerate the starred ones; keep the rest su
 
 | Animal | Must-keep landmarks | Exaggerate | Common drift |
 |---|---|---|---|
-| Fox | Pointed triangular ears, long narrow muzzle that still tapers, brush tail, slim chest + light legs. | *Tail volume/length*, ear size, cheek fluff. | Turns into a generic dog if muzzle is too short or tail is small. |
+| Dog | Muzzle length by breed, ears (upright or floppy), deep chest, visible paws, expressive tail. | *Muzzle and ears*, tail. | Too short a muzzle with pointed ears drifts to cat. |
+| Bird | Beak shape, eye placement on the side or front, wing folded against the body, legs and feet, tail fan. | *Beak*, eye size, crest or tail. | Without a clear beak and folded wing it reads as a blob. |
+| Insect | Three body sections, six legs from the middle section, antennae, segment lines, mouthparts. | *Antennae*, shell or wing case, leg spread. | Wrong leg count or no segments reads as a toy blob. |
 | Rabbit | Long ears (often longer than head), round rump, short muzzle, big hind feet, tiny tail puff. | *Ears*, hind feet, rump roundness. | Without long ears + big hind feet it reads as a cat/hamster. |
-| Penguin | Upright torpedo body, flipper wings (no fingers), short neck, beak, belly panel, webbed feet far back. | *Belly/head ratio*, flipper size, waddle stance. | Adding elbows/fingers or a long neck breaks the species. |
-| Owl | Big forward-facing eye discs, flat facial disc, hooked beak mostly hidden, ear tufts (optional by species), compact tail, talons. | *Eye discs*, head size, brow/tuft shapes for expression. | Looks like a generic bird if the facial disc/eye mask is weak. |
 | Bear | Heavy rounded mass, small round ears, big paws, short tail, shoulder hump (subtle), broad muzzle. | *Paw size*, head roundness, shoulder mass. | Too slim/long-legged reads canine; missing paw mass loses weight. |
-| Seal | Sausage/torpedo body, no visible neck, front flippers, rear flippers pointed back, whisker muzzle, big round eyes. | *Body volume*, flipper size, whisker/dot muzzle. | Adding legs or a distinct waist makes it a dog/otter. |
 | Deer | Long legs, narrow snout, big ears, split hoof silhouette, slim neck, antlers (male/seasonal). | *Leg length (graceful) or head/eyes (cute)*, ears, antler silhouette. | Without hoof/leg read it becomes a horse; antlers need clear branch silhouette. |
-| Cat | Triangular ears, short muzzle, whisker pads, slit/round pupils, long tail, supple spine, digitigrade paws. | *Head/eyes*, ear width, tail expressiveness. | Same as fox/rabbit risk: ear shape, muzzle length, and tail decide species. |
-| Walrus | Massive blobby body, long tusks, thick whisker pad (mystacial pad), tiny eyes, flipper limbs, neck folds. | *Tusks*, whisker pad, body mass. | Without tusks + whisker pad it reads as a generic seal. |
-| Narwhal | Whale body, small rounded head, no dorsal fin, flippers, tail flukes, single spiral tusk. | *Tusk*, forehead roundness, body smoothness. | A horn stuck on a fish reads wrong; keep the cetacean fluke/flipper layout. |
+| Cat | Triangular ears, short muzzle, whisker pads, slit/round pupils, long tail, supple spine, digitigrade paws. | *Head/eyes*, ear width, tail expressiveness. | Same as dog/rabbit risk: ear shape, muzzle length, and tail decide species. |
 | Dragon | Reptile head/jaw, wings with fingered membrane, tail, horns/spines, scaled/armoured accents, clawed limbs. | *Head/jaw*, wing silhouette, tail length. | Wings that read as blobs or a body without a clear neck/tail reads as a lizard plush. |
 
 **Landmark checklist:** silhouette, head shape, ear/eye placement, nose/mouth type, limb/foot type, tail, and one signature appendage (tusk/horn/antler/flipper/wing).
@@ -59,7 +56,7 @@ Use these as the "must keep" cues. Exaggerate the starred ones; keep the rest su
 | Artifact | How it looks | Why it happens | Pro fix |
 |---|---|---|---|
 | Lumpy remesh | Wobbly, melted surface; lost planes; "potato" limbs. | Voxel/remesh over uneven booleans or intersecting spheres; no smoothing/secondary-form pass. | Remesh as an intermediate, then smooth and reshape; keep a clean control cage; do a secondary-form pass (cheeks, brow, pads). |
-| Primitive joins / seams | Visible sphere intersections, "snowman" joins, clipping colour patches. | Parts just overlap; no union into one skin. | Union/voxel-remesh the skin, or boolean + cleanup, or model continuous forms. Keep hard accessories separate. |
+| Primitive joins / seams | Visible sphere intersections, stacked-ball joins, clipping colour patches. | Parts just overlap; no union into one skin. | Union/voxel-remesh the skin, or boolean + cleanup, or model continuous forms. Keep hard accessories separate. |
 | Blobby limbs | Arms/legs taper randomly, have no elbow/knee/wrist direction, or melt into body. | Uniform-radius tubes; no anatomical landmarks. | Use a curve with radius/tilt control; place joint landmarks; keep limb cross-sections intentional. |
 | Dead eyes | Black dots, mirrored highlights, eyes floating above surface or buried. | Eye is a flat disc or a pure-black sphere; no cornea depth; no light logic. | Build eye as socket + sclera/iris + glossy cornea + 1 big + 1 small highlight on the same side. Paint/scale eye UVs up. |
 | Flat texture | Even albedo, no value structure, plastic look. | Base colour only; no AO, no gradient, no hue-shifted shadow. | Bake AO/curvature/position; paint big gradients first (light top, darker bottom/back), then markings, then small detail. Darken with hue shifts, not black. |
@@ -85,7 +82,7 @@ The goal is not "procedural everything". Script the repeatable structure; use da
 | Remesh/decimate cleanup | Yes | `voxel_remesh` for unified skin; `Decimate` (collapse/planar) for budget; `Triangulate` for export. | Deterministic budgets. Never decimate eyes/important face islands blindly. |
 | UVs | Yes | `bpy.ops.uv.smart_project` or seam marking + unwrap; scale selected UV islands (eyes) via bmesh/UV loops. | Scriptable and reliable for stylised assets; pack islands and give face/eyes more texel density. |
 | Texture baking | Yes | Cycles bake (`bpy.ops.object.bake`) for AO/normal/position/emit/combined; set image nodes, samples, margins, cage/extrusion as needed. | Reproducible. Requires render engine setup (Cycles) and careful active/selected object handling. |
-| Texture painting (procedural) | Yes | Paint by sampling baked position/normal/AO/ID maps in numpy and writing an image; or use vertex colours/material attributes. | Very strong for stylised assets: gradients, masks, spots, blush, belly patches are math-friendly. This is the proven path in the local critter pipeline. |
+| Texture painting (procedural) | Yes | Paint by sampling baked position/normal/AO/ID maps in numpy and writing an image; or use vertex colours/material attributes. | Very strong for stylised assets: gradients, masks, spots, blush, belly patches are math-friendly. This is the proven path in the local creature kit (`tools/blender/creature_kit/`). |
 | Rigging / export | Yes | Armature + automatic weights or manual weights; set origins, apply transforms, export glTF/GLB with selected settings. | Script export checks (triangle count, material names, axis, scale) as a final gate. |
 
 ### `bpy` building blocks worth knowing
@@ -218,4 +215,4 @@ Hand-author or manually tune only the hero feature silhouette and the face canva
 - Roblox Creator Docs: Creating Avatar Items / Characters. https://create.roblox.com/docs/art/characters/creating
 - 80 Level: stylized character and creature art breakdowns (search: "stylized creature workflow"). https://80.lv/
 - ArtStation: stylised creature breakdowns (search: "stylized creature breakdown"). https://www.artstation.com/
-- Local practice evidence: `games/snowball-for-yetis/exports/src/critters.py`, `games/snowball-for-yetis/exports/src/v2/critters2.py`, and `games/snowball-for-yetis/exports/src/heroes_v2/heroes.py` (headless Blender Python pipelines used in this workspace).
+- Local practice: `tools/blender/creature_kit/` and `docs/system/MODELING.md`.

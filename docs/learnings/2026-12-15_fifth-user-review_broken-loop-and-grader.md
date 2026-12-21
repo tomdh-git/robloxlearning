@@ -1,5 +1,7 @@
 # Fifth user review (2026-12-15): the loop is wrong and the grader is too soft
 
+> **Partly replaced (2026-12-16):** the independent reviewer now gets no anchor or past score. See `docs/process/REVIEWER_BRIEF.md`.
+
 **User:** the last iteration is "more like a 30 or 25" for models and gameplay, not the mid-40s we reported. "There's something wrong with the entire gameplay loop that you need to figure out", and the grader must be more realistic.
 
 ## 1. What is wrong with the loop

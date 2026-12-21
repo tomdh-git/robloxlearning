@@ -17,7 +17,7 @@ The two uploaders worth searching first are Roblox-licensed libraries:
 | **APMOfficial** | Licensed production music | The description gives genre, source library, album and duration |
 
 ### Search tips
-- **Search by material + action**, not by feeling: "snow impact", "glass tinks", "wood thud", "coin pickup", "magic shimmer", "whoosh short".
+- **Search by material + action**, not by feeling: "gravel impact", "glass tinks", "wood thud", "coin pickup", "magic shimmer", "whoosh short".
 - **Filter by duration.** UI and hit sounds should be under 1 s. Music beds over 60 s so the loop point is not obvious.
 - **Prefer listings with a real description** (uploader, category, duration). Random uploads with no description are risky: some are blocked or moderated, some are silent. On 2026-12-14 we inserted one that reported **0.0 s length**.
 - **Always preload and check `TimeLength`.** A sound with `TimeLength == 0` after loading is broken; replace it.
@@ -78,26 +78,34 @@ end
 - The same unvaried pickup sound 500 times a session.
 
 ## Choosing sounds that feel premium (field notes 2026-12-14)
-These notes come from an audio pass on Snowball For Yetis. About 100 Creator Store candidates were preloaded, and 90 of them were measured with an `AudioAnalyzer`. The picks are in `games/snowball-for-yetis/AUDIO_PICKS.md`.
+These notes come from one audio pass (2026-12-14). About 100 Creator Store candidates were preloaded, and 90 of them were measured with an `AudioAnalyzer`. Examples name the kind of recording, not the theme.
 
 **Search terms that worked**
-- *ProSoundEffects:* material + action phrases. "snow impact" found Snow Impact Big Hits and Five Short Hard Smacks. "ice crackle" and "ice freeze" found Ice Crackle Large Block Cracks and Ice Freeze Liquid Nitrogen. "glass tink", "whoosh" (Wood Whoosh Quick Swings), "rising whoosh", "power up rise" (Synth Power Up Wind Ups), "chime" (Magic Glows Soft Clusters of Chiming Hits) and "paper bag rips" also worked. The PSE listing text is a keyword list, so copy words from one good hit into the next search.
-- *APMOfficial:* search an **album name**, not a mood. "Game Show Toolkit" gave Correct and Wrong Answer, Organ Fanfare, Lock-In and Rising Bumper. "Fun Effect" (album PRE-SCHOOL KIDS) gave cartoon dings, rising bubbles and spells. "christmas sting" turned up the 2nd Foundation album *Christmas Mix Vol 3: A Merry Pizzmas*, full of sleigh-bell stings. "harp glissando" and "Short Fanfare" also returned hits.
+- *ProSoundEffects:* material + action phrases. "<material> impact" found sets of big hits and short hard smacks; "<material> crackle" found large crackle and liquid-nitrogen freeze recordings. "glass tink", "whoosh" (Wood Whoosh Quick Swings), "rising whoosh", "power up rise" (Synth Power Up Wind Ups), "chime" (Magic Glows Soft Clusters of Chiming Hits) and "paper bag rips" also worked. The PSE listing text is a keyword list, so copy words from one good hit into the next search.
+- *APMOfficial:* search an **album name**, not a mood. "Game Show Toolkit" gave Correct and Wrong Answer, Organ Fanfare, Lock-In and Rising Bumper. "Fun Effect" (album PRE-SCHOOL KIDS) gave cartoon dings, rising bubbles and spells. A seasonal or theme word plus "sting" turned up whole APM albums of themed stings: once one hit is found, search its album. "harp glissando" and "Short Fanfare" also returned hits.
 - *Roblox's own UI kit:* search `Roblox_UI`. It returned Bright_Click, Small_Click, Cute_Pop, Delete, Paper_Swipe, Whoosh_01 to 04, Tonal_Stinger and loop beds. These are clean, game-ready and come from a reliable uploader.
-- *Music:* "christmas" with `audioMinDuration = 60` returned mostly APM tracks (Jingle Bells jazz piano, Xmas Winter, Wrapping Gifts, Let it Snow) plus DistrokidOfficial tracks. DistrokidOfficial is also licensed and worth a look, for example "Howling Wind (Sound)" as a 147 s blizzard bed.
+- *Music:* a theme word with `audioMinDuration = 60` returned mostly APM tracks plus DistrokidOfficial tracks. DistrokidOfficial is also licensed and worth a look, including long ambient beds (a 147 s wind bed looped cleanly at a steady −21 dB).
 - **Searches that returned nothing useful:** "wrong answer game show", "magic reveal swell", "game coin pickup". Abstract or feeling words return noise. Also, no licensed arcade "coin" sound exists: PSE coins are real coins on concrete. The popular community "Coin Collect 2" says in its own description that it was taken from another game.
 
 **What made a candidate feel cheap versus premium**
 - **Attack timing beats timbre.** The old whoosh was a 2.2 s "pass-by" whose loudest point came 1.2 s after the tap. The old fanfare peaked 1.9 s in. Both feel laggy however nice they sound. For anything triggered by a tap, the peak should land within about 150 ms; check `atk` before you judge by name.
-- **Literal beats generic.** PSE literally has "Snowballs Hit Coat Back". A named, specific recording reads as polish, while a generic "hit" reads as stock.
+- **Literal beats generic.** PSE often has a recording of the exact action (an object hitting a coat, not just "hit"). A named, specific recording reads as polish, while a generic "hit" reads as stock.
 - **Read APM descriptions for mood.** The previous event sting was described as a "cunning sting with sly organ melodies", which is the wrong emotion for an event start. The descriptions are accurate, so read them.
-- **Length of a music bed matters as much as its style.** A 55 s loop repeats 22 times in 20 minutes. Rotate 3 or 4 tracks of over 100 s each, and prefer tracks with an even level from start to end. Jingle Bells measured −14.8, −15.5 and −15.6 dB RMS at start, middle and end. Winter Holidays swings from −18.6 to −11.9 dB, which is too dynamic for wallpaper.
+- **Length of a music bed matters as much as its style.** A 55 s loop repeats 22 times in 20 minutes. Rotate 3 or 4 tracks of over 100 s each, and prefer tracks with an even level from start to end. A good bed measured −14.8, −15.5 and −15.6 dB RMS at start, middle and end; a rejected one swung from −18.6 to −11.9 dB, which is too dynamic for wallpaper.
 - **Check the tail before looping.** Several APM tracks end with about 4 s of fade or silence. Either advance the playlist at `TimeLength − 4` or pick a track whose end is still loud.
 - **Stings are 4 to 7 s.** No APM fanfare was 3 s or shorter. To get a reveal that lands within 3 s, pick one with a fast attack and tween its Volume to 0 at about 2.6 to 3 s.
 
+**Picking method (one sheet per game)**
+1. List the slots first (hero hit, reward, purchase, UI click, error, garnish, music bed) and give each a loudness tier.
+2. For each slot keep **a pick and two backups**, with asset id, uploader, length, attack, maxRMS and Volume. A table ready to paste into the game's sound config (`Slot = { id = ..., vol = ... }`) stops builders retyping.
+3. Preload every id (`ContentProvider:PreloadAsync`) and keep only those with `IsLoaded` and `TimeLength > 0`.
+4. Read the description: an upload that says it was **taken from another game** is a takedown risk; never use it as a pick.
+5. Analyzer numbers are not ears. Give the hero slots a two-minute listen in Studio before shipping, at the moment they play.
+6. Keep a credits line per library (ProSoundEffects, APMOfficial, Roblox, DistrokidOfficial) plus every community uploader used.
+
 **Loudness differences between uploads, and how to even them out with Volume**
-- Uploads differ by **more than 30 dB.** Measured at Volume 1 (loudest short-term RMS): PSE Ice Freeze was −4.8 dB with a 0 dBFS peak, Snow Hard Smack −7.4, Glass Tinks 3 −28.7, Magic Glows −34 to −39. APM stings were all hot, around −9 to −13. Roblox UI sounds were consistent, with peaks near −6 dBFS. Using one default Volume for every sound makes some ear-splitting and others inaudible.
-- **Method.** Measure each asset once, then set `Volume = 10^((target − maxRMS)/20)` and cap it so that `peak + 20·log10(Volume) ≤ −1 dBFS`. Targets: hero hits and fanfares −10 dB; gameplay −12 to −13; UI −14 to −16; garnish (tinks, footsteps) −18 to −22; music bed around −28 dB average RMS. The result is quiet PSE uploads needing Volume 2 to 8, and hot ones like Ice Freeze needing 0.4.
+- Uploads differ by **more than 30 dB.** Measured at Volume 1 (loudest short-term RMS): a PSE liquid-nitrogen freeze was −4.8 dB with a 0 dBFS peak, a PSE hard smack −7.4, Glass Tinks 3 −28.7, Magic Glows −34 to −39. APM stings were all hot, around −9 to −13. Roblox UI sounds were consistent, with peaks near −6 dBFS. Using one default Volume for every sound makes some ear-splitting and others inaudible.
+- **Method.** Measure each asset once, then set `Volume = 10^((target − maxRMS)/20)` and cap it so that `peak + 20·log10(Volume) ≤ −1 dBFS`. Targets: hero hits and fanfares −10 dB; gameplay −12 to −13; UI −14 to −16; garnish (tinks, footsteps) −18 to −22; music bed around −28 dB average RMS. The result is quiet PSE uploads needing Volume 2 to 8, and hot ones like that freeze needing 0.4.
 - **Measure without using the speakers** with the Audio API, which works in Edit mode: `AudioPlayer` → `Wire` → `AudioAnalyzer`, with no `AudioDeviceOutput`. Then read `PeakLevel` and `RmsLevel` every frame, and `GetSpectrum()` (512 bins) for brightness. Dozens of players can run in parallel, so about 50 assets take about 3 s. This beats loopback recording, which picks up anything else that is playing, such as another playtest.
 - **Edit and Play data models.** While a playtest is running, only the Client and Server data models exist. Put temporary audit instances in the Client data model, where they disappear when the test stops. Anything made in Edit stays in the place and must be deleted by hand.
 

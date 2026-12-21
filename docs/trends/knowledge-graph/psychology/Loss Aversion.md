@@ -18,6 +18,7 @@ Framing returns as *avoiding a loss* ("time past 8 hours did not count") is a st
 - Timed boosts that expire ("Comet 10 min"), weekly-stock items, "X LEFT" counters.
 - Stealing: your eggs can be taken by others (Steal An Egg) — protect what you have.
 - AFK Sorting: "Time Boost resets if offline more than 2 minutes".
+- Ant Evolution: being eaten drops you a whole stage; a 15 R$ revive is offered at that moment (TOLD, 2026-12-17). A real loss with a paid way back; common on Roblox and allowed when the free respawn is shown as clearly (see [[Ethics and Guardrails]]).
 
 ## Design levers (how to apply it)
 - Prefer *soft* losses (missed extra income) over *hard* losses (destroyed progress).
@@ -27,7 +28,7 @@ Framing returns as *avoiding a loss* ("time past 8 hours did not count") is a st
 Hard-loss mechanics (wiping saves, losing purchased items) generate rage and refund requests; avoid.
 
 ## Seen in
-[[Build an AI]], [[Steal An Egg]], [[AFK Sorting]]
+[[Build an AI]], [[Steal An Egg]], [[AFK Sorting]], [[Ant Evolution]]
 
 ## Related
 [[Offline Earnings Cap]] · [[Scarcity and Urgency]] · [[Sunk Cost and Endowment]] · [[Come-Back Without Dailies]]

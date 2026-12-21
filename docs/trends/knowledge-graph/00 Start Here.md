@@ -11,7 +11,7 @@ An Obsidian vault (open `docs/trends/knowledge-graph/` as a vault) describing **
 |---|---|---|
 | **Evergreen**: true for months or years | [[Psychology Index]] · [[Mechanics Index]] · [[Formats Index]] · [[Monetization Index]] · [[Principles Index]] | Refine rarely. Add new notes when a new pattern appears. |
 | **Craft**: how to actually build the feel (audio, VFX, UI timing, art, code structure) | [[Craft Index]] | Refine as hands-on builds and measurements teach us more. |
-| **Dated**: what was seen on a given day | `snapshots/` (e.g. [[Snapshot 2026-12-13]]) · [[Games Index]] | One snapshot note per research run. Game notes gain a new *Sightings* line each time they reappear. |
+| **Dated**: what was seen on a given day | `snapshots/` (e.g. [[Snapshot 2026-12-13]], [[Snapshot 2026-12-17]]) · [[Games Index]] | One snapshot note per research run. Game notes gain a new *Sightings* line each time they reappear. |
 
 ## How the notes connect
 ```

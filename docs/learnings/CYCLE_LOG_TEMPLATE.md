@@ -30,3 +30,6 @@ Write one block per change. Never batch changes without the four parts.
 
 ### Carried to next cycle
 - Ranked open problems.
+
+### For any game
+Which lessons hold for any theme or format? Add them to `docs/system/RULES.md` (habit plus check, no theme words). If a lesson holds only for some formats, start it with its scope ("For luck-result games:") and say what it protects. Any example you add to a doc sits beside one from a very different game (`docs/system/BIAS_CHECK.md`). Which of the seven looks in `docs/system/SEEING.md` should have caught each miss? If none, add one.

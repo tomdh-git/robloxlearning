@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "updated": "2026-12-21T22:54:27Z",
+  "games": [
+    {
+      "id": "roly-poly",
+      "name": "Roly Poly Evolution",
+      "state": "paused",
+      "stage": 3,
+      "stages": 11,
+      "stageName": "Visual redo",
+      "now": "Paused: usage limit reached",
+      "next": "Finish enemies in game, then the garden",
+      "lastDone": "Enemy, food and form models finished",
+      "score": 12,
+      "scoreGoal": 40,
+      "needsYou": [
+        "Listen to sounds once",
+        "Create passes and products",
+        "Questionnaire",
+        "Private publish check"
+      ]
+    },
+    {
+      "id": "snowball-for-yetis",
+      "name": "Snowball For Yetis",
+      "state": "paused",
+      "stage": null,
+      "stages": null,
+      "stageName": "",
+      "now": "Paused",
+      "next": "",
+      "lastDone": "",
+      "score": null,
+      "scoreGoal": null,
+      "needsYou": []
+    }
+  ]
+}
